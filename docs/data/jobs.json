@@ -1,1 +1,1901 @@
-{"updated":"尚未執行","studios":[]}
+{
+ "updated": "2026-12-13 19:52",
+ "studios": [
+  {
+   "name": "Yostar Pictures",
+   "station": "秋葉原",
+   "lines": [
+    "JR",
+    "日比谷線"
+   ],
+   "work": "アズールレーン びそくぜんしんっ！",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://yostar-pictures.co.jp/recruit/detail/animator/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "アクタス",
+   "station": "荻窪",
+   "lines": [
+    "中央線"
+   ],
+   "work": "ガールズ&パンツァー",
+   "work_url": "https://girls-und-panzer.jp/",
+   "sources": [
+    {
+     "url": "https://actas-inc.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "ライデンフィルム",
+   "station": "杉並區",
+   "lines": [],
+   "work": "東京リベンジャーズ",
+   "work_url": "https://revengers.jp/",
+   "sources": [
+    {
+     "url": "https://lidenfilms.jp/recruit/midcareer/multiple-drawing/",
+     "kind": "官網",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10119051821/",
+     "kind": "求人網站",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "ReadTimeout",
+     "method": "static",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "Lay-duce",
+   "station": "東中野",
+   "lines": [
+    "中央線"
+   ],
+   "work": "クレバテス",
+   "work_url": "https://clevatess.com/",
+   "sources": [
+    {
+     "url": "https://lay-duce.co.jp/category/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/lay-duce/work_6515871/",
+     "kind": "求人網站",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/lay-duce/",
+     "kind": "求人網站",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "タツノコプロ",
+   "station": "三鷹",
+   "lines": [
+    "中央線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://tatsunoko.co.jp/recruit/career/career2",
+     "kind": "官網",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "david production",
+   "station": "田無",
+   "lines": [
+    "西武新宿線"
+   ],
+   "work": "ジョジョの奇妙な冒険",
+   "work_url": "https://jojo-animation.com/",
+   "sources": [
+    {
+     "url": "https://davidproduction.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "スタジオ雲雀",
+   "station": "練馬",
+   "lines": [
+    "西武池袋線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://hibari-group.jp/recruit/st-hibari/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "MAPPA",
+   "station": "中野",
+   "lines": [
+    "中央線"
+   ],
+   "work": "呪術廻戦",
+   "work_url": "https://jujutsukaisen.jp/",
+   "sources": [
+    {
+     "url": "https://www.mappa.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10142318057/",
+     "kind": "求人網站",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "ReadTimeout",
+     "method": "static",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "BUG FILMS",
+   "station": "中野",
+   "lines": [
+    "中央線"
+   ],
+   "work": "ゾン100",
+   "work_url": "https://zom100.com/",
+   "sources": [
+    {
+     "url": "https://www.bugfilms.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "ジェノスタジオ",
+   "station": "荻窪",
+   "lines": [
+    "中央線"
+   ],
+   "work": "ゴールデンカムイ",
+   "work_url": "https://www.kamuy-anime.com/",
+   "sources": [
+    {
+     "url": "https://genostudio.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://hrmos.co/pages/twinengine/jobs/03_01_02_02",
+     "kind": "求人網站",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "スタジオM2",
+   "station": "杉並區",
+   "lines": [
+    "中央線"
+   ],
+   "work": "PLUTO",
+   "work_url": "https://pluto-anime.com/",
+   "sources": [
+    {
+     "url": "https://studio-m2.net/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016430082/",
+     "kind": "求人網站",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "ReadTimeout",
+     "method": "static",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "E&H production",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://e-h-pro.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "キネマシトラス",
+   "station": "杉並區",
+   "lines": [
+    "中央線"
+   ],
+   "work": "メイドインアビス",
+   "work_url": "http://miabyss.com/",
+   "sources": [
+    {
+     "url": "https://kinemacitrus.biz/recruit_new/entry/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/kinemacitrus_jobs/work_3182389",
+     "kind": "求人網站",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://group.kadokawa.co.jp/recruit/anime-studio/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "feel.",
+   "station": "東小金井",
+   "lines": [
+    "中央線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.feel-ing.com/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "Studio Kurm",
+   "station": "武蔵野市",
+   "lines": [
+    "中央線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://ca-animation-recruit.jp/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": true,
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_08",
+     "kind": "求人網站",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14",
+     "kind": "求人網站",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "CA Soa",
+   "station": "上井草",
+   "lines": [
+    "西武新宿線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://ca-animation-recruit.jp/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": true,
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_08",
+     "kind": "求人網站",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://directscout.recruit.co.jp/job_descriptions/12333586",
+     "kind": "求人網站",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "パッショーネ",
+   "station": "荻窪",
+   "lines": [
+    "中央線"
+   ],
+   "work": "ひぐらしのなく頃に 業",
+   "work_url": "https://higurashianime.com/",
+   "sources": [
+    {
+     "url": "https://passione-anime.com/recruit",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "マッドハウス",
+   "station": "",
+   "lines": [],
+   "work": "葬送のフリーレン",
+   "work_url": "https://frieren-anime.jp/",
+   "sources": [
+    {
+     "url": "https://madhouse.co.jp/recruit/requirements/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "サイエンスSARU",
+   "station": "吉祥寺",
+   "lines": [
+    "中央線"
+   ],
+   "work": "ダンダダン",
+   "work_url": "https://anime-dandadan.com/",
+   "sources": [
+    {
+     "url": "https://sciencesaru.com/recruit",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": true,
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "NUT",
+   "station": "荻窪",
+   "lines": [
+    "中央線"
+   ],
+   "work": "幼女戦記",
+   "work_url": "https://youjo-senki.jp/",
+   "sources": [
+    {
+     "url": "https://nutinc.jp/recruit.html",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "ConnectTimeout",
+     "method": "static",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "fingerprint": ""
+  },
+  {
+   "name": "ブレインズ・ベース",
+   "station": "三鷹",
+   "lines": [
+    "中央線"
+   ],
+   "work": "出禁のモグラ",
+   "work_url": "https://dekinnomogura.com/",
+   "sources": [
+    {
+     "url": "http://www.brainsbase.co.jp/job/sakuga/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "ConnectTimeout",
+     "method": "static",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "fingerprint": ""
+  },
+  {
+   "name": "エンカレッジフィルムズ",
+   "station": "武蔵関",
+   "lines": [
+    "西武新宿線"
+   ],
+   "work": "であいもん",
+   "work_url": "https://deaimon.jp/",
+   "sources": [
+    {
+     "url": "http://www.encouragefilms.com/recruit.html",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": true,
+     "status": "TimeoutError",
+     "method": "browser",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "fingerprint": ""
+  },
+  {
+   "name": "ufotable",
+   "station": "東京／德島",
+   "lines": [],
+   "work": "鬼滅の刃",
+   "work_url": "https://kimetsu.com/",
+   "sources": [
+    {
+     "url": "https://ufotable-recruit.snar.jp/index.aspx",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "トムス・エンタテインメント",
+   "station": "中野",
+   "lines": [
+    "中央線"
+   ],
+   "work": "名探偵コナン",
+   "work_url": "https://www.ytv.co.jp/conan/",
+   "sources": [
+    {
+     "url": "https://www.tms-e.co.jp/company/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "Production I.G",
+   "station": "三鷹",
+   "lines": [
+    "中央線"
+   ],
+   "work": "ハイキュー!!",
+   "work_url": "https://haikyu.jp/",
+   "sources": [
+    {
+     "url": "https://www.production-ig.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://www.production-ig.co.jp/recruit/graduates",
+     "kind": "官網",
+     "target_hint": "新卒",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "ボンズ",
+   "station": "井草",
+   "lines": [
+    "西武新宿線"
+   ],
+   "work": "僕のヒーローアカデミア",
+   "work_url": "https://heroaca.com/",
+   "sources": [
+    {
+     "url": "https://www.bones.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "A-1 Pictures",
+   "station": "新高円寺",
+   "lines": [
+    "丸ノ内線"
+   ],
+   "work": "ソードアート・オンライン",
+   "work_url": "https://www.swordart-online.net/",
+   "sources": [
+    {
+     "url": "https://a1p.jp/recruit_cat_sub/drawin/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://tenshoku.mynavi.jp/company/288309/joblist/",
+     "kind": "求人網站",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "403",
+     "method": "static",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "サンライズ",
+   "station": "荻窪",
+   "lines": [
+    "中央線"
+   ],
+   "work": "機動戦士ガンダム",
+   "work_url": "https://www.gundam.info/",
+   "sources": [
+    {
+     "url": "https://www.sunrise-inc.co.jp/sakuga/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://www.sunrise-inc.co.jp/animator/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "シャフト",
+   "station": "井荻・荻窪",
+   "lines": [
+    "西武新宿線",
+    "中央線"
+   ],
+   "work": "〈物語〉シリーズ",
+   "work_url": "https://www.monogatari-series.com/",
+   "sources": [
+    {
+     "url": "https://www.shaft-web.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "SILVER LINK.",
+   "station": "三鷹",
+   "lines": [
+    "中央線"
+   ],
+   "work": "ラグナクリムゾン",
+   "work_url": "https://ragna-crimson.com/",
+   "sources": [
+    {
+     "url": "https://www.silverlink.co.jp/requirements/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "エイトビット",
+   "station": "荻窪",
+   "lines": [
+    "中央線"
+   ],
+   "work": "転生したらスライムだった件",
+   "work_url": "https://www.ten-sura.com/",
+   "sources": [
+    {
+     "url": "https://8bit-studio.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "ディオメディア",
+   "station": "武蔵関",
+   "lines": [
+    "西武新宿線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.diomedea.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "サテライト",
+   "station": "阿佐ヶ谷",
+   "lines": [
+    "中央線"
+   ],
+   "work": "ユーベルブラット",
+   "work_url": "https://ubel-blatt-anime.com/",
+   "sources": [
+    {
+     "url": "https://www.satelight.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "J.C.STAFF",
+   "station": "武蔵境",
+   "lines": [
+    "中央線"
+   ],
+   "work": "とある科学の超電磁砲",
+   "work_url": "https://toaru-project.com/railgun_t/",
+   "sources": [
+    {
+     "url": "https://jcstaff.co.jp/kyujin/index.htm",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "ぴえろ",
+   "station": "三鷹",
+   "lines": [
+    "中央線"
+   ],
+   "work": "NARUTO",
+   "work_url": "https://naruto-official.com/",
+   "sources": [
+    {
+     "url": "https://pierrot.jp/employment_grad/",
+     "kind": "官網",
+     "target_hint": "新卒",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "スタジオバインド",
+   "station": "荻窪",
+   "lines": [
+    "中央線"
+   ],
+   "work": "無職転生",
+   "work_url": "https://mushokutensei.jp/",
+   "sources": [
+    {
+     "url": "https://st-bind.jp/recruit.html",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "ConnectTimeout",
+     "method": "static",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "fingerprint": ""
+  },
+  {
+   "name": "WHITE FOX",
+   "station": "荻窪",
+   "lines": [
+    "中央線"
+   ],
+   "work": "Re:ゼロから始める異世界生活",
+   "work_url": "https://re-zero-anime.jp/",
+   "sources": [
+    {
+     "url": "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB%E6%A4%9C%E6%9F%BB%E4%B8%AD%E9%80%94%E6%8E%A1%E7%94%A8/",
+     "kind": "官網",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB2025%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8/",
+     "kind": "官網",
+     "target_hint": "新卒",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "CloverWorks",
+   "station": "中野坂上",
+   "lines": [
+    "丸ノ内線"
+   ],
+   "work": "逃げ上手の若君",
+   "work_url": "https://nigewaka.run/",
+   "sources": [
+    {
+     "url": "https://cloverworks.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/cloverworks_career/",
+     "kind": "求人網站",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "ドライブ",
+   "station": "下井草",
+   "lines": [
+    "西武新宿線"
+   ],
+   "work": "この素晴らしい世界に祝福を！",
+   "work_url": "https://konosuba.com/",
+   "sources": [
+    {
+     "url": "https://drive-music.jp/career_job_details",
+     "kind": "官網",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "Qzil.la",
+   "station": "神保町",
+   "lines": [
+    "半蔵門線",
+    "三田線",
+    "新宿線"
+   ],
+   "work": "SEKIRO 劇場版",
+   "work_url": "http://sekiro-anime.jp/",
+   "sources": [
+    {
+     "url": "https://qzil.la/join/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": true,
+     "status": "TimeoutError",
+     "method": "browser",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "fingerprint": ""
+  },
+  {
+   "name": "WIT STUDIO",
+   "station": "武蔵野市",
+   "lines": [
+    "中央線"
+   ],
+   "work": "進撃の巨人",
+   "work_url": "https://shingeki.tv/",
+   "sources": [
+    {
+     "url": "https://recruit.witstudio.co.jp/job/job-11",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://recruit.witstudio.co.jp/job/job-12",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "MAHO FILM",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://mahofilm.com/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "ANDENT",
+   "station": "渋谷區",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://herp.careers/careers/companies/andent2026/jobs",
+     "kind": "求人網站",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "アルボアニメーション",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://arvo-animation.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "動画工房",
+   "station": "練馬區",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.dogakobo.com/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": true,
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://www.dogakobo.com/recruit/pdf/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC(2027%E6%96%B0%E5%8D%92).pdf",
+     "kind": "官網",
+     "target_hint": "新卒",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "スタジオコロリド",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://colorido.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "CoMix Wave Films",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.cwfilms.jp/hr/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "TRIGGER",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://trigger-recruit.jp/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "亜細亜堂",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://ajiado.co.jp/recruit",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": true,
+     "status": "TimeoutError",
+     "method": "browser",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "fingerprint": ""
+  },
+  {
+   "name": "SynergySP",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://synergy-sp.com/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "ゼロジー",
+   "station": "井草",
+   "lines": [
+    "西武新宿線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://zerog2.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": true,
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "project No.9",
+   "station": "中野區",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://project-no9.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "GEEK TOYS",
+   "station": "井荻",
+   "lines": [
+    "西武新宿線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://geekpictures.co.jp/jp/geektoys/topics/20661/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "Studio One Base",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://group.kadokawa.co.jp/recruit/anime-studio/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "Studio KAI",
+   "station": "新中野",
+   "lines": [
+    "丸ノ内線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://st-kai.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "オー・エル・エム",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.olm.co.jp/careers",
+     "kind": "官網",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://www.olm.co.jp/new-graduate",
+     "kind": "官網",
+     "target_hint": "新卒",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "シンエイ動画",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://shin-ei-animation.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "日本アニメーション",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.nippon-animation.co.jp/recruit/career/",
+     "kind": "官網",
+     "target_hint": "中途",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://www.nippon-animation.co.jp/recruit/newgrad/",
+     "kind": "官網",
+     "target_hint": "新卒",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "手塚プロダクション",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://tezuka.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "東映アニメーション",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://corp.toei-anim.co.jp/ja/recruit.html",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "スタジオ地図",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://studiochizu.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "Felix Film",
+   "station": "三鷹",
+   "lines": [
+    "中央線"
+   ],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.felixfilm.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "C2C",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.c2c2009.com/recruit/",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "ConnectTimeout",
+     "method": "static",
+     "ok": false,
+     "fails": 1
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "fingerprint": ""
+  },
+  {
+   "name": "アスリード",
+   "station": "東村山市",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "http://www.asread.net/recruit.html",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "Makaria",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.makaria.biz/recruit",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "TROYCA",
+   "station": "練馬區",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://troyca.co.jp/recruit",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "Studio五組",
+   "station": "杉並區",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [
+    {
+     "url": "https://www.gokumi.co.jp/animation",
+     "kind": "官網",
+     "target_hint": "不分",
+     "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    }
+   ],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+  },
+  {
+   "name": "P.A.WORKS 東京",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "",
+   "fingerprint": ""
+  },
+  {
+   "name": "朱夏",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "",
+   "fingerprint": ""
+  },
+  {
+   "name": "GoHands",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "",
+   "fingerprint": ""
+  },
+  {
+   "name": "颱風グラフィックス",
+   "station": "",
+   "lines": [],
+   "work": "",
+   "work_url": "",
+   "sources": [],
+   "jobs": [],
+   "checked_at": "2026-12-13 19:52",
+   "extracted_at": "",
+   "error": "",
+   "fingerprint": ""
+  }
+ ]
+}
