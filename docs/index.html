@@ -149,7 +149,7 @@ function render(){
         ${j.quote_verified?"":'<span class="tag warn" title="AI 摘錄的原文在頁面上找不到，請自行確認">未驗證</span>'}</td>
       <td>${esc(j.role)}</td><td>${esc(j.status)}</td><td class="hide-sm">${esc(j.target)}${j.age_limit?`（≤${j.age_limit}歲）`:""}</td>
       <td>${esc(j.contract)}<br><span class="sub">${esc(j.pay_type)}</span></td>
-      <td class="num">${j.monthly_min_man!=null?j.monthly_min_man+" 萬":"—"}</td>
+      <td class="num">${j.monthly_min_man!=null?(Math.round(j.monthly_min_man*10)/10)+" 萬":"—"}</td>
       <td class="num hide-sm">${j.fixed_overtime_hours!=null?j.fixed_overtime_hours+" h":"—"}</td>
       <td class="hide-sm">${esc(j.station)}${j.lines.length?`<br><span class="sub">${esc(j.lines.join("・"))}</span>`:""}</td></tr>`;
     if(open.has(k)) h+=`<tr class="detail"><td colspan="8">
