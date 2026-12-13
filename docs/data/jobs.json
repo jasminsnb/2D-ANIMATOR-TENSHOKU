@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 19:52",
+ "updated": "2026-12-13 20:46",
  "studios": [
   {
    "name": "Yostar Pictures",
@@ -23,9 +23,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "アクタス",
@@ -48,9 +48,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "ライデンフィルム",
@@ -77,13 +77,13 @@
      "status": "ReadTimeout",
      "method": "static",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "Lay-duce",
@@ -126,9 +126,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "タツノコプロ",
@@ -151,9 +151,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "david production",
@@ -176,9 +176,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "スタジオ雲雀",
@@ -201,9 +201,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "MAPPA",
@@ -232,13 +232,13 @@
      "status": "ReadTimeout",
      "method": "static",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "BUG FILMS",
@@ -261,9 +261,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "ジェノスタジオ",
@@ -296,9 +296,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "スタジオM2",
@@ -327,13 +327,13 @@
      "status": "ReadTimeout",
      "method": "static",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "E&H production",
@@ -354,9 +354,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "キネマシトラス",
@@ -399,9 +399,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "feel.",
@@ -424,9 +424,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "Studio Kurm",
@@ -469,9 +469,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "CA Soa",
@@ -514,9 +514,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "パッショーネ",
@@ -539,9 +539,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "マッドハウス",
@@ -562,9 +562,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "サイエンスSARU",
@@ -587,9 +587,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "NUT",
@@ -608,11 +608,11 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -634,11 +634,11 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -660,11 +660,11 @@
      "status": "TimeoutError",
      "method": "browser",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -688,9 +688,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "トムス・エンタテインメント",
@@ -713,9 +713,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "Production I.G",
@@ -748,9 +748,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "ボンズ",
@@ -773,9 +773,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "A-1 Pictures",
@@ -804,13 +804,13 @@
      "status": "403",
      "method": "static",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "サンライズ",
@@ -843,9 +843,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "シャフト",
@@ -869,9 +869,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "SILVER LINK.",
@@ -894,9 +894,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "エイトビット",
@@ -919,9 +919,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "ディオメディア",
@@ -944,9 +944,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "サテライト",
@@ -969,9 +969,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "J.C.STAFF",
@@ -994,9 +994,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "ぴえろ",
@@ -1019,9 +1019,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "スタジオバインド",
@@ -1040,11 +1040,11 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -1080,9 +1080,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "CloverWorks",
@@ -1115,9 +1115,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "ドライブ",
@@ -1140,9 +1140,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "Qzil.la",
@@ -1163,11 +1163,11 @@
      "status": "TimeoutError",
      "method": "browser",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -1203,9 +1203,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "MAHO FILM",
@@ -1226,9 +1226,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "ANDENT",
@@ -1249,9 +1249,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "アルボアニメーション",
@@ -1272,9 +1272,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "動画工房",
@@ -1305,9 +1305,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "スタジオコロリド",
@@ -1328,9 +1328,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "CoMix Wave Films",
@@ -1351,9 +1351,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "TRIGGER",
@@ -1374,9 +1374,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "亜細亜堂",
@@ -1393,11 +1393,11 @@
      "status": "TimeoutError",
      "method": "browser",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -1421,9 +1421,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "ゼロジー",
@@ -1446,9 +1446,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "project No.9",
@@ -1469,9 +1469,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "GEEK TOYS",
@@ -1494,9 +1494,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "Studio One Base",
@@ -1517,9 +1517,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "Studio KAI",
@@ -1542,9 +1542,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "オー・エル・エム",
@@ -1575,9 +1575,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "シンエイ動画",
@@ -1598,9 +1598,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "日本アニメーション",
@@ -1631,9 +1631,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "手塚プロダクション",
@@ -1654,9 +1654,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "東映アニメーション",
@@ -1677,9 +1677,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "スタジオ地図",
@@ -1700,9 +1700,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "Felix Film",
@@ -1725,9 +1725,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "C2C",
@@ -1744,11 +1744,11 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 1
+     "fails": 2
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -1772,9 +1772,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "Makaria",
@@ -1795,9 +1795,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "TROYCA",
@@ -1818,9 +1818,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "Studio五組",
@@ -1841,9 +1841,9 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
-   "error": "沒有 GEMINI_API_KEY，沒更新內容"
+   "error": "Gemini 今天的免費額度用完，下次執行再處理"
   },
   {
    "name": "P.A.WORKS 東京",
@@ -1853,7 +1853,7 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "",
    "fingerprint": ""
@@ -1866,7 +1866,7 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "",
    "fingerprint": ""
@@ -1879,7 +1879,7 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "",
    "fingerprint": ""
@@ -1892,7 +1892,7 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-13 19:52",
+   "checked_at": "2026-12-13 20:46",
    "extracted_at": "",
    "error": "",
    "fingerprint": ""
