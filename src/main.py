@@ -74,6 +74,9 @@ def job_key(studio: str, job: dict) -> str:
 
 def main() -> None:
     api_key = os.environ.get("GEMINI_API_KEY", "")
+    if not api_key:
+        print("::warning::沒有讀到 GEMINI_API_KEY，這次只抓網頁、不更新職缺內容。"
+              "請確認 repo 的 Settings → Secrets and variables → Actions → Repository secrets 有這個名字。")
     now = datetime.now(JST).strftime("%Y-%m-%d %H:%M")
     studios = group(load_sheet())
     state = load_json("state.json", {})

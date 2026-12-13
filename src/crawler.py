@@ -66,7 +66,11 @@ def _big_images(html: str, base: str) -> list[str]:
 async def fetch_static(client: httpx.AsyncClient, url: str) -> Page:
     p = Page(url=url, method="static")
     try:
-        r = await client.get(url)
+        try:
+            r = await client.get(url)
+        except httpx.TimeoutException:  # 慢的網站再給一次機會
+            await asyncio.sleep(5)
+            r = await client.get(url)
         p.status = str(r.status_code)
         if r.status_code >= 400:
             return p
@@ -118,7 +122,7 @@ async def fetch_all(urls: list[str], force_browser: set[str]) -> dict[str, Page]
 
     results: dict[str, Page] = {}
     async with httpx.AsyncClient(headers={"User-Agent": UA, "Accept-Language": "ja"},
-                                 timeout=30, follow_redirects=True) as client:
+                                 timeout=60, follow_redirects=True) as client:
         async def host_worker(us: list[str]):
             async with sem:
                 for u in us:
