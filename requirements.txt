@@ -1,0 +1,4 @@
+httpx==0.29.0
+trafilatura==2.4.0
+pydantic==2.13.5
+playwright==1.66.0

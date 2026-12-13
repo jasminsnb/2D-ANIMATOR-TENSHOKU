@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>東京 2D 動畫公司 作画職缺一覽</title>
+<style>
+  :root { --bg:#fafaf8; --fg:#1d1d1b; --muted:#6b6b66; --line:#e3e2dc; --accent:#2f5d8a; --hl:#fff6d6; --bad:#b3261e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161615; --fg:#ecebe6; --muted:#9d9c95; --line:#2f2e2b; --accent:#8bb4e0; --hl:#3a3420; --bad:#f2b8b5; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.6 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Noto Sans TC",sans-serif; background:var(--bg); color:var(--fg); }
+  header, main { max-width:1100px; margin:0 auto; padding:16px; }
+  h1 { font-size:20px; margin:8px 0 4px; }
+  .sub { color:var(--muted); font-size:13px; }
+  a { color:var(--accent); }
+  details.filters { border:1px solid var(--line); border-radius:8px; padding:8px 12px; margin:12px 0; }
+  details.filters summary { cursor:pointer; font-weight:600; }
+  .fgrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:10px 20px; margin-top:8px; }
+  fieldset { border:none; margin:0; padding:0; }
+  legend { font-size:12px; color:var(--muted); margin-bottom:2px; }
+  label.chk { display:inline-flex; align-items:center; gap:4px; margin:2px 10px 2px 0; font-size:14px; white-space:nowrap; }
+  input[type=number], input[type=search], select { font:inherit; padding:4px 6px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); }
+  input[type=number] { width:80px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; }
+  .bar .count { margin-right:auto; color:var(--muted); font-size:14px; }
+  button { font:inherit; font-size:14px; padding:5px 12px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); cursor:pointer; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); vertical-align:top; font-size:14px; }
+  th { font-size:12px; color:var(--muted); font-weight:600; white-space:nowrap; }
+  tr.job { cursor:pointer; }
+  tr.job:hover td { background:var(--hl); }
+  tr.detail td { background:var(--hl); font-size:13px; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .tag { display:inline-block; font-size:11px; padding:0 6px; border:1px solid var(--line); border-radius:10px; color:var(--muted); margin-left:4px; }
+  .tag.new { border-color:var(--accent); color:var(--accent); }
+  .tag.warn { border-color:var(--bad); color:var(--bad); }
+  .status-✕ td { color:var(--muted); }
+  blockquote { margin:6px 0; padding-left:10px; border-left:3px solid var(--accent); }
+  section { margin-top:28px; }
+  h2 { font-size:16px; }
+  ul.plain { padding-left:18px; font-size:14px; }
+  @media (max-width:700px) { .hide-sm { display:none; } th, td { padding:6px 4px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>東京 2D 動畫公司 作画職缺一覽</h1>
+  <div class="sub">動画・動検・二原/LO・原画的公開招募。每週一、三、五自動檢查各公司招募頁，用 AI 摘要條件；點一列可看原文摘錄與來源。<br>
+  資料只收公開網頁上的事實，可能有誤或過期，應徵前請務必打開原頁確認。最後更新：<span id="updated">—</span></div>
+</header>
+<main>
+  <details class="filters" open>
+    <summary>篩選條件</summary>
+    <div class="fgrid">
+      <fieldset id="f-role"><legend>職種</legend></fieldset>
+      <fieldset id="f-status"><legend>招募狀態</legend></fieldset>
+      <fieldset id="f-target"><legend>招募對象</legend></fieldset>
+      <fieldset id="f-contract"><legend>契約</legend></fieldset>
+      <fieldset id="f-kind"><legend>資訊來源</legend></fieldset>
+      <fieldset id="f-line"><legend>路線</legend></fieldset>
+      <fieldset>
+        <legend>數字條件</legend>
+        <label class="chk">月收下限 ≥ <input type="number" id="f-pay" min="0" step="0.5"> 萬</label><br>
+        <label class="chk">固定残業 ≤ <input type="number" id="f-ot" min="0" step="5"> h</label><br>
+        <label class="chk"><input type="checkbox" id="f-paykn"> 只看有寫月收的</label>
+      </fieldset>
+      <fieldset>
+        <legend>關鍵字</legend>
+        <input type="search" id="f-q" placeholder="公司、作品、備註…">
+      </fieldset>
+    </div>
+  </details>
+  <div class="bar">
+    <span class="count" id="count"></span>
+    <select id="sort">
+      <option value="pay">月收高→低</option>
+      <option value="new">最新出現</option>
+      <option value="name">公司名</option>
+    </select>
+    <button id="reset">重設篩選</button>
+    <button id="csv">匯出 CSV</button>
+  </div>
+  <table>
+    <thead><tr>
+      <th>公司</th><th>職種</th><th>狀態</th><th class="hide-sm">對象</th><th>契約・計酬</th>
+      <th class="num">月收下限</th><th class="num hide-sm">固定残業</th><th class="hide-sm">車站</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <section>
+    <h2>目前沒有找到作画職缺的公司</h2>
+    <div class="sub">頁面抓得到，但沒有 2D 作画職缺（或只招其他職種）。</div>
+    <ul class="plain" id="nojobs"></ul>
+  </section>
+  <section>
+    <h2>需要人工確認</h2>
+    <div class="sub">連續抓取失敗 2 次以上、沒有招募頁網址、或 AI 處理失敗的公司。失敗時保留上次的資料。</div>
+    <ul class="plain" id="problems"></ul>
+  </section>
+</main>
+<script>
+const ROLES=["動画","動検","二原・LO","原画"], STATUS=["◯","△","✕"],
+  TARGETS=["中途","新卒","新卒・既卒","不限","不明"],
+  CONTRACTS=["正社員","契約社員","正社員／契約社員","業務委託","不明"], KINDS=["官網","求人網站"];
+const DEFAULT={status:["◯","△"]};
+let DATA=null, JOBS=[], open=new Set();
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function checks(id,values){
+  const fs=$(id);
+  values.forEach(v=>{
+    const on=!DEFAULT[id.slice(3)]||DEFAULT[id.slice(3)].includes(v);
+    fs.insertAdjacentHTML("beforeend",`<label class="chk"><input type="checkbox" value="${esc(v)}" ${on?"checked":""}> ${esc(v)}</label>`);
+  });
+  fs.addEventListener("change",render);
+}
+const picked=id=>[...document.querySelectorAll(id+" input:checked")].map(i=>i.value);
+
+function filtered(){
+  const role=picked("#f-role"),st=picked("#f-status"),tg=picked("#f-target"),ct=picked("#f-contract"),
+    kd=picked("#f-kind"),ln=picked("#f-line"),pay=parseFloat($("#f-pay").value),ot=parseFloat($("#f-ot").value),
+    payKnown=$("#f-paykn").checked,q=$("#f-q").value.trim().toLowerCase();
+  let r=JOBS.filter(j=>role.includes(j.role)&&st.includes(j.status)&&tg.includes(j.target)&&ct.includes(j.contract)
+    &&kd.includes(j.source_kind)
+    &&(j.lines.length===0?ln.includes("（不明）"):j.lines.some(l=>ln.includes(l)))
+    &&(isNaN(pay)||(j.monthly_min_man??-1)>=pay||(!payKnown&&j.monthly_min_man==null))
+    &&(isNaN(ot)||(j.fixed_overtime_hours??0)<=ot)
+    &&(!payKnown||j.monthly_min_man!=null)
+    &&(!q||[j.studio,j.work,j.note,j.experience,j.station].join(" ").toLowerCase().includes(q)));
+  const s=$("#sort").value;
+  r.sort(s==="pay"?(a,b)=>(b.monthly_min_man??-1)-(a.monthly_min_man??-1)
+    :s==="new"?(a,b)=>b.first_seen.localeCompare(a.first_seen):(a,b)=>a.studio.localeCompare(b.studio,"ja"));
+  const order={"◯":0,"△":1,"✕":2}; r.sort((a,b)=>order[a.status]-order[b.status]);
+  return r;
+}
+
+function render(){
+  const r=filtered(), recent=new Date(Date.now()-14*864e5).toISOString().slice(0,10);
+  $("#count").textContent=`${r.length} 筆職缺（共 ${JOBS.length} 筆）`;
+  $("#rows").innerHTML=r.map(j=>{
+    const isNew=j.first_seen.slice(0,10)>=recent, k=j.key;
+    let h=`<tr class="job status-${j.status}" data-k="${k}">
+      <td><a href="${esc(j.source_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(j.studio)}</a>
+        ${isNew?'<span class="tag new">新</span>':""}${j.source_kind==="求人網站"?'<span class="tag">求人網站</span>':""}
+        ${j.quote_verified?"":'<span class="tag warn" title="AI 摘錄的原文在頁面上找不到，請自行確認">未驗證</span>'}</td>
+      <td>${esc(j.role)}</td><td>${esc(j.status)}</td><td class="hide-sm">${esc(j.target)}${j.age_limit?`（≤${j.age_limit}歲）`:""}</td>
+      <td>${esc(j.contract)}<br><span class="sub">${esc(j.pay_type)}</span></td>
+      <td class="num">${j.monthly_min_man!=null?j.monthly_min_man+" 萬":"—"}</td>
+      <td class="num hide-sm">${j.fixed_overtime_hours!=null?j.fixed_overtime_hours+" h":"—"}</td>
+      <td class="hide-sm">${esc(j.station)}${j.lines.length?`<br><span class="sub">${esc(j.lines.join("・"))}</span>`:""}</td></tr>`;
+    if(open.has(k)) h+=`<tr class="detail"><td colspan="8">
+      ${j.work?`代表作：${j.work_url?`<a href="${esc(j.work_url)}" target="_blank" rel="noopener">${esc(j.work)}</a>`:esc(j.work)}<br>`:""}
+      ${j.experience?`經驗：${esc(j.experience)}<br>`:""}${j.promotion_training?`升格・研修：${esc(j.promotion_training)}<br>`:""}
+      ${j.note?`備註：${esc(j.note)}<br>`:""}
+      ${j.source_quote?`<blockquote>${esc(j.source_quote)}</blockquote>`:""}
+      來源：<a href="${esc(j.source_url)}" target="_blank" rel="noopener">${esc(j.source_url)}</a>
+      <span class="sub">（首次出現 ${esc(j.first_seen)}，最後摘要 ${esc(j.extracted_at)}）</span></td></tr>`;
+    return h;
+  }).join("");
+}
+
+function toCSV(){
+  const cols=[["studio","公司"],["role","職種"],["status","狀態"],["target","對象"],["age_limit","年齡上限"],["contract","契約"],
+    ["pay_type","計酬"],["monthly_min_man","月收下限(萬)"],["fixed_overtime_hours","固定残業(h)"],["promotion_training","升格・研修"],
+    ["experience","經驗"],["note","備註"],["station","車站"],["source_kind","來源種類"],["source_url","來源網址"],["source_quote","原文摘錄"]];
+  const q=v=>`"${String(v??"").replace(/"/g,'""')}"`;
+  const text="﻿"+[cols.map(c=>q(c[1])).join(",")].concat(filtered().map(j=>cols.map(c=>q(j[c[0]])).join(","))).join("\n");
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([text],{type:"text/csv"}));
+  a.download="anime-jobs.csv"; a.click();
+}
+
+fetch("data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  DATA=d; $("#updated").textContent=d.updated;
+  const lines=new Set();
+  d.studios.forEach(s=>{ s.lines.forEach(l=>lines.add(l));
+    s.jobs.forEach(j=>JOBS.push({...j,studio:s.name,station:s.station,lines:s.lines,work:s.work,work_url:s.work_url,extracted_at:s.extracted_at})); });
+  checks("#f-role",ROLES); checks("#f-status",STATUS); checks("#f-target",TARGETS); checks("#f-contract",CONTRACTS);
+  checks("#f-kind",KINDS); checks("#f-line",[...lines].sort((a,b)=>a.localeCompare(b,"ja")).concat("（不明）"));
+  ["#f-pay","#f-ot","#f-q","#f-paykn","#sort"].forEach(id=>$(id).addEventListener("input",render));
+  $("#rows").addEventListener("click",e=>{const tr=e.target.closest("tr.job"); if(!tr)return;
+    const k=tr.dataset.k; open.has(k)?open.delete(k):open.add(k); render();});
+  $("#reset").onclick=()=>location.reload(); $("#csv").onclick=toCSV;
+
+  $("#nojobs").innerHTML=d.studios.filter(s=>s.jobs.length===0&&s.sources.some(x=>x.ok)&&!s.error)
+    .map(s=>`<li>${esc(s.name)}　${s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.kind)}</a>`).join("・")}</li>`).join("")||"<li>無</li>";
+  const probs=[];
+  d.studios.forEach(s=>{
+    if(!s.sources.length) probs.push(`<li>${esc(s.name)}：沒有招募頁網址</li>`);
+    s.sources.filter(x=>x.fails>=2).forEach(x=>probs.push(`<li>${esc(s.name)}：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url)}</a> 連續失敗 ${x.fails} 次（${esc(x.status)}）</li>`));
+    if(s.error) probs.push(`<li>${esc(s.name)}：${esc(s.error)}</li>`);
+  });
+  $("#problems").innerHTML=probs.join("")||"<li>無</li>";
+  render();
+}).catch(e=>{$("#count").textContent="資料讀取失敗："+e;});
+</script>
+</body>
+</html>
