@@ -99,9 +99,13 @@ async def fetch_dynamic(browser, url: str) -> Page:
     ctx = await browser.new_context(user_agent=UA, locale="ja-JP")
     page = await ctx.new_page()
     try:
-        r = await page.goto(url, timeout=45000, wait_until="networkidle")
+        r = await page.goto(url, timeout=40000, wait_until="domcontentloaded")
         p.status = str(r.status) if r else "?"
-        await page.wait_for_timeout(1500)
+        try:
+            await page.wait_for_load_state("networkidle", timeout=8000)
+        except Exception:  # noqa: BLE001  一直有連線的頁面等不到 idle，直接讀
+            pass
+        await page.wait_for_timeout(1000)
         p.text = _clean_html(await page.content())[:MAX_CHARS]
         if len(p.text) < MIN_CHARS:
             p.text = (await page.inner_text("body"))[:MAX_CHARS]
@@ -122,7 +126,7 @@ async def fetch_all(urls: list[str], force_browser: set[str]) -> dict[str, Page]
 
     results: dict[str, Page] = {}
     async with httpx.AsyncClient(headers={"User-Agent": UA, "Accept-Language": "ja"},
-                                 timeout=60, follow_redirects=True) as client:
+                                 timeout=30, follow_redirects=True) as client:
         async def host_worker(us: list[str]):
             async with sem:
                 for u in us:
@@ -138,10 +142,15 @@ async def fetch_all(urls: list[str], force_browser: set[str]) -> dict[str, Page]
         from playwright.async_api import async_playwright
         async with async_playwright() as pw:
             browser = await pw.chromium.launch()
-            for u in need_browser:
-                dyn = await fetch_dynamic(browser, u)
+            bsem = asyncio.Semaphore(4)
+
+            async def one(u: str):
+                async with bsem:
+                    dyn = await fetch_dynamic(browser, u)
                 old = results.get(u)
                 if old is None or len(dyn.text) > len(old.text):
                     results[u] = dyn
+
+            await asyncio.gather(*(one(u) for u in need_browser))
             await browser.close()
     return results

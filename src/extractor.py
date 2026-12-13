@@ -12,7 +12,7 @@ from pydantic import BaseModel, ValidationError, field_validator
 
 from crawler import Page
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 GAP_SECONDS = float(os.environ.get("GEMINI_GAP", "6"))  # 免費額度每分鐘次數有限
 
@@ -71,9 +71,7 @@ def _enum(values):
     return {"type": "STRING", "enum": values}
 
 
-SCHEMA = {
-    "type": "OBJECT",
-    "properties": {
+JOBS_SCHEMA = {
         "jobs": {
             "type": "ARRAY",
             "items": {
@@ -96,12 +94,25 @@ SCHEMA = {
                 "required": ["role", "status", "target", "contract", "pay_type", "source_url", "source_quote"],
             },
         }
+}
+SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "studios": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {"studio": {"type": "STRING"}, **JOBS_SCHEMA},
+                "required": ["studio", "jobs"],
+            },
+        }
     },
-    "required": ["jobs"],
+    "required": ["studios"],
 }
 
-PROMPT = """你是日本動畫業界的招募資訊整理員。以下是「{name}」的招募相關頁面（可能有多頁、PDF 或圖片）。
-請只根據頁面上寫的事實，列出 2D 作画職缺（動画、動検、二原・LO、原画）。
+PROMPT = """你是日本動畫業界的招募資訊整理員。以下是幾間動畫公司的招募相關頁面（每間可能有多頁、PDF 或圖片）。
+請逐間公司、只根據該公司頁面上寫的事實，列出 2D 作画職缺（動画、動検、二原・LO、原画）。
+回傳的 studios 要包含下面每一間公司（studio 填「## 公司：」後面的名字，一字不改），沒有職缺的公司 jobs 給空陣列。
 
 規則：
 - 一個職種一筆。「動画・原画」寫在同一個職缺裡就拆成兩筆。作監、演出、3DCG、製作進行、撮影、仕上、背景不要列。
@@ -114,7 +125,7 @@ PROMPT = """你是日本動畫業界的招募資訊整理員。以下是「{name
 - note：其他重要條件，30 字內（裁量労働、試用期間、計酬細節等）。
 - source_url：這筆資訊來自哪個網址（從下面的「網址：」挑）。
 - source_quote：從頁面原文「一字不改」複製最能支持薪資或招募條件的一句（60 字內）。PDF 或圖片則照圖上文字抄。
-- 找不到任何 2D 作画職缺就回傳空的 jobs。絕對不要猜。
+- 找不到任何 2D 作画職缺就回傳空的 jobs。絕對不要猜，也不要把別間公司的資訊混進來。
 
 {pages}
 """
@@ -124,22 +135,41 @@ def _norm(s: str) -> str:
     return re.sub(r"[\s,，、。・:：()（）「」]", "", s)
 
 
-def extract(name: str, pages: list[Page], api_key: str) -> list[dict]:
-    parts: list[dict] = []
-    blocks = []
-    for p in pages:
-        if p.text and p.text != "(PDF)":
-            blocks.append(f"=== 網址：{p.url} ===\n{p.text}")
-        else:
-            blocks.append(f"=== 網址：{p.url} ===\n（內容見附件）")
-    parts.append({"text": PROMPT.format(name=name, pages="\n\n".join(blocks))})
-    for p in pages:
-        if p.pdf:
-            parts.append({"inline_data": {"mime_type": "application/pdf",
-                                          "data": base64.b64encode(p.pdf).decode()}})
-        for mime, b in p.images:
-            parts.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(b).decode()}})
+BATCH_CHARS = int(os.environ.get("GEMINI_BATCH_CHARS", "60000"))
+BATCH_MAX = int(os.environ.get("GEMINI_BATCH_MAX", "8"))
 
+
+def batches(items: list[tuple[str, list[Page]]]):
+    """把多間公司打包成一次呼叫，省每日次數額度。"""
+    cur, size = [], 0
+    for name, pages in items:
+        n = sum(len(p.text) for p in pages) + 3000 * sum(bool(p.pdf or p.images) for p in pages)
+        if cur and (size + n > BATCH_CHARS or len(cur) >= BATCH_MAX):
+            yield cur
+            cur, size = [], 0
+        cur.append((name, pages))
+        size += n
+    if cur:
+        yield cur
+
+
+def extract_batch(batch: list[tuple[str, list[Page]]], api_key: str) -> dict[str, list[dict]]:
+    blocks, files = [], []
+    for name, pages in batch:
+        blocks.append(f"## 公司：{name}")
+        for p in pages:
+            if p.text and p.text != "(PDF)":
+                blocks.append(f"=== 網址：{p.url} ===\n{p.text}")
+            else:
+                blocks.append(f"=== 網址：{p.url} ===\n（內容見附件，附件標記：{name}）")
+            if p.pdf or p.images:
+                files.append({"text": f"以下附件屬於「{name}」，來自 {p.url}"})
+            if p.pdf:
+                files.append({"inline_data": {"mime_type": "application/pdf",
+                                              "data": base64.b64encode(p.pdf).decode()}})
+            for mime, b in p.images:
+                files.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(b).decode()}})
+    parts = [{"text": PROMPT.format(pages="\n\n".join(blocks))}] + files
     body = {
         "contents": [{"parts": parts}],
         "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
@@ -147,19 +177,28 @@ def extract(name: str, pages: list[Page], api_key: str) -> list[dict]:
     }
     data = _call(body, api_key)
     raw = json.loads(data["candidates"][0]["content"]["parts"][0]["text"])
+    by_name = {r.get("studio", ""): r.get("jobs", []) for r in raw.get("studios", [])}
 
-    all_text = _norm(" ".join(p.text for p in pages))
-    has_binary = any(p.pdf or p.images for p in pages)
-    jobs = []
-    for j in raw.get("jobs", []):
-        try:
-            job = Job(**j)
-        except ValidationError:
-            continue
-        q = _norm(job.source_quote)
-        job.quote_verified = bool(q) and (q in all_text or has_binary)
-        jobs.append(job.model_dump())
-    return jobs
+    out: dict[str, list[dict]] = {}
+    for name, pages in batch:
+        if name not in by_name:
+            continue  # 模型漏掉這間，留到下次
+        urls = {p.url for p in pages}
+        all_text = _norm(" ".join(p.text for p in pages))
+        has_binary = any(p.pdf or p.images for p in pages)
+        jobs = []
+        for j in by_name[name]:
+            try:
+                job = Job(**j)
+            except ValidationError:
+                continue
+            if job.source_url not in urls:  # 防止別間公司的資訊混進來
+                continue
+            q = _norm(job.source_quote)
+            job.quote_verified = bool(q) and (q in all_text or has_binary)
+            jobs.append(job.model_dump())
+        out[name] = jobs
+    return out
 
 
 class QuotaExceeded(RuntimeError):

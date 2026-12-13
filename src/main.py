@@ -16,7 +16,7 @@ import httpx
 
 sys.path.insert(0, str(Path(__file__).parent))
 from crawler import fetch_all  # noqa: E402
-from extractor import MODEL, QuotaExceeded, extract  # noqa: E402
+from extractor import MODEL, QuotaExceeded, batches, extract_batch  # noqa: E402
 import time  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
@@ -89,12 +89,11 @@ def main() -> None:
     pages = asyncio.run(fetch_all(urls, force))
     print(f"抓完 {len(urls)} 個網址，用了 {time.monotonic() - t0:.0f} 秒；模型 {MODEL}", flush=True)
     budget_end = time.monotonic() + float(os.environ.get("EXTRACT_MINUTES", "25")) * 60
-    stop_reason = ""
 
-    out = []
+    # 第一輪：整理每間公司的抓取結果，找出內容有變的公司
+    recs, todo = [], []
     for s in studios:
         prev = old.get(s["name"], {})
-        prev_jobs = prev.get("jobs", [])
         ok_pages, failed = [], []
         for src in s["sources"]:
             p = pages[src["url"]]
@@ -107,42 +106,58 @@ def main() -> None:
                 failed.append(src["url"])
                 st.update(fails=st.get("fails", 0) + 1, status=p.status)
             src["fails"] = st["fails"]
-
         combined = hashlib.sha256("".join(sorted(p.fingerprint for p in ok_pages)).encode()).hexdigest()
-        rec = {**s, "jobs": prev_jobs, "checked_at": now,
-               "extracted_at": prev.get("extracted_at", ""), "error": ""}
-        changed = combined != prev.get("fingerprint")
-        if ok_pages and changed and not stop_reason and time.monotonic() > budget_end:
-            stop_reason = "這次時間用完"
-        if ok_pages and changed:
-            if not api_key:
-                rec["error"] = "沒有 GEMINI_API_KEY，沒更新內容"
-            elif stop_reason:
-                rec["error"] = f"{stop_reason}，下次執行再處理"
-            else:
-                try:
-                    t1 = time.monotonic()
-                    jobs = extract(s["name"], ok_pages, api_key)
-                    print(f"  {s['name']}：{len(jobs)} 筆（{time.monotonic() - t1:.0f} 秒）", flush=True)
-                    # 這次抓失敗的網址，沿用上次從那裡抽到的職缺
-                    jobs += [j for j in prev_jobs if j["source_url"] in failed]
-                    rec.update(jobs=jobs, extracted_at=now, fingerprint=combined)
-                except QuotaExceeded:
-                    stop_reason = "Gemini 今天的免費額度用完"
-                    rec["error"] = f"{stop_reason}，下次執行再處理"
-                    print("  " + stop_reason, flush=True)
-                except Exception as e:  # noqa: BLE001
-                    rec["error"] = f"Gemini 失敗：{type(e).__name__}"
-                    print(s["name"], rec["error"], e, file=sys.stderr)
-        else:
-            rec["fingerprint"] = prev.get("fingerprint", "")
+        rec = {**s, "jobs": prev.get("jobs", []), "checked_at": now,
+               "extracted_at": prev.get("extracted_at", ""), "error": "",
+               "fingerprint": prev.get("fingerprint", "")}
         if not ok_pages and s["sources"]:
             rec["error"] = "所有網址都抓不到，沿用上次資料"
+        elif ok_pages and combined != rec["fingerprint"]:
+            todo.append((rec, ok_pages, failed, combined))
+            rec["error"] = "內容有變，還沒交給 Gemini" if api_key else "沒有 GEMINI_API_KEY，沒更新內容"
+        recs.append(rec)
 
-        kinds = {src["url"]: src["kind"] for src in s["sources"]}
+    # 第二輪：把有變的公司打包交給 Gemini
+    print(f"內容有變的公司：{len(todo)} 間", flush=True)
+    if api_key and todo:
+        lookup = {rec["name"]: (rec, ok, failed, comb) for rec, ok, failed, comb in todo}
+        for batch in batches([(rec["name"], ok) for rec, ok, _, _ in todo]):
+            if time.monotonic() > budget_end:
+                for name, _ in batch:
+                    lookup[name][0]["error"] = "這次時間用完，下次執行再處理"
+                continue
+            names = "、".join(n for n, _ in batch)
+            try:
+                t1 = time.monotonic()
+                result = extract_batch(batch, api_key)
+                print(f"  {len(batch)} 間（{time.monotonic() - t1:.0f} 秒）：{names}", flush=True)
+            except QuotaExceeded:
+                print("  Gemini 今天的額度用完，剩下的下次處理", flush=True)
+                for rec, _, _, _ in todo:
+                    if rec["error"] == "內容有變，還沒交給 Gemini":
+                        rec["error"] = "Gemini 今天的額度用完，下次執行再處理"
+                break
+            except Exception as e:  # noqa: BLE001
+                print(f"  失敗 {type(e).__name__}：{e}；{names}", file=sys.stderr, flush=True)
+                for name, _ in batch:
+                    lookup[name][0]["error"] = f"Gemini 失敗：{type(e).__name__}"
+                continue
+            for name, _ in batch:
+                rec, _, failed, comb = lookup[name]
+                if name not in result:
+                    rec["error"] = "Gemini 漏掉這間，下次再試"
+                    continue
+                # 這次抓失敗的網址，沿用上次從那裡抽到的職缺
+                jobs = result[name] + [j for j in rec["jobs"] if j["source_url"] in failed]
+                rec.update(jobs=jobs, extracted_at=now, fingerprint=comb, error="")
+
+    out = []
+    for rec in recs:
+        prev_jobs = old.get(rec["name"], {}).get("jobs", [])
+        kinds = {src["url"]: src["kind"] for src in rec["sources"]}
         first_seen = {j["key"]: j.get("first_seen", now) for j in prev_jobs if "key" in j}
         for j in rec["jobs"]:
-            j["key"] = job_key(s["name"], j)
+            j["key"] = job_key(rec["name"], j)
             j["first_seen"] = first_seen.get(j["key"], now)
             j["source_kind"] = kinds.get(j["source_url"], "官網")
         out.append(rec)
