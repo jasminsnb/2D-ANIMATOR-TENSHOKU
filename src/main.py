@@ -16,7 +16,8 @@ import httpx
 
 sys.path.insert(0, str(Path(__file__).parent))
 from crawler import fetch_all  # noqa: E402
-from extractor import extract  # noqa: E402
+from extractor import MODEL, QuotaExceeded, extract  # noqa: E402
+import time  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
@@ -84,7 +85,11 @@ def main() -> None:
 
     urls = [src["url"] for s in studios for src in s["sources"]]
     force = {src["url"] for s in studios for src in s["sources"] if src["browser"]}
+    t0 = time.monotonic()
     pages = asyncio.run(fetch_all(urls, force))
+    print(f"抓完 {len(urls)} 個網址，用了 {time.monotonic() - t0:.0f} 秒；模型 {MODEL}", flush=True)
+    budget_end = time.monotonic() + float(os.environ.get("EXTRACT_MINUTES", "25")) * 60
+    stop_reason = ""
 
     out = []
     for s in studios:
@@ -107,15 +112,25 @@ def main() -> None:
         rec = {**s, "jobs": prev_jobs, "checked_at": now,
                "extracted_at": prev.get("extracted_at", ""), "error": ""}
         changed = combined != prev.get("fingerprint")
+        if ok_pages and changed and not stop_reason and time.monotonic() > budget_end:
+            stop_reason = "這次時間用完"
         if ok_pages and changed:
             if not api_key:
                 rec["error"] = "沒有 GEMINI_API_KEY，沒更新內容"
+            elif stop_reason:
+                rec["error"] = f"{stop_reason}，下次執行再處理"
             else:
                 try:
+                    t1 = time.monotonic()
                     jobs = extract(s["name"], ok_pages, api_key)
+                    print(f"  {s['name']}：{len(jobs)} 筆（{time.monotonic() - t1:.0f} 秒）", flush=True)
                     # 這次抓失敗的網址，沿用上次從那裡抽到的職缺
                     jobs += [j for j in prev_jobs if j["source_url"] in failed]
                     rec.update(jobs=jobs, extracted_at=now, fingerprint=combined)
+                except QuotaExceeded:
+                    stop_reason = "Gemini 今天的免費額度用完"
+                    rec["error"] = f"{stop_reason}，下次執行再處理"
+                    print("  " + stop_reason, flush=True)
                 except Exception as e:  # noqa: BLE001
                     rec["error"] = f"Gemini 失敗：{type(e).__name__}"
                     print(s["name"], rec["error"], e, file=sys.stderr)

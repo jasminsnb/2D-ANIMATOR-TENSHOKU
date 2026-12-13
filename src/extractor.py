@@ -162,13 +162,25 @@ def extract(name: str, pages: list[Page], api_key: str) -> list[dict]:
     return jobs
 
 
+class QuotaExceeded(RuntimeError):
+    """今天的免費額度用完了，剩下的公司留到下次。"""
+
+
 def _call(body: dict, api_key: str) -> dict:
     url = API.format(m=MODEL)
-    for attempt in range(5):
+    for attempt in range(4):
         r = httpx.post(url, json=body, headers={"x-goog-api-key": api_key}, timeout=120)
-        if r.status_code in (429, 500, 503):
-            time.sleep(min(60, 10 * (attempt + 1)))
+        if r.status_code == 429:
+            print(f"  Gemini 429：{r.text[:300]}", flush=True)
+            if "PerDay" in r.text or "per day" in r.text.lower():
+                raise QuotaExceeded(r.text[:200])
+            time.sleep(min(60, 15 * (attempt + 1)))
             continue
+        if r.status_code in (500, 503):
+            time.sleep(10 * (attempt + 1))
+            continue
+        if r.status_code >= 400:
+            print(f"  Gemini {r.status_code}：{r.text[:300]}", flush=True)
         r.raise_for_status()
         time.sleep(GAP_SECONDS)
         return r.json()
