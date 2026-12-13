@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 20:46",
+ "updated": "2026-12-13 21:03",
  "studios": [
   {
    "name": "Yostar Pictures",
@@ -22,10 +22,50 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 27.7,
+     "fixed_overtime_hours": 45.0,
+     "promotion_training": "",
+     "experience": "経験者・新卒どちらも可",
+     "note": "試用期間6ヶ月",
+     "source_url": "https://yostar-pictures.co.jp/recruit/detail/animator/",
+     "source_quote": "月給 277000円～ \n固定残業代（45h）：72052円を含む",
+     "quote_verified": true,
+     "key": "b1f7f7bc5ead",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "プロ・フリーランス",
+     "note": "プロジェクト毎の業務委託",
+     "source_url": "https://yostar-pictures.co.jp/recruit/detail/animator/",
+     "source_quote": "既に映像業界のプロとして活躍されている方やフリーランスの方は、ぜひお力をお貸し下さい。",
+     "quote_verified": true,
+     "key": "b1f7f7bc5ead",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "e8e49bc1ee88c5c5d529153c719cf8df07b72ba8fc4e8b4d0e2256ce7d715ee7"
   },
   {
    "name": "アクタス",
@@ -48,9 +88,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "3246732798332d175895c6fea4c7cdd043178dc1db96cde1d4675010e501d327"
   },
   {
    "name": "ライデンフィルム",
@@ -77,13 +118,72 @@
      "status": "ReadTimeout",
      "method": "static",
      "ok": false,
-     "fails": 2
+     "fails": 3
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "作画・イラスト業務経験者",
+     "note": "試用期間あり",
+     "source_url": "https://lidenfilms.jp/recruit/midcareer/multiple-drawing/",
+     "source_quote": "アニメーション制作における動画・動画検査・原画・作画監督業務など",
+     "quote_verified": true,
+     "key": "9742fad62471",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "作画・イラスト業務経験者",
+     "note": "試用期間あり",
+     "source_url": "https://lidenfilms.jp/recruit/midcareer/multiple-drawing/",
+     "source_quote": "アニメーション制作における動画・動画検査・原画・作画監督業務など",
+     "quote_verified": true,
+     "key": "068d52ab32fb",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "作画・イラスト業務経験者",
+     "note": "試用期間あり",
+     "source_url": "https://lidenfilms.jp/recruit/midcareer/multiple-drawing/",
+     "source_quote": "アニメーション制作における動画・動画検査・原画・作画監督業務など",
+     "quote_verified": true,
+     "key": "7578ddc84eba",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "8cae34bc6d0a31590f13905b0652da5de80e0f46a32670db47777eb059338320"
   },
   {
    "name": "Lay-duce",
@@ -125,10 +225,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 22.5267,
+     "fixed_overtime_hours": 8.0,
+     "promotion_training": "教育環境あり",
+     "experience": "未経験OK",
+     "note": "試用期間6ヶ月、正社員登用あり",
+     "source_url": "https://en-gage.net/lay-duce/work_6515871/",
+     "source_quote": "月給 225,267円 ～ 225,267円 （※想定年収 2,703,204円 ～ ）",
+     "quote_verified": true,
+     "key": "1ce05c18fc28",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "f82f2245ea15ede875a45b44b0253d24a0d32cf404cf97fef09b4c7551ed9641"
   },
   {
    "name": "タツノコプロ",
@@ -150,10 +271,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "固定月額報酬",
+     "monthly_min_man": 20.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "作画経験のある方",
+     "note": "業務開始2〜3ヶ月後正社員登用面談あり",
+     "source_url": "https://tatsunoko.co.jp/recruit/career/career2",
+     "source_quote": "月額 200,000円 ～ 400,000円",
+     "quote_verified": true,
+     "key": "663e8581f573",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "b247ac256794fc415d642c40f5edd4ce4e848cbafc019590b55c5135eaec8013"
   },
   {
    "name": "david production",
@@ -176,9 +318,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "1eca5b6c6a28defd3ba6070979dac059c14f5496387a0f13c5da209d4f45ab52"
   },
   {
    "name": "スタジオ雲雀",
@@ -201,9 +344,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "7ae1a016ee6f9ff8821ce1d80744320fe9daf2649d8c8a52d5530acf44131980"
   },
   {
    "name": "MAPPA",
@@ -232,13 +376,72 @@
      "status": "ReadTimeout",
      "method": "static",
      "ok": false,
-     "fails": 2
+     "fails": 3
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 26.0912,
+     "fixed_overtime_hours": 20.0,
+     "promotion_training": "",
+     "experience": "実務経験2年以上",
+     "note": "試用期間6ヶ月",
+     "source_url": "https://www.mappa.co.jp/recruit/",
+     "source_quote": "[経験者中途]アニメーター実務経験が2年以上、または同等のスキルのある方",
+     "quote_verified": true,
+     "key": "2f6f3a8181ba",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 26.0912,
+     "fixed_overtime_hours": 20.0,
+     "promotion_training": "",
+     "experience": "実務経験2年以上",
+     "note": "試用期間6ヶ月",
+     "source_url": "https://www.mappa.co.jp/recruit/",
+     "source_quote": "[経験者中途]アニメーター実務経験が2年以上、または同等のスキルのある方",
+     "quote_verified": true,
+     "key": "a331825fbe05",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 26.0912,
+     "fixed_overtime_hours": 20.0,
+     "promotion_training": "",
+     "experience": "実務経験2年以上",
+     "note": "試用期間6ヶ月",
+     "source_url": "https://www.mappa.co.jp/recruit/",
+     "source_quote": "[経験者中途]アニメーター実務経験が2年以上、または同等のスキルのある方",
+     "quote_verified": true,
+     "key": "52b14a933008",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "b833f4f816e1d5c62d42e532f351d217ba8eaf5c89d999848070fee9e504e70d"
   },
   {
    "name": "BUG FILMS",
@@ -260,10 +463,69 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "募集職種における業務経験",
+     "note": "試用期間6ヶ月、正社員登用あり",
+     "source_url": "https://www.bugfilms.jp/recruit/",
+     "source_quote": "募集職種（動画検査または原画、作監）における業務経験",
+     "quote_verified": true,
+     "key": "1c78c220c941",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "募集職種における業務経験",
+     "note": "試用期間6ヶ月、正社員登用あり",
+     "source_url": "https://www.bugfilms.jp/recruit/",
+     "source_quote": "募集職種（動画検査または原画、作監）における業務経験",
+     "quote_verified": true,
+     "key": "4f2c58983375",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "募集職種における業務経験",
+     "note": "試用期間6ヶ月、正社員登用あり",
+     "source_url": "https://www.bugfilms.jp/recruit/",
+     "source_quote": "募集職種（動画検査または原画、作監）における業務経験",
+     "quote_verified": true,
+     "key": "7e6e53b480a4",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "a82107e8f0c4a9dbf8a44cbfa4c27e2ce06747f6ff7f5ff161604cd4b58c43bc"
   },
   {
    "name": "ジェノスタジオ",
@@ -295,10 +557,69 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 27.8,
+     "fixed_overtime_hours": 45.0,
+     "promotion_training": "正社員登用制度",
+     "experience": "募集職種における業務経験が有ること",
+     "note": "試用期間6ヶ月、正社員登用制度あり",
+     "source_url": "https://hrmos.co/pages/twinengine/jobs/03_01_02_02",
+     "source_quote": "月給：278,000円（基本給205,000円、固定残業代73,000円）以上",
+     "quote_verified": true,
+     "key": "99bc1b036f3f",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 27.8,
+     "fixed_overtime_hours": 45.0,
+     "promotion_training": "正社員登用制度",
+     "experience": "募集職種における業務経験が有ること",
+     "note": "試用期間6ヶ月、正社員登用制度あり",
+     "source_url": "https://hrmos.co/pages/twinengine/jobs/03_01_02_02",
+     "source_quote": "月給：278,000円（基本給205,000円、固定残業代73,000円）以上",
+     "quote_verified": true,
+     "key": "e7d65c8ac05f",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 27.8,
+     "fixed_overtime_hours": 45.0,
+     "promotion_training": "正社員登用制度",
+     "experience": "募集職種における業務経験が有ること",
+     "note": "試用期間6ヶ月、正社員登用制度あり",
+     "source_url": "https://hrmos.co/pages/twinengine/jobs/03_01_02_02",
+     "source_quote": "月給：278,000円（基本給205,000円、固定残業代73,000円）以上",
+     "quote_verified": true,
+     "key": "ba2bc5a6978d",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "60de835eb8071a14361f5e0664905586a02278dbead8568775e0bf48254a14f3"
   },
   {
    "name": "スタジオM2",
@@ -327,13 +648,34 @@
      "status": "ReadTimeout",
      "method": "static",
      "ok": false,
-     "fails": 2
+     "fails": 3
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "正社員制度",
+     "experience": "経験者 優遇",
+     "note": "正社員制度あり",
+     "source_url": "https://studio-m2.net/",
+     "source_quote": "アニメーター、美術: ポートフォリオ及び弊社実技試験により決定",
+     "quote_verified": true,
+     "key": "cd7809a57bb6",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "bf2373f40a0caffce6912955e6a309b0b7361d2ae1965cadeb96ba1e89c05392"
   },
   {
    "name": "E&H production",
@@ -353,10 +695,69 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員／契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 29.2,
+     "fixed_overtime_hours": 45.0,
+     "promotion_training": "正社員登用",
+     "experience": "デッサン力、アナトミー、パースに関する知識",
+     "note": "試用期間3ヶ月、正社員登用の場合あり",
+     "source_url": "https://e-h-pro.co.jp/recruit/",
+     "source_quote": "月給292,000円～（経験・能力により考慮） ※みなし残業手当（時間外労働の有無に関わらず45時間分の時間外手当）含む",
+     "quote_verified": true,
+     "key": "b0f6fdc43350",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員／契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 29.2,
+     "fixed_overtime_hours": 45.0,
+     "promotion_training": "正社員登用",
+     "experience": "デッサン力、アナトミー、パースに関する知識",
+     "note": "試用期間3ヶ月、正社員登用の場合あり",
+     "source_url": "https://e-h-pro.co.jp/recruit/",
+     "source_quote": "月給292,000円～（経験・能力により考慮） ※みなし残業手当（時間外労働の有無に関わらず45時間分の時間外手当）含む",
+     "quote_verified": true,
+     "key": "4e47a89ae016",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員／契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 29.2,
+     "fixed_overtime_hours": 45.0,
+     "promotion_training": "正社員登用",
+     "experience": "デッサン力、アナトミー、パースに関する知識",
+     "note": "試用期間3ヶ月、正社員登用の場合あり",
+     "source_url": "https://e-h-pro.co.jp/recruit/",
+     "source_quote": "月給292,000円～（経験・能力により考慮） ※みなし残業手当（時間外労働の有無に関わらず45時間分の時間外手当）含む",
+     "quote_verified": true,
+     "key": "acf0b6afee93",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "2f387944d010dbffe67cfbd7d06f8156172618e9e05baa1d4cf1860f0baebdec"
   },
   {
    "name": "キネマシトラス",
@@ -398,10 +799,107 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "✕",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 24.12,
+     "fixed_overtime_hours": 15.0,
+     "promotion_training": "研修有・ステップアップ",
+     "experience": "成人（18歳以上）していること",
+     "note": "募集締め切りました。正社員登用あり",
+     "source_url": "https://kinemacitrus.biz/recruit_new/entry/",
+     "source_quote": "・入社時（作画研修職）月額 241,200円（固定残業代15時間を含む）",
+     "quote_verified": true,
+     "key": "a8d5b9c276a0",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "原画",
+     "status": "✕",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 24.12,
+     "fixed_overtime_hours": 15.0,
+     "promotion_training": "研修有・ステップアップ",
+     "experience": "成人（18歳以上）していること",
+     "note": "募集締め切りました。正社員登用あり",
+     "source_url": "https://kinemacitrus.biz/recruit_new/entry/",
+     "source_quote": "・入社時（作画研修職）月額 241,200円（固定残業代15時間を含む）",
+     "quote_verified": true,
+     "key": "e072ceb7a566",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "固定月額報酬",
+     "monthly_min_man": 23.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "社員登用制度あり",
+     "experience": "商業用アニメーションの作画経験がある方",
+     "note": "社員登用制度あり、月額報酬制",
+     "source_url": "https://en-gage.net/kinemacitrus_jobs/work_3182389",
+     "source_quote": "月給 230,000円 ～ 400,000円 （※想定年収 2,760,000円 ～ 4,800,000円）",
+     "quote_verified": true,
+     "key": "7e7764d8037d",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    },
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "固定月額報酬",
+     "monthly_min_man": 23.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "社員登用制度あり",
+     "experience": "商業用アニメーションの作画経験がある方",
+     "note": "社員登用制度あり、月額報酬制",
+     "source_url": "https://en-gage.net/kinemacitrus_jobs/work_3182389",
+     "source_quote": "月給 230,000円 ～ 400,000円 （※想定年収 2,760,000円 ～ 4,800,000円）",
+     "quote_verified": true,
+     "key": "064e771fe652",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "固定月額報酬",
+     "monthly_min_man": 23.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "社員登用制度あり",
+     "experience": "商業用アニメーションの作画経験がある方",
+     "note": "社員登用制度あり、月額報酬制",
+     "source_url": "https://en-gage.net/kinemacitrus_jobs/work_3182389",
+     "source_quote": "月給 230,000円 ～ 400,000円 （※想定年収 2,760,000円 ～ 4,800,000円）",
+     "quote_verified": true,
+     "key": "38281e8ed262",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "625901fcddffe1a2cf79272c9d8334f1e7cf237b63b794754bcd1b2166a01d64"
   },
   {
    "name": "feel.",
@@ -423,10 +921,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "保底＋出来高",
+     "monthly_min_man": 16.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "キャリアアップ",
+     "experience": "動画経験（1~3年程度）のある方",
+     "note": "研修期間3カ月前後あり",
+     "source_url": "https://www.feel-ing.com/recruit/",
+     "source_quote": "研修終了後：固定報酬160,000円＋（176枚以上から単価600円×出来高）",
+     "quote_verified": true,
+     "key": "b7eab9aef071",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "2d23b40d730ea1db05a57c1f37eb7a6367adeee72abd454beb8c8ae3eb172184"
   },
   {
    "name": "Studio Kurm",
@@ -468,10 +987,88 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "固定月薪",
+     "monthly_min_man": 35.8,
+     "fixed_overtime_hours": null,
+     "promotion_training": "年2回昇給",
+     "experience": "2028年4月以降に入社が可能な学生（既卒可）",
+     "note": "年俸制、年に2回査定面談・昇給",
+     "source_url": "https://ca-animation-recruit.jp/",
+     "source_quote": "初任給：35万8000円～/月（年俸制429.6万円～）",
+     "quote_verified": true,
+     "key": "3850e378f0c9",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "年2回昇給",
+     "experience": "動画マンとしての実務経験（作品クレジットをお持ちの方）",
+     "note": "正社員・契約社員どちらかでの採用",
+     "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_08",
+     "source_quote": "年収 ※オファーの提示方法：年俸制 （年俸には、所定の時間外勤務手当・深夜勤務手当を含む）",
+     "quote_verified": true,
+     "key": "2827ef027b5a",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    },
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "年2回昇給",
+     "experience": "第二新卒枠、学生時代に学んでいた方も歓迎",
+     "note": "第二新卒枠、2/15締切",
+     "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14",
+     "source_quote": "年収 ※オファーの提示方法：年俸制 （年俸には、所定の時間外勤務手当・深夜勤務手当を含む）",
+     "quote_verified": true,
+     "key": "d5654fbc4458",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "年2回昇給",
+     "experience": "第二新卒枠、学生時代に学んでいた方も歓迎",
+     "note": "第二新卒枠、2/15締切",
+     "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14",
+     "source_quote": "年収 ※オファーの提示方法：年俸制 （年俸には、所定の時間外勤務手当・深夜勤務手当を含む）",
+     "quote_verified": true,
+     "key": "e4cd288919fd",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "dcb87889870a5d4d4ce84da1d6a986afced7e8f40ab1225de60e980fc34002f1"
   },
   {
    "name": "CA Soa",
@@ -513,10 +1110,88 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "固定月薪",
+     "monthly_min_man": 35.8,
+     "fixed_overtime_hours": null,
+     "promotion_training": "年2回昇給",
+     "experience": "2028年4月以降に入社が可能な学生（既卒可）",
+     "note": "年俸制、年に2回査定面談・昇給",
+     "source_url": "https://ca-animation-recruit.jp/",
+     "source_quote": "初任給：35万8000円～/月（年俸制429.6万円～）",
+     "quote_verified": true,
+     "key": "4ecff99bcb1a",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "固定月薪",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "年2回昇給",
+     "experience": "動画検査としての実務経験、デジタル作画経験",
+     "note": "業務委託希望はお問合せ下さい",
+     "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_08",
+     "source_quote": "年収 ※オファーの提示方法：年俸制 ※経験・能力を考慮の上",
+     "quote_verified": true,
+     "key": "fb25604709dc",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "固定月薪",
+     "monthly_min_man": 33.33,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "TVまたは劇場アニメーション制作において原画・作画監督・動画検査の作業経験がある方",
+     "note": "エージェント求人記載の想定年収より算出",
+     "source_url": "https://directscout.recruit.co.jp/job_descriptions/12333586",
+     "source_quote": "400万円〜800万円",
+     "quote_verified": true,
+     "key": "c8a8b88de95f",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "固定月薪",
+     "monthly_min_man": 33.33,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "TVまたは劇場アニメーション制作において原画・作画監督・動画検査の作業経験がある方",
+     "note": "エージェント求人記載の想定年収より算出",
+     "source_url": "https://directscout.recruit.co.jp/job_descriptions/12333586",
+     "source_quote": "400万円〜800万円",
+     "quote_verified": true,
+     "key": "e6df97fc0b5c",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "d249e0f53301d1084f154f3c97dd3508c27dbc92789956732f99fae9da8f59ed"
   },
   {
    "name": "パッショーネ",
@@ -538,10 +1213,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "経験者",
+     "note": "",
+     "source_url": "https://passione-anime.com/recruit",
+     "source_quote": "TVシリーズ、及びゲーム、遊戯機器の映像制作における作画業務を担当します。",
+     "quote_verified": true,
+     "key": "cc688691cd6c",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "8409607157eae6783e023a2eec1d4f50023263892f1affffde45f155616a3ece"
   },
   {
    "name": "マッドハウス",
@@ -562,9 +1258,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "db8f4e32eb1ddd1ab2c94788139a5751c67ca331475e9988347a76db24c74a24"
   },
   {
    "name": "サイエンスSARU",
@@ -587,9 +1284,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "079a85f5a474619cb5fa9b7c70348aae2b41176f067dd7af79236cf55d0d706d"
   },
   {
    "name": "NUT",
@@ -608,11 +1306,11 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 2
+     "fails": 3
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
+   "checked_at": "2026-12-13 21:03",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -634,11 +1332,11 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 2
+     "fails": 3
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
+   "checked_at": "2026-12-13 21:03",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -657,17 +1355,17 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": true,
-     "status": "TimeoutError",
+     "status": "200",
      "method": "browser",
-     "ok": false,
-     "fails": 2
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "所有網址都抓不到，沿用上次資料",
-   "fingerprint": ""
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "567a8b28d01b48c51be92924b73f9db1ec784c15579366fca20d2dd8023c3fa1"
   },
   {
    "name": "ufotable",
@@ -687,10 +1385,69 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
+     "source_quote": "動画からスタートし、本人の能力・希望に応じ以下の役割等を担って頂きます。",
+     "quote_verified": true,
+     "key": "f0b23a4b28cb",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
+     "source_quote": "動画検査",
+     "quote_verified": true,
+     "key": "e1e1ab5e6aeb",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
+     "source_quote": "原画",
+     "quote_verified": true,
+     "key": "335d65ef284d",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "be6513b6b168774a861cc2316e1a8ccfb50b456bbf7db38218fb58f1d113a448"
   },
   {
    "name": "トムス・エンタテインメント",
@@ -713,9 +1470,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "3b6225735926ffc0bceee56b16d55b75aeaf986424b2ac1ca472196328215118"
   },
   {
    "name": "Production I.G",
@@ -748,9 +1506,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "b6a00f9712f610f8f7ba2d4d705c8cf8f4466eccf673a77c7b4022cea0e54e17"
   },
   {
    "name": "ボンズ",
@@ -773,9 +1532,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "3711b4295a430065eb64d306a8d6f733f56288cf178f3124552d1ec07b15a092"
   },
   {
    "name": "A-1 Pictures",
@@ -801,16 +1561,17 @@
      "kind": "求人網站",
      "target_hint": "中途",
      "browser": false,
-     "status": "403",
-     "method": "static",
-     "ok": false,
-     "fails": 2
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "e439c9bd7c1dc98972b1a4dbe96301df66299842c200c3a96bbf814d07ec797e"
   },
   {
    "name": "サンライズ",
@@ -842,10 +1603,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "保底＋出来高",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "動画から開始・研修3ヶ月",
+     "experience": "",
+     "note": "スタジオ常駐のフリーランス",
+     "source_url": "https://www.sunrise-inc.co.jp/animator/",
+     "source_quote": "出来高＋月額拘束料（委細面談）※交通費支給無し",
+     "quote_verified": true,
+     "key": "fb1df7bef873",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "c0aaea58501716740e675f3d869b754f65f3cae58aeb4cdd5023c6388457f36a"
   },
   {
    "name": "シャフト",
@@ -869,9 +1651,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "9309d88f4986f08548d0a2934561294abc1da8d776f00a94602c53441a7cdf09"
   },
   {
    "name": "SILVER LINK.",
@@ -894,9 +1677,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "4ce9350f753fbc97cba742efccd4434778b61b81298f03b557bb70c9fc491f84"
   },
   {
    "name": "エイトビット",
@@ -918,10 +1702,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "障がい者手帳をお持ちの方",
+     "source_url": "https://8bit-studio.co.jp/recruit/",
+     "source_quote": "有期契約社員（3ヶ月毎に更新）",
+     "quote_verified": true,
+     "key": "81d1ebd3bcce",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "c0039aa9a3796f3392e45cfd0df2170c487416d4d48551c20ea8b6d2012a99e8"
   },
   {
    "name": "ディオメディア",
@@ -944,9 +1749,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "f891cb3e31c5b0a2426b460cab274fba86f7dd411de2b406c9150de96f3198a0"
   },
   {
    "name": "サテライト",
@@ -969,9 +1775,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "124afe86fc108db9cc8d6f793857e87cda9ec35001c6b97afde6721c44122453"
   },
   {
    "name": "J.C.STAFF",
@@ -994,9 +1801,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "51ab2b5388a37f65bad83f34121038ececb2a42f4e17a566a053e698aff0bfb9"
   },
   {
    "name": "ぴえろ",
@@ -1018,10 +1826,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 21.5,
+     "fixed_overtime_hours": 20.0,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "source_url": "https://pierrot.jp/employment_grad/",
+     "source_quote": "研修終了後: 215,000円＋固定残業代 20時間分(38.393円)",
+     "quote_verified": true,
+     "key": "8b2725f03f49",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "4da4e14ecf0f154ed84ff0dae407a595ef453db2aeebb4245127ed361e326f8c"
   },
   {
    "name": "スタジオバインド",
@@ -1040,11 +1869,11 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 2
+     "fails": 3
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
+   "checked_at": "2026-12-13 21:03",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -1079,10 +1908,50 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "動画検査経験1年以上",
+     "note": "試用期間3ヶ月",
+     "source_url": "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB%E6%A4%9C%E6%9F%BB%E4%B8%AD%E9%80%94%E6%8E%A1%E7%94%A8/",
+     "source_quote": "動画検査経験が1年以上ある方、又は、それに準じる資質のある方",
+     "quote_verified": true,
+     "key": "30b1fc626663",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "試用期間最長3か月",
+     "source_url": "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB2025%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8/",
+     "source_quote": "給与：応相談 ※交通費別途支給",
+     "quote_verified": true,
+     "key": "6f0f6fe6f301",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "2cc8a93d649c88026d723ad69042dfe911753926f2ffdae8a980d18462c7a563"
   },
   {
    "name": "CloverWorks",
@@ -1115,9 +1984,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "369ad84763a82277514611d5488ac22e124b9f8cdbd1fc4c836b2567ce4edddb"
   },
   {
    "name": "ドライブ",
@@ -1139,10 +2009,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "保底＋出来高",
+     "monthly_min_man": 20.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "在宅作業可",
+     "source_url": "https://drive-music.jp/career_job_details",
+     "source_quote": "原画：20万円～50万円",
+     "quote_verified": true,
+     "key": "6e6a54a0f393",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "ef8e34e010ba9af2040f40edecec8291f6592566e0cd9dd168534b44af634c76"
   },
   {
    "name": "Qzil.la",
@@ -1160,17 +2051,17 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": true,
-     "status": "TimeoutError",
+     "status": "200",
      "method": "browser",
-     "ok": false,
-     "fails": 2
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "所有網址都抓不到，沿用上次資料",
-   "fingerprint": ""
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "9af524e6f959917e9cfa9ec3d3e4c9241b13dca30bcbe65d0320204cb9e8b47f"
   },
   {
    "name": "WIT STUDIO",
@@ -1202,10 +2093,50 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 24.3,
+     "fixed_overtime_hours": 30.0,
+     "promotion_training": "",
+     "experience": "",
+     "note": "試用期間3ヶ月",
+     "source_url": "https://recruit.witstudio.co.jp/job/job-11",
+     "source_quote": "月額243,000円 【内訳】 ・基本給196,500円 ・職務手当46,500円を時間外労働の有無にかかわらず、30時間分の時間外手当として支給",
+     "quote_verified": true,
+     "key": "533ab1fbd596",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 24.3,
+     "fixed_overtime_hours": 30.0,
+     "promotion_training": "",
+     "experience": "",
+     "note": "試用期間3ヶ月",
+     "source_url": "https://recruit.witstudio.co.jp/job/job-12",
+     "source_quote": "月額243,000円 【内訳】 ・基本給196,500円 ・職務手当46,500円を時間外労働の有無にかかわらず、30時間分の時間外手当として支給",
+     "quote_verified": true,
+     "key": "a673ca28cc91",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "ec95b424575e8d5e2df79a02acdc4e62da194910d6b4211e99ff3898e7cb0d4f"
   },
   {
    "name": "MAHO FILM",
@@ -1226,9 +2157,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "de7762e8f47221ae258f8cafaff817bc96222ab3abf12ab5e841cb530f003af0"
   },
   {
    "name": "ANDENT",
@@ -1248,10 +2180,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "固定月薪",
+     "monthly_min_man": 29.16,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "3DCG/デジタル作画",
+     "source_url": "https://herp.careers/careers/companies/andent2026/jobs",
+     "source_quote": "年収350～1,000万円",
+     "quote_verified": true,
+     "key": "ea80e4bab1a4",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "求人網站"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "6ab6dfab240d42138432166c643699ba894cca817db2b0a843a1ecf528785455"
   },
   {
    "name": "アルボアニメーション",
@@ -1272,9 +2225,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "c8e348106d3b234da15365f966ca9132909a9bd7f44c26fd71ca4567083c4b58"
   },
   {
    "name": "動画工房",
@@ -1304,10 +2258,50 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 23.14,
+     "fixed_overtime_hours": 20.0,
+     "promotion_training": "正社員登用有",
+     "experience": "",
+     "note": "試用期間2〜8ヶ月、正社員登用有",
+     "source_url": "https://www.dogakobo.com/recruit/pdf/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC(2027%E6%96%B0%E5%8D%92).pdf",
+     "source_quote": "231,400円（20時間分の固定残業代含む）",
+     "quote_verified": true,
+     "key": "265be9e32b49",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 23.14,
+     "fixed_overtime_hours": 20.0,
+     "promotion_training": "正社員登用有",
+     "experience": "",
+     "note": "試用期間2〜8ヶ月、正社員登用有",
+     "source_url": "https://www.dogakobo.com/recruit/pdf/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC(2027%E6%96%B0%E5%8D%92).pdf",
+     "source_quote": "231,400円（20時間分の固定残業代含む）",
+     "quote_verified": true,
+     "key": "a0b8ff968f86",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "df78f18e1841bf37e66229c5e7eb8c974b9de37561b7e24d1b4f3486cfeba723"
   },
   {
    "name": "スタジオコロリド",
@@ -1327,10 +2321,50 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "保底＋出来高",
+     "monthly_min_man": 20.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "有研修",
+     "experience": "",
+     "note": "TVPaint使用、研修期間有",
+     "source_url": "https://colorido.co.jp/recruit/",
+     "source_quote": "基本報酬20万＋作業出来高により算出",
+     "quote_verified": true,
+     "key": "4c33a6db8d92",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "純出来高",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "有研修",
+     "experience": "経験者応募可",
+     "note": "研修期間有",
+     "source_url": "https://colorido.co.jp/recruit/",
+     "source_quote": "経験・実績に応じて弊社の規定により算出",
+     "quote_verified": true,
+     "key": "937c333cb50a",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "c4e364ef57078f2f6183dbfc0ca36c2698f344803ca4982b9a6a3b78eac3347a"
   },
   {
    "name": "CoMix Wave Films",
@@ -1351,9 +2385,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "b35b89ae8bdf029ef4dbe319c48fd6ff6304973cbbccfbabe87c15483888bb22"
   },
   {
    "name": "TRIGGER",
@@ -1374,9 +2409,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "af29c092a42ea19b7668d577a0ff9b47795f2213e3a33b0341258ac10dcb30f9"
   },
   {
    "name": "亜細亜堂",
@@ -1390,17 +2426,37 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": true,
-     "status": "TimeoutError",
+     "status": "200",
      "method": "browser",
-     "ok": false,
-     "fails": 2
+     "ok": true,
+     "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "所有網址都抓不到，沿用上次資料",
-   "fingerprint": ""
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "source_url": "https://ajiado.co.jp/recruit",
+     "source_quote": "2027年度：新卒２次募集(動画)を開始しました。",
+     "quote_verified": true,
+     "key": "06efef429da0",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "52da0e725815f728f29a67298a288221ea58c13089f8432cdb8b6327ce4d0768"
   },
   {
    "name": "SynergySP",
@@ -1421,9 +2477,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "fc4ed02035fbb4b071fa460c10771586f11c178308cbbe3b84068e81e3275f81"
   },
   {
    "name": "ゼロジー",
@@ -1446,9 +2503,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "98e2364c2f07759d89e1be3a578f8e20c2f49d4d3cfd958525364fd8142994fc"
   },
   {
    "name": "project No.9",
@@ -1468,10 +2526,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "△",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "保底＋出来高",
+     "monthly_min_man": 5.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "數位作畫者歡迎",
+     "source_url": "https://project-no9.co.jp/recruit/",
+     "source_quote": "固定給50000円＋交通費（上限10000円）＋出来高歩合制",
+     "quote_verified": true,
+     "key": "d85b96e9bc61",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "c6063b6c85556379ced1c31bae1202ba28df4bc712666ece83296b86ab826fc8"
   },
   {
    "name": "GEEK TOYS",
@@ -1494,9 +2573,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "49ccd3184f505b0fe19579919a07714b2c98f1120f9c404d547d0697b8e2703f"
   },
   {
    "name": "Studio One Base",
@@ -1517,9 +2597,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "9037047780a76a85e06221c942e19e27dc760823325b1cc9b7ed0e0cd42216ff"
   },
   {
    "name": "Studio KAI",
@@ -1542,9 +2623,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "5f2a40eb445f8a2d01752b24ae4d98860d69db75d049b0ae9acb4da69f22a070"
   },
   {
    "name": "オー・エル・エム",
@@ -1575,9 +2657,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "70d35ec2b02063b5ea1f50d664f55fbcd759271ae90623ba2c88cf2cabd09681"
   },
   {
    "name": "シンエイ動画",
@@ -1598,9 +2681,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "27d45f94ed746b69799efbce13ed4bb221337c40b8255e2c0e5abda326e63842"
   },
   {
    "name": "日本アニメーション",
@@ -1631,9 +2715,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "f0438d9441e7a5310ef7ced088276e10e5f00ac16f70720dca11d0a10366b864"
   },
   {
    "name": "手塚プロダクション",
@@ -1654,9 +2739,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "1a9861a8b4b626c5c76df7cb09c341647e8efff1f5cc82d8ea95ea9f1c99ed1a"
   },
   {
    "name": "東映アニメーション",
@@ -1676,10 +2762,50 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "不明",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "source_url": "https://corp.toei-anim.co.jp/ja/recruit.html",
+     "source_quote": "動画・動画検査",
+     "quote_verified": true,
+     "key": "03dbb7960449",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "不明",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "source_url": "https://corp.toei-anim.co.jp/ja/recruit.html",
+     "source_quote": "動画・動画検査",
+     "quote_verified": true,
+     "key": "d5bd3ec59569",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "08602711a18d7daee7b3d396140180437330a41e7d71a97cba587937ab29fc95"
   },
   {
    "name": "スタジオ地図",
@@ -1700,9 +2826,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "6abb3b837c7c1075570fe72dcbf33f79b6d209f51a95dd4600e992158288384e"
   },
   {
    "name": "Felix Film",
@@ -1725,9 +2852,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "187707e563e4bfd70d6b62217594cdf74ba14dffacac3cf69c698a5e56e24c7f"
   },
   {
    "name": "C2C",
@@ -1744,11 +2872,11 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 2
+     "fails": 3
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
+   "checked_at": "2026-12-13 21:03",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": ""
@@ -1772,9 +2900,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "db9d2544ca69e828159531a20b71a856e41fa643c3adbbf8a188d315f7597b70"
   },
   {
    "name": "Makaria",
@@ -1794,10 +2923,50 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": 30,
+     "contract": "業務委託",
+     "pay_type": "純出来高",
+     "monthly_min_man": 10.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "未経験可 30歳位まで",
+     "note": "業務委託 または 契約社員",
+     "source_url": "https://www.makaria.biz/recruit",
+     "source_quote": "報 酬：10万円～80万円程",
+     "quote_verified": true,
+     "key": "95173ae3dbcd",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    },
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": 30,
+     "contract": "業務委託",
+     "pay_type": "純出来高",
+     "monthly_min_man": 10.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "未経験可 30歳位まで",
+     "note": "業務委託 または 契約社員",
+     "source_url": "https://www.makaria.biz/recruit",
+     "source_quote": "報 酬：10万円～80万円程",
+     "quote_verified": true,
+     "key": "afcd66d59da4",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "f89375df305551c4951f455522b3a01c3d920f4d2c043a6a6243a1161fbc26f3"
   },
   {
    "name": "TROYCA",
@@ -1818,9 +2987,10 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "4a4922554dfd23719babb7189da702943082e854fb5236a63fa5f4affbbfcc0c"
   },
   {
    "name": "Studio五組",
@@ -1840,10 +3010,31 @@
      "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-13 20:46",
-   "extracted_at": "",
-   "error": "Gemini 今天的免費額度用完，下次執行再處理"
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "不限",
+     "age_limit": 28,
+     "contract": "業務委託",
+     "pay_type": "純出来高",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "未経験者歓迎",
+     "note": "学歴不問",
+     "source_url": "https://www.gokumi.co.jp/animation",
+     "source_quote": "18歳から28歳くらいまでの方",
+     "quote_verified": true,
+     "key": "0c5d589391c9",
+     "first_seen": "2026-12-13 21:03",
+     "source_kind": "官網"
+    }
+   ],
+   "checked_at": "2026-12-13 21:03",
+   "extracted_at": "2026-12-13 21:03",
+   "error": "",
+   "fingerprint": "14adf513add821b0205e20c51aea6baf9448a5a09175a8c0b38a33733a7e4385"
   },
   {
    "name": "P.A.WORKS 東京",
@@ -1853,7 +3044,7 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
+   "checked_at": "2026-12-13 21:03",
    "extracted_at": "",
    "error": "",
    "fingerprint": ""
@@ -1866,7 +3057,7 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
+   "checked_at": "2026-12-13 21:03",
    "extracted_at": "",
    "error": "",
    "fingerprint": ""
@@ -1879,7 +3070,7 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
+   "checked_at": "2026-12-13 21:03",
    "extracted_at": "",
    "error": "",
    "fingerprint": ""
@@ -1892,7 +3083,7 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-13 20:46",
+   "checked_at": "2026-12-13 21:03",
    "extracted_at": "",
    "error": "",
    "fingerprint": ""
