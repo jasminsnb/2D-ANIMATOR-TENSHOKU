@@ -16,7 +16,7 @@ import httpx
 
 sys.path.insert(0, str(Path(__file__).parent))
 from crawler import fetch_all  # noqa: E402
-from extractor import MODEL, QuotaExceeded, batches, extract_batch  # noqa: E402
+from extractor import MODEL, PROMPT_VERSION, QuotaExceeded, batches, extract_batch  # noqa: E402
 import time  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
@@ -106,7 +106,7 @@ def main() -> None:
                 failed.append(src["url"])
                 st.update(fails=st.get("fails", 0) + 1, status=p.status)
             src["fails"] = st["fails"]
-        combined = hashlib.sha256("".join(sorted(p.fingerprint for p in ok_pages)).encode()).hexdigest()
+        combined = hashlib.sha256((PROMPT_VERSION + "".join(sorted(p.fingerprint for p in ok_pages))).encode()).hexdigest()
         rec = {**s, "jobs": prev.get("jobs", []), "checked_at": now,
                "extracted_at": prev.get("extracted_at", ""), "error": "",
                "fingerprint": prev.get("fingerprint", "")}

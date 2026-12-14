@@ -12,7 +12,10 @@ from pydantic import BaseModel, ValidationError, field_validator
 
 from crawler import Page
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
+# 依序嘗試：前面的模型今天額度用完就換下一個
+MODELS = os.environ.get("GEMINI_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",")
+MODEL = MODELS[0]
+PROMPT_VERSION = "2"  # 改了抽取規則就加一，讓所有公司重新抽取
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 GAP_SECONDS = float(os.environ.get("GEMINI_GAP", "6"))  # 免費額度每分鐘次數有限
 
@@ -117,7 +120,9 @@ PROMPT = """你是日本動畫業界的招募資訊整理員。以下是幾間�
 規則：
 - 一個職種一筆。「動画・原画」寫在同一個職缺裡就拆成兩筆。作監、演出、3DCG、製作進行、撮影、仕上、背景不要列。
 - status：頁面明確在招＝◯；看不出是否還在招（例如很舊的頁面、只寫「隨時受理」）＝△；明寫募集終了或只有過去的資訊＝✕。
-- target：中途（經驗者）、新卒、新卒・既卒、不限、不明。
+- 【重要】先讀整頁有沒有「募集は終了しました」「募集を締め切りました」「受付終了」「現在募集しておりません」這類公告（常在頁首的 ※ 註記）。公告點名的職缺，即使下面還留著完整的募集要項，status 也必須是 ✕，note 開頭寫「募集已結束」。公告只點名某個工作室或職種時，只把那幾筆標 ✕。
+- 應徵期限（締切日）已經早於今天（{today}）的，也標 ✕。
+- target：看「応募資格」判斷。要求實務經驗＝中途；只收應屆（卒業見込み）＝新卒；寫「卒業または卒業見込み」「既卒可」「20XX年4月入社／4月より作業可能」這種配合春季入社的＝新卒・既卒；明寫經驗、學歷、年齡都不問＝不限；完全沒寫＝不明。不要因為沒寫「新卒」兩個字就填不限。
 - monthly_min_man：月收下限，單位萬日圓（月給 225,000 円 → 22.5）。年薪就除以 12。沒寫就 null。
 - fixed_overtime_hours：固定残業（みなし残業）時數，沒寫就 null。
 - promotion_training：升格或研修制度，10 字內，例如「有研修」「第3年起可考原画」；沒寫就空字串。
@@ -169,7 +174,8 @@ def extract_batch(batch: list[tuple[str, list[Page]]], api_key: str) -> dict[str
                                               "data": base64.b64encode(p.pdf).decode()}})
             for mime, b in p.images:
                 files.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(b).decode()}})
-    parts = [{"text": PROMPT.format(pages="\n\n".join(blocks))}] + files
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
+    parts = [{"text": PROMPT.format(pages="\n\n".join(blocks), today=today)}] + files
     body = {
         "contents": [{"parts": parts}],
         "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
@@ -206,7 +212,18 @@ class QuotaExceeded(RuntimeError):
 
 
 def _call(body: dict, api_key: str) -> dict:
-    url = API.format(m=MODEL)
+    while True:
+        try:
+            return _call_model(MODELS[0], body, api_key)
+        except QuotaExceeded:
+            if len(MODELS) == 1:
+                raise
+            print(f"  {MODELS[0]} 今天額度用完，改用 {MODELS[1]}", flush=True)
+            MODELS.pop(0)
+
+
+def _call_model(model: str, body: dict, api_key: str) -> dict:
+    url = API.format(m=model)
     for attempt in range(4):
         r = httpx.post(url, json=body, headers={"x-goog-api-key": api_key}, timeout=120)
         if r.status_code == 429:
