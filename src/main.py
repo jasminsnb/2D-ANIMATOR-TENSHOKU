@@ -16,7 +16,7 @@ import httpx
 
 sys.path.insert(0, str(Path(__file__).parent))
 from crawler import fetch_all  # noqa: E402
-from extractor import MODEL, PROMPT_VERSION, QuotaExceeded, batches, extract_batch  # noqa: E402
+from extractor import MODEL, PROMPT_VERSION, QuotaExceeded, batches, closure_notice, extract_batch  # noqa: E402
 import time  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
@@ -157,6 +157,11 @@ def main() -> None:
         kinds = {src["url"]: src["kind"] for src in rec["sources"]}
         first_seen = {j["key"]: j.get("first_seen", now) for j in prev_jobs if "key" in j}
         for j in rec["jobs"]:
+            page = pages.get(j["source_url"])
+            notice = closure_notice(j, page.text) if page and page.ok else ""
+            if notice and j["status"] != "✕":
+                j["status"] = "✕"
+                j["note"] = f"頁面公告：{notice[:40]}"
             j["key"] = job_key(rec["name"], j)
             j["first_seen"] = first_seen.get(j["key"], now)
             j["source_kind"] = kinds.get(j["source_url"], "官網")

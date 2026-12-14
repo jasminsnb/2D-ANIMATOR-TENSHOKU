@@ -225,7 +225,7 @@ def _call(body: dict, api_key: str) -> dict:
 def _call_model(model: str, body: dict, api_key: str) -> dict:
     url = API.format(m=model)
     for attempt in range(4):
-        r = httpx.post(url, json=body, headers={"x-goog-api-key": api_key}, timeout=120)
+        r = httpx.post(url, json=body, headers={"x-goog-api-key": api_key}, timeout=300)
         if r.status_code == 429:
             print(f"  Gemini 429：{r.text[:300]}", flush=True)
             if "PerDay" in r.text or "per day" in r.text.lower():
@@ -242,3 +242,28 @@ def _call_model(model: str, body: dict, api_key: str) -> dict:
         return r.json()
     r.raise_for_status()
     raise RuntimeError("Gemini 重試五次都失敗")
+
+
+CLOSED = re.compile(
+    r"(?:募集|受付|応募|エントリー)[^。]{0,15}?(?:終了|締め?切り?)(?:いた)?し?(?:ました|ております|となりました)"
+    r"|募集.{0,8}(?:おりません|いません|ありません)")
+ANIMATOR = re.compile(r"アニメーター|作画|動画|原画")
+
+
+def closure_notice(job: dict, page_text: str) -> str:
+    """頁面上有點名這個職缺的「募集終了」公告就回傳那一行，沒有就回傳空字串。
+
+    模型偶爾會忽略頁首的終了公告，這裡用固定規則再擋一次。
+    """
+    for line in page_text.splitlines():
+        line = line.strip()
+        if len(line) > 120 or not CLOSED.search(line):
+            continue
+        if not ANIMATOR.search(line):
+            continue  # 沒點名作画職的公告可能是在講別的職種，交給模型判斷
+        if "新卒" in line and job["target"] == "中途":
+            continue
+        if re.search(r"中途|キャリア|経験者", line) and job["target"] in ("新卒", "新卒・既卒"):
+            continue
+        return line
+    return ""
