@@ -31,6 +31,7 @@
   th { font-size:12px; color:var(--muted); font-weight:600; white-space:nowrap; }
   tr.job { cursor:pointer; }
   tr.job:hover td { background:var(--hl); }
+  tr.grp td { font-weight:700; font-size:15px; padding-top:18px; border-bottom:2px solid var(--fg); }
   tr.detail td { background:var(--hl); font-size:13px; }
   .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
   .tag { display:inline-block; font-size:11px; padding:0 6px; border:1px solid var(--line); border-radius:10px; color:var(--muted); margin-left:4px; }
@@ -51,7 +52,7 @@
 <body>
 <header>
   <h1>東京 2D 動畫公司 作画職缺一覽</h1>
-  <div class="sub">動画・動検・二原/LO・原画的公開招募。每週一、三、五自動檢查各公司招募頁，用 AI 摘要條件；點一列可看原文摘錄與來源。<br>
+  <div class="sub">動画・動検・二原/LO・原画・作監的公開招募。每週一、三、五自動檢查各公司招募頁，用 AI 摘要條件；點一列可看原文摘錄與來源。<br>
   資料只收公開網頁上的事實，可能有誤或過期，應徵前請務必打開原頁確認。最後更新：<span id="updated">—</span></div>
 </header>
 <main>
@@ -110,7 +111,7 @@
   </section>
 </main>
 <script>
-const ROLES=["動画","動検","二原・LO","原画"], STATUS=["◯","△","✕"],
+const ROLES=["動画","動検","二原・LO","原画","作監"], STATUS=["◯","△","✕"],
   TARGETS=["中途","新卒","新卒・既卒","不限","不明"],
   CONTRACTS=["正社員","契約社員","正社員／契約社員","業務委託","不明"], KINDS=["官網","求人網站"];
 const DEFAULT={status:["◯","△"]};
@@ -144,6 +145,7 @@ function filtered(){
   r.sort(s==="pay"?(a,b)=>(b.monthly_min_man??-1)-(a.monthly_min_man??-1)
     :s==="new"?(a,b)=>b.first_seen.localeCompare(a.first_seen):(a,b)=>a.studio.localeCompare(b.studio,"ja"));
   const order={"◯":0,"△":1,"✕":2}; r.sort((a,b)=>order[a.status]-order[b.status]);
+  r.sort((a,b)=>ROLES.indexOf(a.role)-ROLES.indexOf(b.role));
   return r;
 }
 
@@ -156,9 +158,13 @@ function render(){
     b.textContent=(b.dataset.kind==="官網"?"公司官網的招募":"求人網站上的招募")+`（${n}）`;
     b.classList.toggle("on",b.dataset.kind===KIND);});
   $("#tabnote").textContent=TABNOTE[KIND];
+  let lastRole="";
   $("#rows").innerHTML=r.map(j=>{
     const isNew=j.first_seen.slice(0,10)>=recent, k=j.key;
-    let h=`<tr class="job status-${j.status}" data-k="${k}">
+    let h="";
+    if(j.role!==lastRole){ lastRole=j.role; const n=r.filter(x=>x.role===j.role).length;
+      h+=`<tr class="grp"><td colspan="8">${esc(j.role)}（${n}）</td></tr>`; }
+    h+=`<tr class="job status-${j.status}" data-k="${k}">
       <td><a href="${esc(j.source_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(j.studio)}</a>
         ${isNew?'<span class="tag new">新</span>':""}
         ${j.quote_verified?"":'<span class="tag warn" title="AI 摘錄的原文在頁面上找不到，請自行確認">未驗證</span>'}</td>
