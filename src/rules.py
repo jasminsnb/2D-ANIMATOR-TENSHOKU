@@ -54,6 +54,25 @@ def expired(job: dict, text: str, today: date, mixed_targets: bool) -> tuple[str
     return "✕", f"應徵截止日 {last.isoformat()} 已過"
 
 
+TOKYO = re.compile(r"東京|都内|[^\s]{1,4}区|在宅|リモート|テレワーク|三鷹|武蔵野|小金井|国分寺|調布|府中|西東京|立川|吉祥寺|荻窪")
+
+
+def outside_tokyo(location: str) -> str:
+    """勤務地明確不在東京時回傳那個地名，否則回傳空字串（東京或沒寫）。"""
+    loc = (location or "").strip()
+    if not loc or TOKYO.search(loc):
+        return ""
+    return loc
+
+
+def model_deadline_passed(job: dict, today: date) -> str:
+    d = job.get("deadline")
+    try:
+        return d if d and date.fromisoformat(d) < today else ""
+    except ValueError:
+        return ""
+
+
 def unique_keys(jobs: list[dict]) -> None:
     """同一間公司裡識別碼相同的職缺（例如同頁的東京與大阪）加上序號。"""
     seen: dict[str, int] = {}

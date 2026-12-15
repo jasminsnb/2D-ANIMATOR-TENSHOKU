@@ -7,6 +7,7 @@ import random
 import re
 from dataclasses import dataclass, field
 from urllib.parse import urlparse
+from urllib.robotparser import RobotFileParser
 
 import httpx
 import trafilatura
@@ -28,6 +29,8 @@ class Page:
     status: str = ""
     text: str = ""   # 交給模型的部分（最多 MAX_CHARS）
     full: str = ""   # 完整正文，給固定規則用
+    html: str = ""   # 原始 HTML，找子頁用（不存檔）
+    final_url: str = ""
     method: str = ""
     pdf: bytes | None = None
     images: list[tuple[str, bytes]] = field(default_factory=list)  # (mime, bytes)
@@ -80,6 +83,8 @@ async def fetch_static(client: httpx.AsyncClient, url: str) -> Page:
             p.pdf, p.text, p.ok = r.content, "(PDF)", True
             return p
         html = r.text
+        p.html = html
+        p.final_url = str(r.url)
         p.full = _clean_html(html)
         p.text = p.full[:MAX_CHARS]
         p.ok = True
@@ -108,7 +113,9 @@ async def fetch_dynamic(browser, url: str) -> Page:
         except Exception:  # noqa: BLE001  一直有連線的頁面等不到 idle，直接讀
             pass
         await page.wait_for_timeout(1000)
-        p.full = _clean_html(await page.content())
+        p.html = await page.content()
+        p.final_url = page.url
+        p.full = _clean_html(p.html)
         if len(p.full) < MIN_CHARS:
             p.full = await page.inner_text("body")
         p.text = p.full[:MAX_CHARS]
@@ -120,6 +127,31 @@ async def fetch_dynamic(browser, url: str) -> Page:
     return p
 
 
+ROBOTS: dict[str, RobotFileParser | None] = {}
+ROBOTS_BLOCKED = "robots.txt 不允許自動抓取"
+
+
+async def _robots_ok(client: httpx.AsyncClient, url: str) -> bool:
+    """照網站的 robots.txt。讀不到 robots.txt（404 等）就當作沒有限制。"""
+    u = urlparse(url)
+    key = f"{u.scheme}://{u.netloc}"
+    if key not in ROBOTS:
+        rp = None
+        try:
+            r = await client.get(key + "/robots.txt", timeout=15)
+            if r.status_code == 200 and "text/html" not in r.headers.get("content-type", ""):
+                rp = RobotFileParser()
+                rp.parse(r.text.splitlines())
+            elif r.status_code in (401, 403):
+                rp = RobotFileParser()
+                rp.disallow_all = True
+        except httpx.HTTPError:
+            rp = None
+        ROBOTS[key] = rp
+    rp = ROBOTS[key]
+    return rp is None or rp.can_fetch("*", url)
+
+
 async def fetch_all(urls: list[str], force_browser: set[str]) -> dict[str, Page]:
     """同一網域依序抓並加隨機延遲，不同網域最多 5 個同時。"""
     sem = asyncio.Semaphore(5)
@@ -128,19 +160,28 @@ async def fetch_all(urls: list[str], force_browser: set[str]) -> dict[str, Page]
         by_host.setdefault(urlparse(u).netloc, []).append(u)
 
     results: dict[str, Page] = {}
+    blocked: set[str] = set()
     async with httpx.AsyncClient(headers={"User-Agent": UA, "Accept-Language": "ja"},
                                  timeout=30, follow_redirects=True) as client:
         async def host_worker(us: list[str]):
             async with sem:
                 for u in us:
+                    if not await _robots_ok(client, u):
+                        results[u] = Page(url=u, status=ROBOTS_BLOCKED, method="robots")
+                        blocked.add(u)
+                        continue
                     if u not in force_browser:
                         results[u] = await fetch_static(client, u)
                     await asyncio.sleep(random.uniform(1, 3))
 
         await asyncio.gather(*(host_worker(us) for us in by_host.values()))
 
-    need_browser = [u for u in urls if u in force_browser
-                    or (not results[u].pdf and not results[u].images and _looks_thin(results[u].text))]
+    # 只有「抓得到但內容太少」（多半是 JavaScript 才畫出來的頁面）才改用瀏覽器；
+    # 403 這類拒絕不換方法硬抓
+    def thin_ok(p: Page) -> bool:
+        return p.ok and not p.pdf and not p.images and _looks_thin(p.text)
+    need_browser = [u for u in urls if u not in blocked and (u in force_browser or thin_ok(results[u])
+                    or "Timeout" in results[u].status)]
     if need_browser:
         from playwright.async_api import async_playwright
         async with async_playwright() as pw:

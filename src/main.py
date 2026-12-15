@@ -17,7 +17,8 @@ import httpx
 sys.path.insert(0, str(Path(__file__).parent))
 from crawler import fetch_all  # noqa: E402
 from extractor import MODEL, PROMPT_VERSION, QuotaExceeded, batches, closure_notice, extract_batch  # noqa: E402
-from rules import deadline_hash, expired, unique_keys  # noqa: E402
+from rules import deadline_hash, expired, model_deadline_passed, outside_tokyo, unique_keys  # noqa: E402
+import discover  # noqa: E402
 import time  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
@@ -74,7 +75,125 @@ def load_json(name: str, default):
 
 
 def job_key(studio: str, job: dict) -> str:
-    return hashlib.md5(f"{studio}|{job['role']}|{job['source_url']}|{job['target']}".encode()).hexdigest()[:12]
+    base = f"{studio}|{job['role']}|{job['source_url']}|{job['target']}"
+    away = outside_tokyo(job.get("location", ""))
+    if away:  # 東京以外的職缺另外算（東京的維持原本的識別碼，「新」標籤才不會全部重來）
+        base += f"|{away}"
+    return hashlib.md5(base.encode()).hexdigest()[:12]
+
+
+def discover_subpages(studios: list[dict], disc_all: dict, pages: dict, sheet_urls: set, now: str) -> dict:
+    """從招募頁找作画職的子頁（最多兩層），抓下來，並把有作画內容的子頁加進公司的來源。"""
+    fetched: dict = {}
+    today = datetime.now(JST).date()
+    sheet_norm = {discover.norm_url(u) for u in sheet_urls}
+    for depth in (1, 2):
+        new: list[str] = []
+        for s in studios:
+            d = disc_all.setdefault(s["name"], {})
+            if depth == 1:
+                parents = [(src["url"], src["kind"]) for src in s["sources"]]
+            else:
+                parents = [(u, v["kind"]) for u, v in d.items() if v.get("depth") == 1]
+            n_new = sum(1 for v in d.values() if v.get("found") == now)
+            for parent, kind in parents:
+                pg = pages.get(parent) or fetched.get(parent)
+                if not pg or not pg.ok or not pg.html:
+                    continue
+                linked = set()
+                for score, url, ctx in discover.candidates(pg.final_url or parent, pg.html, pg.full,
+                                                               s["name"], depth, today.year):
+                    if discover.norm_url(url) in sheet_norm:
+                        continue
+                    linked.add(url)
+                    if url in d:
+                        d[url]["miss"] = 0
+                        continue
+                    if discover.norm_url(url) in {discover.norm_url(x) for x in d}:
+                        continue
+                    if (discover.is_closed_ctx(ctx) or n_new >= discover.MAX_NEW_PER_STUDIO
+                            or len(d) >= discover.MAX_DISCOVERED_PER_STUDIO or url in fetched or url in pages):
+                        continue
+                    d[url] = {"from": parent, "kind": discover.kind_for(url, kind), "depth": depth,
+                              "found": now, "miss": 0, "why": ctx[:80]}
+                    n_new += 1
+                    new.append(url)
+                # 來源頁這次抓得到、卻不再連到這個子頁：記一次，連續兩次就拿掉
+                for u, v in list(d.items()):
+                    if v["from"] == parent and u not in linked:
+                        v["miss"] = v.get("miss", 0) + 1
+                        if v["miss"] >= 2:
+                            del d[u]
+        if new:
+            print(f"  自動找到 {len(new)} 個新子頁（第 {depth} 層）", flush=True)
+            fetched.update(asyncio.run(fetch_all(new, set())))
+
+    allp = {**pages, **fetched}
+    for s in studios:
+        d = disc_all.get(s["name"], {})
+        for u, v in list(d.items()):
+            pg = allp.get(u)
+            if pg is None:
+                continue
+            v["fails"] = 0 if pg.ok else v.get("fails", 0) + 1
+            if v["fails"] >= 3:
+                del d[u]
+                continue
+            v["art"] = bool(pg.ok and not discover.is_listing(u)
+                            and (pg.pdf or pg.images or discover.ART.search(pg.full)))
+            if v["art"]:
+                s["sources"].append({"url": u, "kind": v["kind"], "target_hint": "", "browser": False,
+                                     "discovered": True, "from": v["from"]})
+            elif v.get("depth") == 2 and pg.ok:
+                del d[u]  # 第二層又沒有作画內容的頁面沒用處
+    return fetched
+
+
+EVENT_DAYS = 120   # 變更紀錄保留天數
+WATCH = {"monthly_min_man": "月收下限", "fixed_overtime_hours": "固定残業", "contract": "契約",
+         "target": "對象", "deadline": "截止日", "pay_type": "計酬"}
+
+
+def write_events(out: list[dict], old: dict, pages: dict, now: str) -> None:
+    """跟上次比，記下新增／結束／重新開放／消失／條件變更，存進 events.json。"""
+    path = DATA / "events.json"
+    log = load_json("events.json", {"events": []})
+    events = log["events"]
+    cutoff = (datetime.now(JST) - timedelta(days=EVENT_DAYS)).strftime("%Y-%m-%d")
+    events[:] = [e for e in events if e["at"] >= cutoff]
+    first_run = not path.exists()
+
+    def add(rec, j, kind, text):
+        events.append({"at": now, "studio": rec["name"], "role": j["role"], "key": j["key"], "type": kind,
+                       "text": text, "source_url": j["source_url"], "source_kind": j.get("source_kind", "官網")})
+
+    for rec in out:
+        prev = old.get(rec["name"])
+        # 第一次跑、新公司、或這間剛用新版抽取規則重抽：只當基準，不記變更（否則規則改版會被當成公司改條件）
+        if first_run or prev is None or prev.get("prompt_version", "") != rec.get("prompt_version", ""):
+            continue
+        before = {j["key"]: j for j in prev.get("jobs", []) if "key" in j}
+        after = {j["key"]: j for j in rec["jobs"]}
+        for k, j in after.items():
+            o = before.get(k)
+            if o is None:
+                if j["status"] != "✕":
+                    add(rec, j, "新增", f"新出現（{j['target']}・{j['contract']}）")
+                continue
+            if o["status"] != "✕" and j["status"] == "✕":
+                add(rec, j, "結束", j["note"].split("｜")[0] or "標為已結束")
+            elif o["status"] == "✕" and j["status"] != "✕":
+                add(rec, j, "重新開放", "又開始招募")
+            diffs = [f"{label} {o.get(f) if o.get(f) not in (None, '') else '—'} → {j.get(f) if j.get(f) not in (None, '') else '—'}"
+                     for f, label in WATCH.items() if f in o and o.get(f) != j.get(f)]
+            if diffs and j["status"] != "✕":
+                add(rec, j, "條件變更", "；".join(diffs))
+        for k, o in before.items():
+            pg = pages.get(o["source_url"])
+            if k not in after and o["status"] != "✕" and pg is not None and pg.ok:
+                add(rec, o, "消失", "頁面上已經找不到這個職缺")
+    log["events"] = events
+    path.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def main() -> None:
@@ -90,11 +209,19 @@ def main() -> None:
         sys.exit(f"公司名單只剩 {len(studios)} 間（上次 {len(old)} 間），少太多了。這次不更新，網站保留上一版。")
     empty_once = state.setdefault("_empty_once", {})
 
-    urls = [src["url"] for s in studios for src in s["sources"]]
+    sheet_urls = [src["url"] for s in studios for src in s["sources"]]
     force = {src["url"] for s in studios for src in s["sources"] if src["browser"]}
+    disc_all = state.setdefault("_discovered", {})  # 公司名 → {子頁網址: {...}}
+    for name in list(disc_all):
+        if name not in {s["name"] for s in studios}:
+            del disc_all[name]
+    known_sub = [u for s in studios for u in disc_all.get(s["name"], {}) if u not in sheet_urls]
     t0 = time.monotonic()
-    pages = asyncio.run(fetch_all(urls, force))
-    print(f"抓完 {len(urls)} 個網址，用了 {time.monotonic() - t0:.0f} 秒；模型 {MODEL}", flush=True)
+    pages = asyncio.run(fetch_all(sheet_urls + known_sub, force))
+    pages.update(discover_subpages(studios, disc_all, pages, set(sheet_urls), now))
+    urls = sheet_urls + [u for s in studios for u in disc_all.get(s["name"], {}) if u not in sheet_urls]
+    print(f"抓完 {len(urls)} 個網址（試算表 {len(sheet_urls)}、自動找到的子頁 {len(urls) - len(sheet_urls)}），"
+          f"用了 {time.monotonic() - t0:.0f} 秒；模型 {MODEL}", flush=True)
     budget_end = time.monotonic() + float(os.environ.get("EXTRACT_MINUTES", "25")) * 60
 
     # 第一輪：整理每間公司的抓取結果，找出內容有變的公司
@@ -118,7 +245,7 @@ def main() -> None:
         dl = hashlib.sha256("".join(sorted(deadline_hash(p.full) for p in ok_pages)).encode()).hexdigest()
         rec = {**s, "jobs": prev.get("jobs", []), "checked_at": now,
                "extracted_at": prev.get("extracted_at", ""), "error": "",
-               "fingerprint": prev.get("fingerprint", ""),
+               "fingerprint": prev.get("fingerprint", ""), "prompt_version": prev.get("prompt_version", ""),
                "deadline_fp": prev.get("deadline_fp", "") or (dl if ok_pages and not failed else "")}
         if not ok_pages and s["sources"]:
             rec["error"] = "所有網址都抓不到，沿用上次資料"
@@ -167,6 +294,7 @@ def main() -> None:
                 # 這次抓失敗的網址，沿用上次從那裡抽到的職缺
                 jobs = result[name] + [j for j in rec["jobs"] if j["source_url"] in failed]
                 rec.update(jobs=jobs, extracted_at=now, fingerprint=comb[0], error="")
+                rec["prompt_version"] = PROMPT_VERSION
                 if not failed:
                     rec["deadline_fp"] = comb[1]
 
@@ -186,7 +314,9 @@ def main() -> None:
                 j["note_raw"] = "" if j["note"].startswith("頁面公告：") else j["note"]
             status, reason = j["status_raw"], ""
             page = pages.get(j["source_url"])
-            if page and page.ok:
+            if status != "✕" and model_deadline_passed(j, today):
+                status, reason = "✕", f"應徵截止日 {j['deadline']} 已過"
+            elif page and page.ok:
                 j["last_verified"] = now
                 notice = closure_notice(j, page.full)
                 if notice:
@@ -200,6 +330,7 @@ def main() -> None:
                 status, reason = "△", f"這次連不上來源，沒辦法確認還在招（上次確認 {seen[:10]}）"
             j["status"] = status
             j["note"] = "｜".join(x for x in (reason, j["note_raw"]) if x)
+            j["away"] = outside_tokyo(j.get("location", ""))
             j["key"] = job_key(rec["name"], j)
             j["source_kind"] = kinds.get(j["source_url"], "官網")
         unique_keys(rec["jobs"])
@@ -208,6 +339,7 @@ def main() -> None:
         out.append(rec)
 
     DATA.mkdir(parents=True, exist_ok=True)
+    write_events(out, old, pages, now)
     (DATA / "jobs.json").write_text(json.dumps({"updated": now, "studios": out},
                                                ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")

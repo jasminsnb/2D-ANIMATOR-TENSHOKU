@@ -15,7 +15,7 @@ from crawler import Page
 # 依序嘗試：前面的模型今天額度用完就換下一個
 MODELS = os.environ.get("GEMINI_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",")
 MODEL = MODELS[0]
-PROMPT_VERSION = "3"  # 改了抽取規則就加一，讓所有公司重新抽取
+PROMPT_VERSION = "4"  # 改了抽取規則就加一，讓所有公司重新抽取
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 GAP_SECONDS = float(os.environ.get("GEMINI_GAP", "6"))  # 免費額度每分鐘次數有限
 
@@ -38,9 +38,16 @@ class Job(BaseModel):
     promotion_training: str = ""
     experience: str = ""
     note: str = ""
+    deadline: str | None = None   # 應徵截止日 YYYY-MM-DD
+    location: str = ""            # 勤務地
     source_url: str
     source_quote: str = ""
     quote_verified: bool = False
+
+    @field_validator("deadline")
+    @classmethod
+    def _deadline(cls, v):
+        return v if v and re.fullmatch(r"20\d\d-\d\d-\d\d", v) else None
 
     @field_validator("role")
     @classmethod
@@ -91,6 +98,8 @@ JOBS_SCHEMA = {
                     "promotion_training": {"type": "STRING"},
                     "experience": {"type": "STRING"},
                     "note": {"type": "STRING"},
+                    "deadline": {"type": "STRING", "nullable": True},
+                    "location": {"type": "STRING"},
                     "source_url": {"type": "STRING"},
                     "source_quote": {"type": "STRING"},
                 },
@@ -128,6 +137,8 @@ PROMPT = """你是日本動畫業界的招募資訊整理員。以下是幾間�
 - promotion_training：升格或研修制度，10 字內，例如「有研修」「第3年起可考原画」；沒寫就空字串。
 - experience：經驗要求，20 字內。
 - note：其他重要條件，30 字內（裁量労働、試用期間、計酬細節等）。
+- deadline：應徵截止日，格式 YYYY-MM-DD（「2026年5月10日まで」→ 2026-05-10）。期間就填最後一天。沒寫、隨時受付、或只寫「定員になり次第」就 null。入社日、作業開始日不是截止日，不要填。
+- location：勤務地，照頁面寫（例如「東京都杉並区」「大阪スタジオ」「在宅可」「東京・大阪」）。同一頁有不同勤務地的職缺要分開列。沒寫就空字串。
 - source_url：這筆資訊來自哪個網址（從下面的「網址：」挑）。
 - source_quote：從頁面原文「一字不改」複製最能支持薪資或招募條件的一句（60 字內）。PDF 或圖片則照圖上文字抄。
 - 找不到任何 2D 作画職缺就回傳空的 jobs。絕對不要猜，也不要把別間公司的資訊混進來。
