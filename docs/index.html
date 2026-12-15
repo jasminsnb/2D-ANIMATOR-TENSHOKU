@@ -39,6 +39,10 @@
   .status-✕ td { color:var(--muted); }
   blockquote { margin:6px 0; padding-left:10px; border-left:3px solid var(--accent); }
   section { margin-top:28px; }
+  .tabs { display:flex; gap:4px; border-bottom:1px solid var(--line); margin-top:12px; }
+  .tabs button { border:1px solid var(--line); border-bottom:none; border-radius:8px 8px 0 0; background:transparent; color:var(--muted); }
+  .tabs button.on { background:var(--hl); color:var(--fg); font-weight:600; }
+  #tabnote { margin:6px 0 0; }
   h2 { font-size:16px; }
   ul.plain { padding-left:18px; font-size:14px; }
   @media (max-width:700px) { .hide-sm { display:none; } th, td { padding:6px 4px; } }
@@ -58,7 +62,6 @@
       <fieldset id="f-status"><legend>招募狀態</legend></fieldset>
       <fieldset id="f-target"><legend>招募對象</legend></fieldset>
       <fieldset id="f-contract"><legend>契約</legend></fieldset>
-      <fieldset id="f-kind"><legend>資訊來源</legend></fieldset>
       <fieldset id="f-line"><legend>路線</legend></fieldset>
       <fieldset>
         <legend>數字條件</legend>
@@ -72,6 +75,11 @@
       </fieldset>
     </div>
   </details>
+  <div class="tabs" id="tabs">
+    <button data-kind="官網" class="on">公司官網的招募</button>
+    <button data-kind="求人網站">求人網站上的招募</button>
+  </div>
+  <div class="sub" id="tabnote"></div>
   <div class="bar">
     <span class="count" id="count"></span>
     <select id="sort">
@@ -106,7 +114,8 @@ const ROLES=["動画","動検","二原・LO","原画"], STATUS=["◯","△","✕
   TARGETS=["中途","新卒","新卒・既卒","不限","不明"],
   CONTRACTS=["正社員","契約社員","正社員／契約社員","業務委託","不明"], KINDS=["官網","求人網站"];
 const DEFAULT={status:["◯","△"]};
-let DATA=null, JOBS=[], open=new Set();
+let DATA=null, JOBS=[], open=new Set(), KIND="官網";
+const TABNOTE={"官網":"各公司自家官網上的招募頁。","求人網站":"en-gage、HRMOS、doda、マイナビ等求人網站上的頁面。同一個職缺可能也出現在官網分頁。"};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
@@ -122,10 +131,10 @@ const picked=id=>[...document.querySelectorAll(id+" input:checked")].map(i=>i.va
 
 function filtered(){
   const role=picked("#f-role"),st=picked("#f-status"),tg=picked("#f-target"),ct=picked("#f-contract"),
-    kd=picked("#f-kind"),ln=picked("#f-line"),pay=parseFloat($("#f-pay").value),ot=parseFloat($("#f-ot").value),
+    ln=picked("#f-line"),pay=parseFloat($("#f-pay").value),ot=parseFloat($("#f-ot").value),
     payKnown=$("#f-paykn").checked,q=$("#f-q").value.trim().toLowerCase();
   let r=JOBS.filter(j=>role.includes(j.role)&&st.includes(j.status)&&tg.includes(j.target)&&ct.includes(j.contract)
-    &&kd.includes(j.source_kind)
+    &&j.source_kind===KIND
     &&(j.lines.length===0?ln.includes("（不明）"):j.lines.some(l=>ln.includes(l)))
     &&(isNaN(pay)||(j.monthly_min_man??-1)>=pay||(!payKnown&&j.monthly_min_man==null))
     &&(isNaN(ot)||(j.fixed_overtime_hours??0)<=ot)
@@ -140,12 +149,18 @@ function filtered(){
 
 function render(){
   const r=filtered(), recent=new Date(Date.now()-14*864e5).toISOString().slice(0,10);
-  $("#count").textContent=`${r.length} 筆職缺（共 ${JOBS.length} 筆）`;
+  const inTab=JOBS.filter(j=>j.source_kind===KIND).length;
+  $("#count").textContent=`${r.length} 筆職缺（這個分頁共 ${inTab} 筆）`;
+  document.querySelectorAll("#tabs button").forEach(b=>{
+    const n=JOBS.filter(j=>j.source_kind===b.dataset.kind&&j.status!=="✕").length;
+    b.textContent=(b.dataset.kind==="官網"?"公司官網的招募":"求人網站上的招募")+`（${n}）`;
+    b.classList.toggle("on",b.dataset.kind===KIND);});
+  $("#tabnote").textContent=TABNOTE[KIND];
   $("#rows").innerHTML=r.map(j=>{
     const isNew=j.first_seen.slice(0,10)>=recent, k=j.key;
     let h=`<tr class="job status-${j.status}" data-k="${k}">
       <td><a href="${esc(j.source_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(j.studio)}</a>
-        ${isNew?'<span class="tag new">新</span>':""}${j.source_kind==="求人網站"?'<span class="tag">求人網站</span>':""}
+        ${isNew?'<span class="tag new">新</span>':""}
         ${j.quote_verified?"":'<span class="tag warn" title="AI 摘錄的原文在頁面上找不到，請自行確認">未驗證</span>'}</td>
       <td>${esc(j.role)}</td><td>${esc(j.status)}</td><td class="hide-sm">${esc(j.target)}${j.age_limit?`（≤${j.age_limit}歲）`:""}</td>
       <td>${esc(j.contract)}<br><span class="sub">${esc(j.pay_type)}</span></td>
@@ -179,10 +194,11 @@ fetch("data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   d.studios.forEach(s=>{ s.lines.forEach(l=>lines.add(l));
     s.jobs.forEach(j=>JOBS.push({...j,studio:s.name,station:s.station,lines:s.lines,work:s.work,work_url:s.work_url,extracted_at:s.extracted_at})); });
   checks("#f-role",ROLES); checks("#f-status",STATUS); checks("#f-target",TARGETS); checks("#f-contract",CONTRACTS);
-  checks("#f-kind",KINDS); checks("#f-line",[...lines].sort((a,b)=>a.localeCompare(b,"ja")).concat("（不明）"));
+checks("#f-line",[...lines].sort((a,b)=>a.localeCompare(b,"ja")).concat("（不明）"));
   ["#f-pay","#f-ot","#f-q","#f-paykn","#sort"].forEach(id=>$(id).addEventListener("input",render));
   $("#rows").addEventListener("click",e=>{const tr=e.target.closest("tr.job"); if(!tr)return;
     const k=tr.dataset.k; open.has(k)?open.delete(k):open.add(k); render();});
+  $("#tabs").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b)return; KIND=b.dataset.kind; open.clear(); render();});
   $("#reset").onclick=()=>location.reload(); $("#csv").onclick=toCSV;
 
   $("#nojobs").innerHTML=d.studios.filter(s=>s.jobs.length===0&&s.sources.some(x=>x.ok)&&!s.error)
