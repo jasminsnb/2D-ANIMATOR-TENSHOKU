@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:11",
+ "updated": "2026-12-16 00:56",
  "studios": [
   {
    "name": "Yostar Pictures",
@@ -43,7 +43,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -65,7 +66,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -87,7 +89,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、報酬個別相談",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -109,13 +112,15 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、報酬個別相談",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 11:05",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "543fe4d8fe4c90a3884fa3edac42e5f199264cadebea171827e81c1f6c8ba714",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -136,13 +141,50 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://actas-inc.co.jp/recruit/%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e4%b8%ad%e9%80%94%e6%8e%a1%e7%94%a8%ef%bc%89/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://actas-inc.co.jp/recruit/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%e3%80%91/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://actas-inc.co.jp/recruit/%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e4%b8%ad%e9%80%94%e6%8e%a1%e7%94%a8%ef%bc%89/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e5%a5%91%e7%b4%84%e7%a4%be%e5%93%a1%ef%bc%89/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://actas-inc.co.jp/recruit/%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e4%b8%ad%e9%80%94%e6%8e%a1%e7%94%a8%ef%bc%89/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 11:05",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "04b82591fea79de40b06f1966456215f1481c7bef40a586d8ca3a7b4c7fa8e7f",
+   "prompt_version": "",
    "deadline_fp": "82247437133c41912ed29bc7c2c485d8dcdf5b458f76cd7b6ca6af78567a257e"
   },
   {
@@ -170,7 +212,7 @@
      "status": "ReadTimeout",
      "method": "static",
      "ok": false,
-     "fails": 8
+     "fails": 9
     }
    ],
    "jobs": [
@@ -194,7 +236,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間あり",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動検",
@@ -216,7 +259,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間あり",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -238,13 +282,15 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間あり",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 11:05",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "57266783f0e71829b65f5a07a7bca20fc33dd7ae112574319a6ae3fa6103d8a2",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -285,6 +331,42 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://lay-duce.co.jp/1790/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://lay-duce.co.jp/category/recruit/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/lay-duce/work_1512894/?via_recruit_page=1",
+     "kind": "求人網站",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://en-gage.net/lay-duce/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/lay-duce/work_5285864/?via_recruit_page=1",
+     "kind": "求人網站",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://en-gage.net/lay-duce/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [
@@ -308,13 +390,15 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、正社員登用あり",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 11:05",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "91f823c68b7708c2b51b62d18759c2ef3288ec571f1cf04528bca910180ba89a",
+   "prompt_version": "",
    "deadline_fp": "74313561d1897af3dc03f4fae174960d28968f92b49230523faca462b848db60"
   },
   {
@@ -358,7 +442,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "開始2～3個月後正社員登用面談",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -380,13 +465,15 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "開始2～3個月後正社員登用面談",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 11:05",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "0ca6200354f984e06a66e647fc7b6ee55c1cc39a0815c876e73d7f1b088160b0",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -403,6 +490,42 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://davidproduction.jp/recruit/job/?id=5",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://davidproduction.jp/recruit/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://davidproduction.jp/recruit/job/?id=6",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://davidproduction.jp/recruit/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://davidproduction.jp/recruit/job/?id=13",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://davidproduction.jp/recruit/",
      "status": "200",
      "method": "static",
      "ok": true,
@@ -430,7 +553,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "2027年新卒、原画志望",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -452,7 +576,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "2027年新卒、動検志望",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -474,13 +599,15 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "中途採用、動検志望",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 11:05",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "547bb09a73ae6b6724e0e13177f45b9c1cf2190cc48a1ba2faafc6d57bf25923",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -497,6 +624,18 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://hibari-group.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://hibari-group.jp/recruit/st-hibari/",
      "status": "200",
      "method": "static",
      "ok": true,
@@ -524,7 +663,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "二次募集",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -546,13 +686,15 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "二次募集",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 11:05",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "a71dfb40804b7c87de05971756faab8f31e4262cf26827bfb6a9b003469c4a50",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -582,7 +724,7 @@
      "status": "ReadTimeout",
      "method": "static",
      "ok": false,
-     "fails": 8
+     "fails": 9
     }
    ],
    "jobs": [
@@ -606,7 +748,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "大阪勤務、フレックス制、試用6ヶ月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "二原・LO",
@@ -628,7 +771,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "東京本社、フレックス制、試用6ヶ月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -650,7 +794,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "東京本社、フレックス制、試用6ヶ月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -672,7 +817,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "東京本社、フレックス制、試用6ヶ月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動検",
@@ -694,13 +840,15 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "東京本社、フレックス制、試用6ヶ月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 11:05",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "831f2bc10feccb7c8ac8cd7b9699161eb3e64410c229e5f5dc495a38bf29a648",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -744,7 +892,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、専門業務型裁量労働制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動検",
@@ -766,7 +915,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、専門業務型裁量労働制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -788,7 +938,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、専門業務型裁量労働制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "作監",
@@ -810,13 +961,15 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、専門業務型裁量労働制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "7b676ce203b60eee90747456fd26a3230d781ae9d35db50cc1374d67c78002c1",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -870,7 +1023,8 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、専門業務型裁量労働制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動検",
@@ -892,7 +1046,8 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、専門業務型裁量労働制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -914,7 +1069,8 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、専門業務型裁量労働制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "作監",
@@ -936,13 +1092,15 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、専門業務型裁量労働制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "1eeb031f2c37b4483704d97f099fb0cb3a70708f470890b33e7477bdc8c3ebec",
+   "prompt_version": "",
    "deadline_fp": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33"
   },
   {
@@ -972,14 +1130,15 @@
      "status": "ReadTimeout",
      "method": "static",
      "ok": false,
-     "fails": 8
+     "fails": 9
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "ad03cf7f481772575040feff07fa61041490f31cd3a3998dfb3f0bd52a00def7",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -997,7 +1156,7 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 5
+     "fails": 6
     }
    ],
    "jobs": [
@@ -1020,7 +1179,8 @@
      "first_seen": "2026-12-13 21:03",
      "source_kind": "官網",
      "status_raw": "◯",
-     "note_raw": "試用期間3ヶ月、正社員登用の場合あり"
+     "note_raw": "試用期間3ヶ月、正社員登用の場合あり",
+     "away": ""
     },
     {
      "role": "動画",
@@ -1041,7 +1201,8 @@
      "first_seen": "2026-12-13 21:03",
      "source_kind": "官網",
      "status_raw": "◯",
-     "note_raw": "試用期間3ヶ月、正社員登用の場合あり"
+     "note_raw": "試用期間3ヶ月、正社員登用の場合あり",
+     "away": ""
     },
     {
      "role": "動検",
@@ -1062,13 +1223,15 @@
      "first_seen": "2026-12-13 21:03",
      "source_kind": "官網",
      "status_raw": "◯",
-     "note_raw": "試用期間3ヶ月、正社員登用の場合あり"
+     "note_raw": "試用期間3ヶ月、正社員登用の場合あり",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-13 21:03",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": "2f387944d010dbffe67cfbd7d06f8156172618e9e05baa1d4cf1860f0baebdec",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -1109,6 +1272,18 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/kinemacitrus_jobs/work_1447651/?via_recruit_page=1",
+     "kind": "求人網站",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://en-gage.net/kinemacitrus_jobs/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [
@@ -1132,7 +1307,8 @@
      "source_kind": "官網",
      "status_raw": "✕",
      "note_raw": "募集已結束。締切日2026年5月10日",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -1154,7 +1330,8 @@
      "source_kind": "官網",
      "status_raw": "✕",
      "note_raw": "募集已結束。締切日2026年5月10日",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -1176,7 +1353,8 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "初回6か月契約、試用期間なし、月額報酬制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -1198,13 +1376,15 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "初回6か月契約、試用期間なし、月額報酬制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "1b249d1714e97c80c1aa2d3bce32159cf0da1297b0048fe36e14e02425cec321",
+   "prompt_version": "",
    "deadline_fp": "25555fd54a3c8beb80a29c963a9edc833a7d5fb5a66ba95ddb605a16bcca4514"
   },
   {
@@ -1248,13 +1428,15 @@
      "source_kind": "官網",
      "status_raw": "△",
      "note_raw": "随時募集、研修期間3カ月前後は固定報酬16万円",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "6545d4a6b622008487868033c6d8d9e0b5f039076ff006b878495bba3a026b71",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -1318,7 +1500,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "2028年度採用、年俸制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -1340,7 +1523,8 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "年俸制、選考により正社員または契約社員決定",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -1362,7 +1546,8 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "第二新卒採用、試用期間3ヵ月、年俸制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -1384,13 +1569,15 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "第二新卒採用、試用期間3ヵ月、年俸制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "bc4895630d157c97b12d12f22bb0e94219c0ac5b67f08711f6badd847022ff8f",
+   "prompt_version": "",
    "deadline_fp": "74313561d1897af3dc03f4fae174960d28968f92b49230523faca462b848db60"
   },
   {
@@ -1431,6 +1618,18 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+     "kind": "求人網站",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://hrmos.co/pages/cyberagent-group/jobs",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [
@@ -1454,7 +1653,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "2028年度採用、年俸制",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動検",
@@ -1476,7 +1676,8 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "年俸制、裁量労働制適用の可能性あり",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -1498,7 +1699,8 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "エージェント求人、年収400万〜800万円",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "作監",
@@ -1520,7 +1722,8 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "エージェント求人、年収400万〜800万円",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動検",
@@ -1542,13 +1745,15 @@
      "source_kind": "求人網站",
      "status_raw": "◯",
      "note_raw": "エージェント求人、年収400万〜800万円",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "6a534a778b46ddeb882df591c54c45e00a5dfa4a434a59e93301a7214ffd3e0a",
+   "prompt_version": "",
    "deadline_fp": "74313561d1897af3dc03f4fae174960d28968f92b49230523faca462b848db60"
   },
   {
@@ -1592,13 +1797,15 @@
      "source_kind": "官網",
      "status_raw": "△",
      "note_raw": "見習い期間あり、随時募集",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "94f592d36db41346d1b131469c439f766795d6ef29547ba1886f47d9fe5a03a7",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -1620,10 +1827,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "e5d03a2e67eafac02c1f7730098221133b2318c44305b19164b6eff3e7ad5369",
+   "fingerprint": "05aa71cc9ab7e9af0c4d9f7e605564aa5b664b972c782f944824201b62357ce0",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -1647,10 +1855,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "afe0ee962738a919cf45332e4aad8efba0db176efb972f333171eb3b80c43f84",
+   "fingerprint": "7bba19be157b7c560ea5df6b6cdaf51dffc89017d1323e2978e9756e1eb11635",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -1670,14 +1879,15 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 8
+     "fails": 9
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": "",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -1697,14 +1907,15 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 8
+     "fails": 9
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": "",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -1728,10 +1939,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "f8453db7a92e23054f2584984a79666ddba4c2480c174c1ce47575615e093e89",
+   "fingerprint": "856dd4fcac02dda60ff6cdae518df1f2d8803783e022c8f703515d2c498b13d5",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -1765,12 +1977,15 @@
      "promotion_training": "",
      "experience": "",
      "note": "",
+     "deadline": null,
+     "location": "東京都",
      "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
      "source_quote": "動画からスタートし、本人の能力・希望に応じ以下の役割等を担って頂きます。",
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "2613fa36b8ef",
      "source_kind": "官網",
      "first_seen": "2026-12-14 10:50"
@@ -1787,12 +2002,15 @@
      "promotion_training": "",
      "experience": "",
      "note": "",
+     "deadline": null,
+     "location": "東京都",
      "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
-     "source_quote": "・動画検査",
+     "source_quote": "動画からスタートし、本人の能力・希望に応じ以下の役割等を担って頂きます。\n・動画検査",
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "8e3f1592148c",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
@@ -1809,12 +2027,15 @@
      "promotion_training": "",
      "experience": "",
      "note": "",
+     "deadline": null,
+     "location": "東京都",
      "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
-     "source_quote": "・原画",
-     "quote_verified": true,
+     "source_quote": "動画からスタートし、本人の能力・希望に応じ以下の役割等を担って頂きます。\n・原画",
+     "quote_verified": false,
      "status_raw": "◯",
      "note_raw": "",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "229766473144",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
@@ -1831,21 +2052,125 @@
      "promotion_training": "",
      "experience": "",
      "note": "",
+     "deadline": null,
+     "location": "東京都",
      "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
-     "source_quote": "・作画監督",
-     "quote_verified": true,
+     "source_quote": "動画からスタートし、本人の能力・希望に応じ以下の役割等を担って頂きます。\n・作画監督",
+     "quote_verified": false,
      "status_raw": "◯",
      "note_raw": "",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "72a7093bd002",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
+    },
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "不明",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "deadline": null,
+     "location": "徳島県",
+     "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
+     "source_quote": "動画からスタートし、本人の能力・希望に応じ以下の役割等を担って頂きます。",
+     "quote_verified": true,
+     "status_raw": "◯",
+     "note_raw": "",
+     "last_verified": "2026-12-16 00:56",
+     "away": "徳島県",
+     "key": "34095be2c5e9",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    },
+    {
+     "role": "動検",
+     "status": "◯",
+     "target": "不明",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "deadline": null,
+     "location": "徳島県",
+     "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
+     "source_quote": "動画からスタートし、本人の能力・希望に応じ以下の役割等を担って頂きます。\n・動画検査",
+     "quote_verified": true,
+     "status_raw": "◯",
+     "note_raw": "",
+     "last_verified": "2026-12-16 00:56",
+     "away": "徳島県",
+     "key": "8fb0d08d60d8",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    },
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "不明",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "deadline": null,
+     "location": "徳島県",
+     "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
+     "source_quote": "動画からスタートし、本人の能力・希望に応じ以下の役割等を担って頂きます。\n・原画",
+     "quote_verified": false,
+     "status_raw": "◯",
+     "note_raw": "",
+     "last_verified": "2026-12-16 00:56",
+     "away": "徳島県",
+     "key": "753e3ffca2fd",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    },
+    {
+     "role": "作監",
+     "status": "◯",
+     "target": "不明",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "",
+     "deadline": null,
+     "location": "徳島県",
+     "source_url": "https://ufotable-recruit.snar.jp/index.aspx",
+     "source_quote": "動画からスタートし、本人の能力・希望に応じ以下の役割等を担って頂きます。\n・作画監督",
+     "quote_verified": false,
+     "status_raw": "◯",
+     "note_raw": "",
+     "last_verified": "2026-12-16 00:56",
+     "away": "徳島県",
+     "key": "3dff928040e6",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
     }
    ],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "363769468ebea81f5d1844366505a4c002555a6a21aa2bbf1af48ed185f13388",
+   "fingerprint": "3aee94f83557aaa297af8f9aebcc8a8a355a8d20c93e304df3fff02151f0c455",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -1886,10 +2211,11 @@
      "quote_verified": false,
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
      "key": "fdede71f1307",
      "source_kind": "官網",
-     "first_seen": "2026-12-14 10:50"
+     "first_seen": "2026-12-14 10:50",
+     "away": ""
     },
     {
      "role": "原画",
@@ -1908,16 +2234,18 @@
      "quote_verified": false,
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
      "key": "fa6b8ba125c3",
      "source_kind": "官網",
-     "first_seen": "2026-12-16 00:11"
+     "first_seen": "2026-12-16 00:11",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 這次說沒有職缺，下次再確認一次",
    "fingerprint": "747049a9d39083f66b09588d12dda0d3de186561f4c79eda8f743f7ceb5e97c2",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -1951,10 +2279,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "69b718814d24908d3ea12b875947402ff387937c4fcb6a38fa7a3d413a22a4bf",
+   "fingerprint": "d0f1d360a56d9015b6929749900dbe053ffec05fecc096fcd53a8f16b181bd3b",
+   "prompt_version": "4",
    "deadline_fp": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33"
   },
   {
@@ -1995,16 +2324,18 @@
      "quote_verified": true,
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
      "key": "77cc523147a3",
      "source_kind": "官網",
-     "first_seen": "2026-12-14 10:50"
+     "first_seen": "2026-12-14 10:50",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 這次說沒有職缺，下次再確認一次",
    "fingerprint": "3c84f3ee06055daeb525bf83429a436704f1c0b2c9ab34b5ab78dfbe19488f56",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2031,16 +2362,16 @@
      "kind": "求人網站",
      "target_hint": "中途",
      "browser": false,
-     "status": "200",
-     "method": "browser",
-     "ok": true,
-     "fails": 0
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
+     "fails": 1
     }
    ],
    "jobs": [
     {
      "role": "作監",
-     "status": "◯",
+     "status": "△",
      "target": "中途",
      "age_limit": null,
      "contract": "正社員",
@@ -2049,7 +2380,7 @@
      "fixed_overtime_hours": null,
      "promotion_training": "",
      "experience": "作画監督経験3年以上",
-     "note": "試用期間3ヶ月あり",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-16）｜試用期間3ヶ月あり",
      "source_url": "https://tenshoku.mynavi.jp/company/288309/joblist/",
      "source_quote": "作画監督として原画・品質管理、指導育成や企画提案にも携わり...",
      "quote_verified": false,
@@ -2058,13 +2389,15 @@
      "last_verified": "2026-12-16 00:11",
      "key": "b4b5244914d5",
      "source_kind": "求人網站",
-     "first_seen": "2026-12-16 00:11"
+     "first_seen": "2026-12-16 00:11",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "6c241204658d7c92b83ea47a69ba17058156f75ad6ed691a393b8b8047ec931e",
+   "fingerprint": "46603c958432a7107d5424d1aa3092915d4fc74b8462f1438a30189483114eb8",
+   "prompt_version": "4",
    "deadline_fp": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33"
   },
   {
@@ -2095,6 +2428,18 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://www.sunrise-inc.co.jp/sakuga/requirements.php",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://www.sunrise-inc.co.jp/sakuga/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [
@@ -2115,16 +2460,18 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "スタジオ常駐のフリーランス",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
      "key": "fb1df7bef873",
      "source_kind": "官網",
-     "first_seen": "2026-12-13 21:03"
+     "first_seen": "2026-12-13 21:03",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "9d7ab743e3c568a3d8300bb1193e08f872ae9de60fef13d43c51055653693d4e",
+   "prompt_version": "",
    "deadline_fp": "3f1f3af6d1f9d48a8fb73d5cd504d3b402151162c7d94c6325bfd3dacf89f81b"
   },
   {
@@ -2149,10 +2496,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "135dcdfc451a7a8e4a8c022b0f6ef7f63ac2a06fc9e4b75ad308bbec6241d976",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2176,10 +2524,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "7b11556581c824db5ff6ccaa0c056be4b55a4ba742b80ffa8f7fec58178c15a8",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2220,16 +2569,18 @@
      "quote_verified": false,
      "status_raw": "◯",
      "note_raw": "障がい者雇用、3ヶ月毎更新",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
      "key": "81d1ebd3bcce",
      "source_kind": "官網",
-     "first_seen": "2026-12-16 00:11"
+     "first_seen": "2026-12-16 00:11",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "b9a63f1c51db980a0c80b4ac5098493faaadae5aca43cf1649f531f91869abdb",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2253,10 +2604,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "08dc30105c0a2a2c2209d5e8ab59f3239b4fcfed80eadf2338f9c9c81fc3e06d",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2277,13 +2629,26 @@
      "method": "browser",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://www.satelight.co.jp/recruit_category/mid_career/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://www.satelight.co.jp/recruit/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "74da852a03a2a0f275620ec7161dc915c90792745a203b1bff8db886dd7986bd",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2307,10 +2672,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "be6057e5f2a4aa819a723e75ca46ffd529ee85a35125688a259516367990b5ae",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2351,16 +2717,18 @@
      "quote_verified": false,
      "status_raw": "◯",
      "note_raw": "研修期間中20万、終了後21.5万＋固定残業",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
      "key": "8b2725f03f49",
      "source_kind": "官網",
-     "first_seen": "2026-12-13 21:03"
+     "first_seen": "2026-12-13 21:03",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-16 00:11",
-   "error": "",
+   "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "974a68fd53b651e85428976aee9b41d6d3d812fda17d89ee73713cd48b16e927",
+   "prompt_version": "",
    "deadline_fp": "1efddeb87da78a2edfdad7804ec1922bbe39992752281d6348d1e29c23f5266b"
   },
   {
@@ -2380,14 +2748,15 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 8
+     "fails": 9
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": "",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -2418,6 +2787,30 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb%e6%a4%9c%e6%9f%bb/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB%E6%A4%9C%E6%9F%BB%E4%B8%AD%E9%80%94%E6%8E%A1%E7%94%A8/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB2025%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [
@@ -2441,7 +2834,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間3個月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -2463,13 +2857,15 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間最長3個月條件不變",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 10:50",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "2f6a45d30f58a285e4c90d6811f2520ebb1b5de5dcfebfd0672e529f2cfa008e",
+   "prompt_version": "",
    "deadline_fp": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33"
   },
   {
@@ -2503,10 +2899,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 10:50",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "d648a76629c2a537cf869b07dc3a4b1e0d8ee85fa7debcddd490d8faa7832d4e",
+   "prompt_version": "",
    "deadline_fp": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33"
   },
   {
@@ -2530,10 +2927,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 10:50",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "99496c99e3f17d42383c2be8808acad53400657f557351140ec6dcebcd76cb72",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2559,10 +2957,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 10:50",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "1eb3fa43ed56cc5382f93d57786ffe7fc66feb57463a62913ea2da4a91807d94",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2593,6 +2992,18 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://recruit.witstudio.co.jp/job/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://recruit.witstudio.co.jp/job/job-11",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [
@@ -2616,7 +3027,8 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -2638,13 +3050,15 @@
      "source_kind": "官網",
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 10:50",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "a235ad193d5ef81fe010f6480c87980c70809040aa3b1bb4173caf112a59cf46",
+   "prompt_version": "",
    "deadline_fp": "91109606dafb7ce8c7e3ca014cf87fbc203951b662bedcca14f4403bd28013c2"
   },
   {
@@ -2686,7 +3100,8 @@
      "source_kind": "官網",
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動画",
@@ -2708,13 +3123,15 @@
      "source_kind": "官網",
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 10:50",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "2d49bd8325cac861ae73534d786811fc3eea5bb7a123c0b75d54e1172f069797",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2736,10 +3153,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 10:50",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "21cb3502db10505b8b09c480f49a5bc4898a751390ed46eed6b9f71a6e277b93",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2758,13 +3176,50 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/arvo-animation_saiyo/work_3888127/?via_recruit_page=1",
+     "kind": "求人網站",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://en-gage.net/arvo-animation_saiyo/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/arvo-animation_saiyo/work_3888124/?via_recruit_page=1",
+     "kind": "求人網站",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://en-gage.net/arvo-animation_saiyo/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://en-gage.net/arvo-animation_saiyo/work_3880982/?via_recruit_page=1",
+     "kind": "求人網站",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://en-gage.net/arvo-animation_saiyo/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 10:50",
    "error": "Gemini 失敗：HTTPStatusError",
    "fingerprint": "ad87be0ee6b307901e8d84c42c72eddba3d199215d8ba0ddbb1a903aedc07d92",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2798,7 +3253,7 @@
    "jobs": [
     {
      "role": "動画",
-     "status": "◯",
+     "status": "✕",
      "target": "新卒・既卒",
      "age_limit": null,
      "contract": "契約社員",
@@ -2807,20 +3262,22 @@
      "fixed_overtime_hours": 20.0,
      "promotion_training": "正社員登用有",
      "experience": "不問",
-     "note": "見習い2〜8ヶ月程度",
+     "note": "應徵截止日 2026-05-29 已過｜見習い期間2～8ヶ月程度",
+     "deadline": "2026-05-29",
+     "location": "東京都練馬区",
      "source_url": "https://www.dogakobo.com/recruit/pdf/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC(2027%E6%96%B0%E5%8D%92).pdf",
      "source_quote": "231,400円（20時間分の固定残業代含む）",
      "quote_verified": false,
-     "status_raw": "◯",
-     "note_raw": "見習い2〜8ヶ月程度",
-     "last_verified": "2026-12-16 00:11",
+     "status_raw": "△",
+     "note_raw": "見習い期間2～8ヶ月程度",
+     "away": "",
      "key": "265be9e32b49",
      "source_kind": "官網",
      "first_seen": "2026-12-13 21:03"
     },
     {
      "role": "原画",
-     "status": "◯",
+     "status": "✕",
      "target": "新卒・既卒",
      "age_limit": null,
      "contract": "契約社員",
@@ -2829,20 +3286,22 @@
      "fixed_overtime_hours": 20.0,
      "promotion_training": "正社員登用有",
      "experience": "不問",
-     "note": "見習い2〜8ヶ月程度",
+     "note": "應徵截止日 2026-05-29 已過｜見習い期間2～8ヶ月程度",
+     "deadline": "2026-05-29",
+     "location": "東京都練馬区",
      "source_url": "https://www.dogakobo.com/recruit/pdf/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC(2027%E6%96%B0%E5%8D%92).pdf",
      "source_quote": "231,400円（20時間分の固定残業代含む）",
      "quote_verified": false,
-     "status_raw": "◯",
-     "note_raw": "見習い2〜8ヶ月程度",
-     "last_verified": "2026-12-16 00:11",
+     "status_raw": "△",
+     "note_raw": "見習い期間2～8ヶ月程度",
+     "away": "",
      "key": "a0b8ff968f86",
      "source_kind": "官網",
      "first_seen": "2026-12-13 21:03"
     },
     {
      "role": "作監",
-     "status": "◯",
+     "status": "✕",
      "target": "新卒・既卒",
      "age_limit": null,
      "contract": "契約社員",
@@ -2851,22 +3310,25 @@
      "fixed_overtime_hours": 20.0,
      "promotion_training": "正社員登用有",
      "experience": "不問",
-     "note": "見習い2〜8ヶ月程度",
+     "note": "應徵截止日 2026-05-29 已過｜見習い期間2～8ヶ月程度",
+     "deadline": "2026-05-29",
+     "location": "東京都練馬区",
      "source_url": "https://www.dogakobo.com/recruit/pdf/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC(2027%E6%96%B0%E5%8D%92).pdf",
      "source_quote": "231,400円（20時間分の固定残業代含む）",
      "quote_verified": false,
-     "status_raw": "◯",
-     "note_raw": "見習い2〜8ヶ月程度",
-     "last_verified": "2026-12-16 00:11",
+     "status_raw": "△",
+     "note_raw": "見習い期間2～8ヶ月程度",
+     "away": "",
      "key": "93c3672c1508",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
     }
    ],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "d2477ebb3cade826f2ce983ae10f9f22e76fc752cd291c009a08c26583bf6e2f",
+   "fingerprint": "192a2774b1ee485ccf53fc1d1b4abeb7ad7072c675f75a6943bee7f6e3302fb3",
+   "prompt_version": "4",
    "deadline_fp": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33"
   },
   {
@@ -2897,15 +3359,18 @@
      "pay_type": "保底＋出来高",
      "monthly_min_man": 20.0,
      "fixed_overtime_hours": null,
-     "promotion_training": "社員登用実績有",
-     "experience": "経験者も応募可",
+     "promotion_training": "社員登用有",
+     "experience": "不問",
      "note": "頁面公告：※アニメーター（中野スタジオ）の募集は終了しました｜募集已結束",
+     "deadline": "2026-06-30",
+     "location": "東京都中野区",
      "source_url": "https://colorido.co.jp/recruit/",
      "source_quote": "アニメーター（中野スタジオ）の募集は終了しました",
      "quote_verified": true,
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "548c44ec4c0b",
      "source_kind": "官網",
      "first_seen": "2026-12-14 10:50"
@@ -2919,24 +3384,28 @@
      "pay_type": "純出来高",
      "monthly_min_man": null,
      "fixed_overtime_hours": null,
-     "promotion_training": "社員登用実績有",
-     "experience": "経験・実績に応じて",
+     "promotion_training": "社員登用有",
+     "experience": "不問",
      "note": "頁面公告：※アニメーター（中野スタジオ）の募集は終了しました｜募集已結束",
+     "deadline": "2026-06-30",
+     "location": "東京都中野区",
      "source_url": "https://colorido.co.jp/recruit/",
-     "source_quote": "アニメーター（中野スタジオ）の募集は終了しました",
+     "source_quote": "プリビズ原画アニメーター（京都スタジオ）、アニメーター（京都スタジオ）の募集は終了しました",
      "quote_verified": true,
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "a6eadbfa499d",
      "source_kind": "官網",
      "first_seen": "2026-12-14 10:50"
     }
    ],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "c4d49f508795dd18fbb5d71fa1b29cfbe2f652dff8204fc1bfbc3fbbd1458161",
+   "fingerprint": "cac8f2f74bf5b420d787994ea1b26061d78adc0909ae93c20ebeea91d4592ee7",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2958,10 +3427,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "470c6b1a62c55b825b56787a2b4627a0f5570e551af5bfd65e128c73063be841",
+   "fingerprint": "1812ed63d67492ef3bef5bdf62d00f0538dcc63a2c09e14dae733ed0eaecd99f",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -2983,10 +3453,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "98fc42fd00e4e5259ac92a31c548a138cc2b18aa7e853ba562060c90fd7fca9a",
+   "fingerprint": "c683830db03da54783194adef22d37d28ed16263a8ae527d7b6dbf8c37470efa",
+   "prompt_version": "4",
    "deadline_fp": "0876f4f90ce5abc2c096ac1a70601570c052f4f94b6a0ca4486a91428c878d64"
   },
   {
@@ -3005,14 +3476,175 @@
      "method": "browser",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://ajiado.co.jp/recruit/job/UaGgAfjG",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://ajiado.co.jp/recruit",
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://ajiado.co.jp/recruit/job/u5drltG0",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://ajiado.co.jp/recruit",
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://ajiado.co.jp/recruit/job/5g24bK3T",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://ajiado.co.jp/recruit",
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://ajiado.co.jp/recruit/job/4R5S-s4U",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://ajiado.co.jp/recruit",
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://ajiado.co.jp/recruit/job",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://ajiado.co.jp/recruit",
+     "status": "200",
+     "method": "browser",
+     "ok": true,
+     "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "✕",
+     "target": "新卒",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "固定月薪",
+     "monthly_min_man": 20.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "原画研修制度有",
+     "experience": "不問",
+     "note": "應徵截止日 2026-10-30 已過｜18歳以上",
+     "deadline": "2026-10-30",
+     "location": "埼玉県",
+     "source_url": "https://ajiado.co.jp/recruit/job/UaGgAfjG",
+     "source_quote": "月額20万円 賞与あり(年2回)",
+     "quote_verified": true,
+     "status_raw": "◯",
+     "note_raw": "18歳以上",
+     "away": "埼玉県",
+     "key": "e9405329ca8d",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    },
+    {
+     "role": "動検",
+     "status": "✕",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "要経験",
+     "note": "募集已結束",
+     "deadline": null,
+     "location": "",
+     "source_url": "https://ajiado.co.jp/recruit/job/u5drltG0",
+     "source_quote": "募集は終了しました。",
+     "quote_verified": true,
+     "status_raw": "✕",
+     "note_raw": "募集已結束",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
+     "key": "a5461da8aefc",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    },
+    {
+     "role": "動画",
+     "status": "✕",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "不問",
+     "note": "募集已結束",
+     "deadline": null,
+     "location": "",
+     "source_url": "https://ajiado.co.jp/recruit/job/5g24bK3T",
+     "source_quote": "募集は終了しました。",
+     "quote_verified": true,
+     "status_raw": "✕",
+     "note_raw": "募集已結束",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
+     "key": "55a4884d98f9",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    },
+    {
+     "role": "原画",
+     "status": "✕",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "不明",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "要経験",
+     "note": "募集已結束",
+     "deadline": null,
+     "location": "",
+     "source_url": "https://ajiado.co.jp/recruit/job/4R5S-s4U",
+     "source_quote": "募集は終了しました。",
+     "quote_verified": true,
+     "status_raw": "✕",
+     "note_raw": "募集已結束",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
+     "key": "d2605daa70fc",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    }
+   ],
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "e215fcb50d676649ad8b86793b63574599d3136e145ef7a7eca0a20b4a16dbd2",
-   "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
+   "fingerprint": "1b659233973bf687b74f4eb02c8c79c4697780bc5de7fe0a3150530b63a9f39f",
+   "prompt_version": "4",
+   "deadline_fp": "793e69fdc90bc9d757a06c28d1c212265b0a48f8ce19f8becfd60be359c6e162"
   },
   {
    "name": "SynergySP",
@@ -3030,14 +3662,115 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://synergy-sp.com/recruit/sakuga/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://synergy-sp.com/recruit/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://synergy-sp.com/recruit/sakuga_career/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://synergy-sp.com/recruit/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "△",
+     "target": "新卒",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "固定月額報酬",
+     "monthly_min_man": 12.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "原画へステップアップ",
+     "experience": "不問",
+     "note": "2027年3月卒業見込み",
+     "deadline": null,
+     "location": "",
+     "source_url": "https://synergy-sp.com/recruit/sakuga/",
+     "source_quote": "月額12万円（業務委託料として支給）",
+     "quote_verified": true,
+     "status_raw": "△",
+     "note_raw": "2027年3月卒業見込み",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
+     "key": "54c7cf49a8ad",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    },
+    {
+     "role": "動画",
+     "status": "△",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "固定月額報酬",
+     "monthly_min_man": 12.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "原画へステップアップ",
+     "experience": "不問",
+     "note": "年齢不問随時募集",
+     "deadline": null,
+     "location": "",
+     "source_url": "https://synergy-sp.com/recruit/sakuga_career/",
+     "source_quote": "月額12万円（業務委託料として支給）",
+     "quote_verified": true,
+     "status_raw": "△",
+     "note_raw": "年齢不問随時募集",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
+     "key": "9dad6aef158a",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    },
+    {
+     "role": "動検",
+     "status": "△",
+     "target": "不限",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "固定月額報酬",
+     "monthly_min_man": 12.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "原画へステップアップ",
+     "experience": "要経験",
+     "note": "年齢不問随時募集",
+     "deadline": null,
+     "location": "",
+     "source_url": "https://synergy-sp.com/recruit/sakuga_career/",
+     "source_quote": "月額12万円（業務委託料として支給）",
+     "quote_verified": true,
+     "status_raw": "△",
+     "note_raw": "年齢不問随時募集",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
+     "key": "03d32960c057",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    }
+   ],
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "592fa5dec4cd3217d2029cd815bdfd1d5ebabe6cb347370e6e72cf12e1174370",
-   "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
+   "fingerprint": "4b5508b312f7b20ba85d1badf5edda4f827977feeabfadfdc38d8c4b80ecf241",
+   "prompt_version": "4",
+   "deadline_fp": "74313561d1897af3dc03f4fae174960d28968f92b49230523faca462b848db60"
   },
   {
    "name": "ゼロジー",
@@ -3060,10 +3793,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "3b00e3aee896b7df10e3edd211d353649fabb2292d84c6ff70bd473cecd6a66a",
+   "fingerprint": "acff68b5ec7c6311ece6ae8c7e8c7fb917a5663176148a5cd5114e763e8dd690",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3087,7 +3821,7 @@
    "jobs": [
     {
      "role": "動画",
-     "status": "◯",
+     "status": "△",
      "target": "不限",
      "age_limit": null,
      "contract": "業務委託",
@@ -3095,21 +3829,24 @@
      "monthly_min_man": 5.0,
      "fixed_overtime_hours": null,
      "promotion_training": "",
-     "experience": "特になし",
-     "note": "応相談",
+     "experience": "不問",
+     "note": "契約形態応相談",
+     "deadline": null,
+     "location": "東京都中野区",
      "source_url": "https://project-no9.co.jp/recruit/",
      "source_quote": "固定給50000円＋交通費（上限10000円）＋出来高歩合制",
      "quote_verified": true,
-     "status_raw": "◯",
-     "note_raw": "応相談",
-     "last_verified": "2026-12-16 00:11",
+     "status_raw": "△",
+     "note_raw": "契約形態応相談",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "88f15fdaac66",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
     },
     {
      "role": "原画",
-     "status": "◯",
+     "status": "△",
      "target": "不限",
      "age_limit": null,
      "contract": "業務委託",
@@ -3117,21 +3854,24 @@
      "monthly_min_man": 5.0,
      "fixed_overtime_hours": null,
      "promotion_training": "",
-     "experience": "特になし",
-     "note": "応相談",
+     "experience": "不問",
+     "note": "契約形態応相談",
+     "deadline": null,
+     "location": "東京都中野区",
      "source_url": "https://project-no9.co.jp/recruit/",
      "source_quote": "固定給50000円＋交通費（上限10000円）＋出来高歩合制",
      "quote_verified": true,
-     "status_raw": "◯",
-     "note_raw": "応相談",
-     "last_verified": "2026-12-16 00:11",
+     "status_raw": "△",
+     "note_raw": "契約形態応相談",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "d85b96e9bc61",
      "source_kind": "官網",
      "first_seen": "2026-12-13 21:03"
     },
     {
      "role": "作監",
-     "status": "◯",
+     "status": "△",
      "target": "不限",
      "age_limit": null,
      "contract": "業務委託",
@@ -3139,23 +3879,27 @@
      "monthly_min_man": 5.0,
      "fixed_overtime_hours": null,
      "promotion_training": "",
-     "experience": "特になし",
-     "note": "応相談",
+     "experience": "不問",
+     "note": "契約形態応相談",
+     "deadline": null,
+     "location": "東京都中野区",
      "source_url": "https://project-no9.co.jp/recruit/",
      "source_quote": "固定給50000円＋交通費（上限10000円）＋出来高歩合制",
      "quote_verified": true,
-     "status_raw": "◯",
-     "note_raw": "応相談",
-     "last_verified": "2026-12-16 00:11",
+     "status_raw": "△",
+     "note_raw": "契約形態応相談",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "3fce494b4f0f",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
     }
    ],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "7cc675d027bc85e5b9371c0d8742a2b1a614ea82a415848137dfa613b3cb7409",
+   "fingerprint": "13d066b94dfa082065162135ae267ed6295ba948e3bca134258c0d8a4308e6a7",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3179,10 +3923,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-15 23:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "fa314f2185d956bc75085597adbeedbdf1292f0ec620ba4f716fc94536cf36f0",
+   "fingerprint": "c545f4eadb33d2bdc19b31d65ee3af1f1b25f177100a31618dec6f9cd01cf09c",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3204,10 +3949,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-15 23:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "1436c0a56f9e12e8fe86936d10f861e4504b05676afeee9961d65215321fd7d8",
+   "fingerprint": "137ce8bf1780d905192d2a0e97ee3a261a746abd18123394fdb8aadf63751bbe",
+   "prompt_version": "4",
    "deadline_fp": "8b5950a2c35ca7336b5e5abbe8568d37b721e37d60fbb2f9805f1c95206c6133"
   },
   {
@@ -3231,10 +3977,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-15 23:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "f2d54596af35566526c4e9dad29b1b537b69b06442bf13bb9e1ec4e2d7118c1f",
+   "fingerprint": "b55ff0eed15e314ae03ff7754fc5e793d29c805bf8f4dc7f8df0e101a173687a",
+   "prompt_version": "4",
    "deadline_fp": "1499042a53cb1150707eecf8bf92e12102827e0c52d98f5f1bf99c21d07a60ea"
   },
   {
@@ -3266,10 +4013,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-15 23:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "6d2fb7f2477f723f8537c19725ac56a49d8546d91e4cc9d07560aa9a718114e2",
+   "fingerprint": "94217aa17ce0ae49814db9f23dbb2b2e68a63d6d30e9a7f2a420d0def40f4463",
+   "prompt_version": "4",
    "deadline_fp": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33"
   },
   {
@@ -3311,13 +4059,15 @@
      "source_kind": "官網",
      "status_raw": "✕",
      "note_raw": "募集已結束。神戸スタジオ",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 這次說沒有職缺，下次再確認一次",
    "fingerprint": "7d18cb3e55bbf2738608ec1f00984b300b181af8ac6a7f343e8e9e1c9ec1fe76",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3346,14 +4096,27 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://www.nippon-animation.co.jp/recruit/",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://www.nippon-animation.co.jp/recruit/career/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-15 23:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "82bb397bce1b9768898e962574533b397e777e3913c125c73695168922ba7e91",
-   "deadline_fp": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33"
+   "fingerprint": "7f7463d272b6efdfa38cd0fc4836cfef2a97099404d249187757eb9619743f7d",
+   "prompt_version": "4",
+   "deadline_fp": "74313561d1897af3dc03f4fae174960d28968f92b49230523faca462b848db60"
   },
   {
    "name": "手塚プロダクション",
@@ -3374,10 +4137,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-15 23:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "f1dd5b683205914c4168add9675f6444b64e89b2b5d7039d5cd8803c55095371",
+   "fingerprint": "5105a7ada4e24623d5521f17e64d041a4e760976f5e082e2f5e2fe45ced66367",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3392,6 +4156,30 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": false,
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://corp.toei-anim.co.jp/ja/recruit/mid-career_recruitment.html",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://corp.toei-anim.co.jp/ja/recruit.html",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://corp.toei-anim.co.jp/ja/recruit_grad.html",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://corp.toei-anim.co.jp/ja/recruit.html",
      "status": "200",
      "method": "static",
      "ok": true,
@@ -3419,7 +4207,8 @@
      "source_kind": "官網",
      "status_raw": "△",
      "note_raw": "キャリア採用／パートナー募集項目",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "動検",
@@ -3441,13 +4230,15 @@
      "source_kind": "官網",
      "status_raw": "△",
      "note_raw": "キャリア採用／パートナー募集項目",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-15 23:11",
-   "error": "",
+   "error": "Gemini 這次說沒有職缺，下次再確認一次",
    "fingerprint": "661b01b1bb81c97ef6a13881f00937421625bc9a083fe5cfd0d4e9fb2c444316",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3469,10 +4260,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "17374e18bdec586f9470f2de35fbe2b3d22c69145bef4d327b962756325e6710",
+   "fingerprint": "a3433048e3045cc10f769a8070de209988b9342ae69c66bf4eaef0dde415a28a",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3493,14 +4285,65 @@
      "method": "static",
      "ok": true,
      "fails": 0
+    },
+    {
+     "url": "https://www.felixfilm.co.jp/recruit/tokyo.html",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://www.felixfilm.co.jp/recruit/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
+    },
+    {
+     "url": "https://www.felixfilm.co.jp/recruit/kobe.html",
+     "kind": "官網",
+     "target_hint": "",
+     "browser": false,
+     "discovered": true,
+     "from": "https://www.felixfilm.co.jp/recruit/",
+     "status": "200",
+     "method": "static",
+     "ok": true,
+     "fails": 0
     }
    ],
-   "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "jobs": [
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": null,
+     "contract": "業務委託",
+     "pay_type": "純出来高",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "未経験可",
+     "note": "随時応募、定員になり次第終了",
+     "deadline": null,
+     "location": "本社（東京都三鷹市）",
+     "source_url": "https://www.felixfilm.co.jp/recruit/tokyo.html",
+     "source_quote": "完全出来高（高い画力を有している方の社員登用あり）",
+     "quote_verified": true,
+     "status_raw": "◯",
+     "note_raw": "随時応募、定員になり次第終了",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
+     "key": "d4187f270553",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    }
+   ],
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "e462d6713cc5edc75a46428a84f65a70a64ae99b682f3fd6d429fbdb79c50970",
-   "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
+   "fingerprint": "3d9ae6c05e1bb3fef2902c73ec571d76aa51acb7feae8be7ab0fd4257b4c72a3",
+   "prompt_version": "4",
+   "deadline_fp": "74313561d1897af3dc03f4fae174960d28968f92b49230523faca462b848db60"
   },
   {
    "name": "C2C",
@@ -3517,14 +4360,15 @@
      "status": "ConnectTimeout",
      "method": "static",
      "ok": false,
-     "fails": 8
+     "fails": 9
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "fingerprint": "",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -3566,7 +4410,8 @@
      "source_kind": "官網",
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     },
     {
      "role": "原画",
@@ -3588,13 +4433,15 @@
      "source_kind": "官網",
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11"
+     "last_verified": "2026-12-16 00:56",
+     "away": ""
     }
    ],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "2026-12-14 10:50",
    "error": "Gemini 這次說沒有職缺，下次再確認一次",
    "fingerprint": "10a6148d30aec64ccde52e21a4292b587778bf2f4c9c46cec56166e151eef43f",
+   "prompt_version": "",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3617,54 +4464,61 @@
    ],
    "jobs": [
     {
-     "role": "動画",
-     "status": "◯",
-     "target": "新卒・既卒",
-     "age_limit": 30,
-     "contract": "業務委託",
-     "pay_type": "保底＋出来高",
-     "monthly_min_man": 10.0,
-     "fixed_overtime_hours": null,
-     "promotion_training": "",
-     "experience": "未経験可",
-     "note": "業務委託 または 契約社員",
-     "source_url": "https://www.makaria.biz/recruit",
-     "source_quote": "報酬：10万円～80万円程",
-     "quote_verified": true,
-     "status_raw": "◯",
-     "note_raw": "業務委託 または 契約社員",
-     "last_verified": "2026-12-16 00:11",
-     "key": "6c046a85d13f",
-     "source_kind": "官網",
-     "first_seen": "2026-12-16 00:11"
-    },
-    {
      "role": "原画",
      "status": "◯",
      "target": "新卒・既卒",
      "age_limit": 30,
-     "contract": "業務委託",
-     "pay_type": "保底＋出来高",
+     "contract": "正社員／契約社員",
+     "pay_type": "固定月額報酬",
      "monthly_min_man": 10.0,
      "fixed_overtime_hours": null,
      "promotion_training": "",
-     "experience": "未経験可",
+     "experience": "未経験可 30歳位まで",
      "note": "業務委託 または 契約社員",
+     "deadline": null,
+     "location": "東京都国分寺市南町 2-17-1 ハタヤ第１ビル 5階",
      "source_url": "https://www.makaria.biz/recruit",
-     "source_quote": "報酬：10万円～80万円程",
+     "source_quote": "報 酬：10万円～80万円程",
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "業務委託 または 契約社員",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "e47df3e10553",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:11"
+    },
+    {
+     "role": "動画",
+     "status": "◯",
+     "target": "新卒・既卒",
+     "age_limit": 30,
+     "contract": "正社員／契約社員",
+     "pay_type": "固定月額報酬",
+     "monthly_min_man": 10.0,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "未経験可 30歳位まで",
+     "note": "業務委託 または 契約社員",
+     "deadline": null,
+     "location": "東京都国分寺市南町 2-17-1 ハタヤ第１ビル 5階",
+     "source_url": "https://www.makaria.biz/recruit",
+     "source_quote": "報 酬：10万円～80万円程",
+     "quote_verified": true,
+     "status_raw": "◯",
+     "note_raw": "業務委託 または 契約社員",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
+     "key": "6c046a85d13f",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
     }
    ],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "ae012dd3826447af76e81c3cc82582e7e6cdcfd1961b8c0b5a21554f027ad344",
+   "fingerprint": "a23f7dffb0fa30cff5a4923d672650f7cbe7d24a959f4fd87f631c5e69f5b6e4",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3686,10 +4540,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "e29a79c608690a791308111bf1bb40a7b034906201989805dd3906d8daf77c11",
+   "fingerprint": "cf16da84a76fc754f7f449f2bbd7284efcaa9f03c74228dbf96b6e147678877e",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3721,23 +4576,27 @@
      "monthly_min_man": null,
      "fixed_overtime_hours": null,
      "promotion_training": "",
-     "experience": "未経験者 歓迎",
-     "note": "応募締め切り：2027年1月11日",
+     "experience": "未経験者 歓迎します。",
+     "note": "追加枠募集につき状況により早く終了あり",
+     "deadline": "2027-01-11",
+     "location": "東京都杉並区本天沼2-47-17 第一榎本ビル",
      "source_url": "https://www.gokumi.co.jp/animation",
-     "source_quote": "27年度新卒・追加募集のご案内",
+     "source_quote": "※27年度新卒・追加募集のご案内",
      "quote_verified": true,
      "status_raw": "◯",
-     "note_raw": "応募締め切り：2027年1月11日",
-     "last_verified": "2026-12-16 00:11",
+     "note_raw": "追加枠募集につき状況により早く終了あり",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "4321907b6123",
      "source_kind": "官網",
      "first_seen": "2026-12-14 10:50"
     }
    ],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "8231d46445f4f867655c61c37b9b72e34761dc88e6fc58be3b15fc59462606ac",
+   "fingerprint": "fdac6a3c8a78abc16b2d6525d95ad2331cb6506172fd75f26fb47ac1481d9345",
+   "prompt_version": "4",
    "deadline_fp": "4db1f532799f4a55cce3cd5894feb2045954f71f2d64209dd839096002fcff31"
   },
   {
@@ -3748,10 +4607,11 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "",
    "error": "",
    "fingerprint": "",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -3762,10 +4622,11 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "",
    "error": "",
    "fingerprint": "",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -3776,10 +4637,11 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "",
    "error": "",
    "fingerprint": "",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -3790,10 +4652,11 @@
    "work_url": "",
    "sources": [],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
    "extracted_at": "",
    "error": "",
    "fingerprint": "",
+   "prompt_version": "",
    "deadline_fp": ""
   },
   {
@@ -3829,23 +4692,27 @@
      "monthly_min_man": null,
      "fixed_overtime_hours": null,
      "promotion_training": "",
-     "experience": "実務経験者優遇",
+     "experience": "実務経験者 / デジタル作画経験者優遇",
      "note": "随時受付中",
+     "deadline": null,
+     "location": "",
      "source_url": "https://www.scooterfilms.jp/recruit/",
-     "source_quote": "アニメーター：実務経験者 / デジタル作画経験者優遇",
-     "quote_verified": false,
+     "source_quote": "中途採用 現在募集中の職種: ゲームクリエイター、コンテ・演出、アニメーター、PM・制作進行",
+     "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "随時受付中",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "48962ffa1fb8",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
     }
    ],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "efd85f17a8e4f1e95d514cd2bdb80dcfa448734e23a5954692e1d26bac8b2309",
+   "fingerprint": "0357ccef1eebc56454d37f760b129826963119da62d40459ec81cde8e7d3ffae",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3867,10 +4734,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "7d767ebe27c3e7e762b875a599280c59cc0534d6ad6169d42b2c2c4e3fe24cc3",
+   "fingerprint": "5b07a3cf8f33ada1dc505b712b8725604934ba52cdcfec34e88fa74dfdb63538",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3892,10 +4760,11 @@
     }
    ],
    "jobs": [],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "cc4d268f56d713dceff4dc4e8a73be7c192295e1b029be9de4454171bab15859",
+   "fingerprint": "c85449570b2e63ef9d439c06056f3ce6f39e14f176ed401fa1a799bfc87246d6",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   },
   {
@@ -3918,6 +4787,31 @@
    ],
    "jobs": [
     {
+     "role": "動画",
+     "status": "✕",
+     "target": "不明",
+     "age_limit": null,
+     "contract": "契約社員",
+     "pay_type": "不明",
+     "monthly_min_man": null,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "",
+     "note": "募集已結束",
+     "deadline": null,
+     "location": "",
+     "source_url": "https://www.st-outline.jp/",
+     "source_quote": "現在は募集しておりません",
+     "quote_verified": true,
+     "status_raw": "✕",
+     "note_raw": "募集已結束",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
+     "key": "667e9332eccb",
+     "source_kind": "官網",
+     "first_seen": "2026-12-16 00:56"
+    },
+    {
      "role": "原画",
      "status": "✕",
      "target": "不明",
@@ -3929,21 +4823,25 @@
      "promotion_training": "",
      "experience": "",
      "note": "募集已結束",
+     "deadline": null,
+     "location": "",
      "source_url": "https://www.st-outline.jp/",
      "source_quote": "現在は募集しておりません",
      "quote_verified": true,
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-16 00:11",
+     "last_verified": "2026-12-16 00:56",
+     "away": "",
      "key": "04dad52067c4",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
     }
    ],
-   "checked_at": "2026-12-16 00:11",
-   "extracted_at": "2026-12-16 00:11",
+   "checked_at": "2026-12-16 00:56",
+   "extracted_at": "2026-12-16 00:56",
    "error": "",
-   "fingerprint": "629442488f40c0a90cd96fa74a34b9ad66349112fbfd0f2de619f65702e184a6",
+   "fingerprint": "bb687a81bd92033863a5d19c738600472504bace46ce9a3e568dd8606cadf166",
+   "prompt_version": "4",
    "deadline_fp": "cd372fb85148700fa88095e3492d3f9f5beb43e555e5ff26d95f5a6adc36f8e6"
   }
  ]

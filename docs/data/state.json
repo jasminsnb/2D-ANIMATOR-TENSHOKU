@@ -1,448 +1,1119 @@
 {
  "https://yostar-pictures.co.jp/recruit/detail/animator/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://actas-inc.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://lidenfilms.jp/recruit/midcareer/multiple-drawing/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10119051821/": {
-  "fails": 8,
+  "fails": 9,
   "status": "ReadTimeout"
  },
  "https://lay-duce.co.jp/category/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://en-gage.net/lay-duce/work_6515871/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://en-gage.net/lay-duce/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://tatsunoko.co.jp/recruit/career/career2": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://davidproduction.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://hibari-group.jp/recruit/st-hibari/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.mappa.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10142318057/": {
-  "fails": 8,
+  "fails": 9,
   "status": "ReadTimeout"
  },
  "https://www.bugfilms.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://genostudio.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://hrmos.co/pages/twinengine/jobs/03_01_02_02": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://studio-m2.net/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016430082/": {
-  "fails": 8,
+  "fails": 9,
   "status": "ReadTimeout"
  },
  "https://e-h-pro.co.jp/recruit/": {
-  "fails": 5,
+  "fails": 6,
   "last_ok": "2026-12-13 21:03",
   "status": "ConnectTimeout"
  },
  "https://kinemacitrus.biz/recruit_new/entry/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://en-gage.net/kinemacitrus_jobs/work_3182389": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://group.kadokawa.co.jp/recruit/anime-studio/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.feel-ing.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://ca-animation-recruit.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_08": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://hrmos.co/pages/cyberagent-group/jobs/155777_08": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://directscout.recruit.co.jp/job_descriptions/12333586": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://passione-anime.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://madhouse.co.jp/recruit/requirements/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://sciencesaru.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://nutinc.jp/recruit.html": {
-  "fails": 8,
+  "fails": 9,
   "status": "ConnectTimeout"
  },
  "http://www.brainsbase.co.jp/job/sakuga/": {
-  "fails": 8,
+  "fails": 9,
   "status": "ConnectTimeout"
  },
  "http://www.encouragefilms.com/recruit.html": {
   "fails": 0,
   "status": "200",
-  "last_ok": "2026-12-16 00:11"
+  "last_ok": "2026-12-16 00:56"
  },
  "https://ufotable-recruit.snar.jp/index.aspx": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.tms-e.co.jp/company/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.production-ig.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.production-ig.co.jp/recruit/graduates": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.bones.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://a1p.jp/recruit_cat_sub/drawin/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://tenshoku.mynavi.jp/company/288309/joblist/": {
-  "fails": 0,
-  "status": "200",
+  "fails": 1,
+  "status": "robots.txt 不允許自動抓取",
   "last_ok": "2026-12-16 00:11"
  },
  "https://www.sunrise-inc.co.jp/sakuga/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.sunrise-inc.co.jp/animator/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.shaft-web.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.silverlink.co.jp/requirements/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://8bit-studio.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.diomedea.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.satelight.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://jcstaff.co.jp/kyujin/index.htm": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://pierrot.jp/employment_grad/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://st-bind.jp/recruit.html": {
-  "fails": 8,
+  "fails": 9,
   "status": "ConnectTimeout"
  },
  "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB%E6%A4%9C%E6%9F%BB%E4%B8%AD%E9%80%94%E6%8E%A1%E7%94%A8/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB2025%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://cloverworks.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://en-gage.net/cloverworks_career/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://drive-music.jp/career_job_details": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://qzil.la/join/": {
   "fails": 0,
   "status": "200",
-  "last_ok": "2026-12-16 00:11"
+  "last_ok": "2026-12-16 00:56"
  },
  "https://recruit.witstudio.co.jp/job/job-11": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://recruit.witstudio.co.jp/job/job-12": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://mahofilm.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://herp.careers/careers/companies/andent2026/jobs": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://arvo-animation.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.dogakobo.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.dogakobo.com/recruit/pdf/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC(2027%E6%96%B0%E5%8D%92).pdf": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://colorido.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.cwfilms.jp/hr/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://trigger-recruit.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://ajiado.co.jp/recruit": {
   "fails": 0,
   "status": "200",
-  "last_ok": "2026-12-16 00:11"
+  "last_ok": "2026-12-16 00:56"
  },
  "https://synergy-sp.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://zerog2.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://project-no9.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://geekpictures.co.jp/jp/geektoys/topics/20661/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://st-kai.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.olm.co.jp/careers": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.olm.co.jp/new-graduate": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://shin-ei-animation.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.nippon-animation.co.jp/recruit/career/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.nippon-animation.co.jp/recruit/newgrad/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://tezuka.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://corp.toei-anim.co.jp/ja/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://studiochizu.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.felixfilm.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.c2c2009.com/recruit/": {
-  "fails": 8,
+  "fails": 9,
   "status": "ConnectTimeout"
  },
  "http://www.asread.net/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.makaria.biz/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://troyca.co.jp/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.gokumi.co.jp/animation": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.scooterfilms.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.studio-kafka.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.as-nagomi.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "https://www.st-outline.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-16 00:11",
+  "last_ok": "2026-12-16 00:56",
   "status": "200"
  },
  "_empty_once": {
-  "アスリード": "777b7b2b4e9d4a52458d8a790e150f0aaddc2380a3adb4cd1474a2e3a4133857"
+  "アスリード": "3c6c2dd01c90d1c4c3992fa2247657f81d2db624255bf67e420d2c4e692d137d",
+  "トムス・エンタテインメント": "d3207e0a72341268470cadbe7adbde7ea9b5a31da28d71a538521a330e77e8bf",
+  "ボンズ": "eca6031b82002c752fdb9cc7df45e19d98c4c6c7b2ad8690325bb69bb13e53d5",
+  "シンエイ動画": "dfd3764c461c955db8c1c9abc9007f63333c8a1c4c09638a053441c77218fbdc",
+  "東映アニメーション": "1d58d9bfdaced40c4c7010718da7724a99d0b2cf4f00be36daa40cf15f9b81d9"
+ },
+ "_discovered": {
+  "Yostar Pictures": {},
+  "アクタス": {
+   "https://actas-inc.co.jp/recruit/%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e4%b8%ad%e9%80%94%e6%8e%a1%e7%94%a8%ef%bc%89/": {
+    "from": "https://actas-inc.co.jp/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "アニメーター（中途採用） | アニメーター（中途採用）募集人数若干名雇用形態正社員※試用期間あり／契約社員(契約期間6ヶ月※6ヶ月ごとの更新あり) 募集要項を見",
+    "fails": 0,
+    "art": true
+   },
+   "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%e3%80%91/": {
+    "from": "https://actas-inc.co.jp/recruit/%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e4%b8%ad%e9%80%94%e6%8e%a1%e7%94%a8%ef%bc%89/",
+    "kind": "官網",
+    "depth": 2,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "2027年度新卒採用募集【アニメーター】 | ",
+    "fails": 0,
+    "art": true
+   },
+   "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e5%a5%91%e7%b4%84%e7%a4%be%e5%93%a1%ef%bc%89/": {
+    "from": "https://actas-inc.co.jp/recruit/%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e4%b8%ad%e9%80%94%e6%8e%a1%e7%94%a8%ef%bc%89/",
+    "kind": "官網",
+    "depth": 2,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "2027年度新卒採用募集【アニメーター（契約社員）】 | ",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "ライデンフィルム": {},
+  "Lay-duce": {
+   "https://lay-duce.co.jp/1790/": {
+    "from": "https://lay-duce.co.jp/category/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "【新卒/中途採用募集中】 09月04日 CATEGORY: recruit 現在Lay-duceでは組織体制の強化のため下記職種で採用を行っています。業界・職種",
+    "fails": 0,
+    "art": true
+   },
+   "https://en-gage.net/lay-duce/work_1512894/?via_recruit_page=1": {
+    "from": "https://en-gage.net/lay-duce/",
+    "kind": "求人網站",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "社員アニメーター/レイアウト＆原画【技術向上しながら社会人として成長したい方】 月給 225,000円～ 東京都中野区 10:00～19:00 最終更新日：20",
+    "fails": 0,
+    "art": true
+   },
+   "https://en-gage.net/lay-duce/work_5285864/?via_recruit_page=1": {
+    "from": "https://en-gage.net/lay-duce/",
+    "kind": "求人網站",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "アニメーター/レイアウト＆原画【拘束または単価希望者】 月給 200,000円～ フルリモート（完全在宅） 最終更新日：2025/5/22 | アニメーター/レ",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "タツノコプロ": {},
+  "david production": {
+   "https://davidproduction.jp/recruit/job/?id=5": {
+    "from": "https://davidproduction.jp/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "2027年新卒 原画志望 動画スタッフ | 2027年新卒 原画志望 動画スタッフ",
+    "fails": 0,
+    "art": true
+   },
+   "https://davidproduction.jp/recruit/job/?id=6": {
+    "from": "https://davidproduction.jp/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "2027年新卒 動画検査志望 動画スタッフ | 2027年新卒 動画検査志望 動画スタッフ",
+    "fails": 0,
+    "art": true
+   },
+   "https://davidproduction.jp/recruit/job/?id=13": {
+    "from": "https://davidproduction.jp/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "中途採用 動画検査志望 動画スタッフ | 中途採用 動画検査志望 動画スタッフ",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "スタジオ雲雀": {
+   "https://hibari-group.jp/recruit/": {
+    "from": "https://hibari-group.jp/recruit/st-hibari/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "採用情報 | 採用情報",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "MAPPA": {},
+  "BUG FILMS": {},
+  "ジェノスタジオ": {
+   "https://hrmos.co/pages/twinengine/jobs": {
+    "from": "https://hrmos.co/pages/twinengine/jobs/03_01_02_02",
+    "kind": "求人網站",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "ツインエンジングループ の求人一覧 | 【アニメーター/ジェノスタジオ】年休125日/賞与年2回/ツインエンジンGrp アニメーター/ジェノスタジオ 契約社員 ",
+    "fails": 0,
+    "art": false
+   }
+  },
+  "スタジオM2": {},
+  "E&H production": {},
+  "キネマシトラス": {
+   "https://en-gage.net/kinemacitrus_jobs/": {
+    "from": "https://en-gage.net/kinemacitrus_jobs/work_3182389",
+    "kind": "求人網站",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "株式会社キネマシトラスの採用・求人 | 株式会社キネマシトラスの採用・求人 【経験者募集】アニメーター（作画）募集／月額報酬制",
+    "fails": 0,
+    "art": false
+   },
+   "https://en-gage.net/kinemacitrus_jobs/work_1447651/?via_recruit_page=1": {
+    "from": "https://en-gage.net/kinemacitrus_jobs/",
+    "kind": "求人網站",
+    "depth": 2,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "【アニメ制作経験者歓迎】作画業務管理・クリエイターマネジメントスタッフ／年間休日120日以上 月給 266,700円～367,900円 東京都国分寺市 11:0",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "feel.": {},
+  "Studio Kurm": {
+   "https://hrmos.co/pages/cyberagent-group/jobs": {
+    "from": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_08",
+    "kind": "求人網站",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "サイバーエージェントグループ の求人一覧 | 【株式会社Studio Kurm】アニメーター（動画マン） 契約社員 サイバーエージェントグループ の求人一覧",
+    "fails": 0,
+    "art": false
+   }
+  },
+  "CA Soa": {
+   "https://hrmos.co/pages/cyberagent-group/jobs": {
+    "from": "https://hrmos.co/pages/cyberagent-group/jobs/155777_08",
+    "kind": "求人網站",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "サイバーエージェントグループ の求人一覧 | 【株式会社CA Soa】アニメーター（動画検査） 正社員 サイバーエージェントグループ の求人一覧",
+    "fails": 0,
+    "art": false
+   },
+   "https://hrmos.co/pages/cyberagent-group/jobs/155777_04": {
+    "from": "https://hrmos.co/pages/cyberagent-group/jobs",
+    "kind": "求人網站",
+    "depth": 2,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "【株式会社CA Soa】アニメーター サイバーエージェント・CA Soaについて 昨今、日本のみならず世界において、メディアミックス戦略を中心とした IP（知的",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "パッショーネ": {},
+  "マッドハウス": {},
+  "サイエンスSARU": {},
+  "NUT": {},
+  "ブレインズ・ベース": {},
+  "エンカレッジフィルムズ": {},
+  "ufotable": {},
+  "トムス・エンタテインメント": {},
+  "Production I.G": {
+   "https://www.production-ig.co.jp/recruit/mid-career/index.html": {
+    "from": "https://www.production-ig.co.jp/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "キャリア採用 | キャリア採用",
+    "fails": 0,
+    "art": false
+   }
+  },
+  "ボンズ": {},
+  "A-1 Pictures": {},
+  "サンライズ": {
+   "https://www.sunrise-inc.co.jp/sakuga/requirements.php": {
+    "from": "https://www.sunrise-inc.co.jp/sakuga/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "募集要項 | 募集要項",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "シャフト": {},
+  "SILVER LINK.": {},
+  "エイトビット": {},
+  "ディオメディア": {},
+  "サテライト": {
+   "https://www.satelight.co.jp/recruit_category/mid_career/": {
+    "from": "https://www.satelight.co.jp/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "中途採用 | 中途採用",
+    "fails": 0,
+    "art": true
+   },
+   "https://www.satelight.co.jp/recruit_category/new_graduate/": {
+    "from": "https://www.satelight.co.jp/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "新卒採用 | 新卒採用",
+    "fails": 0,
+    "art": false
+   }
+  },
+  "J.C.STAFF": {},
+  "ぴえろ": {},
+  "スタジオバインド": {},
+  "WHITE FOX": {
+   "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb%e6%a4%9c%e6%9f%bb/": {
+    "from": "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB%E6%A4%9C%E6%9F%BB%E4%B8%AD%E9%80%94%E6%8E%A1%E7%94%A8/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "動画検査 | ",
+    "fails": 0,
+    "art": true
+   },
+   "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb/": {
+    "from": "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB2025%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "動画 | ",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "CloverWorks": {},
+  "ドライブ": {},
+  "Qzil.la": {},
+  "WIT STUDIO": {
+   "https://recruit.witstudio.co.jp/job/": {
+    "from": "https://recruit.witstudio.co.jp/job/job-11",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "求人一覧へ | 求人一覧へ",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "MAHO FILM": {},
+  "ANDENT": {},
+  "アルボアニメーション": {
+   "https://en-gage.net/arvo-animation_saiyo/": {
+    "from": "https://arvo-animation.co.jp/recruit/",
+    "kind": "求人網站",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "採用特設サイト（外部サイトに移動します） | 株式会社アルボアニメーションでは、一緒に働いていただける新しいスタッフを募集しております。 弊社採用特設サイトにて",
+    "fails": 0,
+    "art": false
+   },
+   "https://en-gage.net/arvo-animation_saiyo/work_3888127/?via_recruit_page=1": {
+    "from": "https://en-gage.net/arvo-animation_saiyo/",
+    "kind": "求人網站",
+    "depth": 2,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "【27年3月卒／中途】デジタルアニメータースタッフ（千葉スタジオ） 完全成果報酬※契約から3カ月間は10万円/月の固定報酬となります※3カ月経過後は月額固定報酬",
+    "fails": 0,
+    "art": true
+   },
+   "https://en-gage.net/arvo-animation_saiyo/work_3888124/?via_recruit_page=1": {
+    "from": "https://en-gage.net/arvo-animation_saiyo/",
+    "kind": "求人網站",
+    "depth": 2,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "【27年3月卒／中途】デジタルアニメータースタッフ（山形スタジオ） 完全成果報酬※契約から3カ月間は10万円/月の固定報酬となります※3カ月経過後は月額固定報酬",
+    "fails": 0,
+    "art": true
+   },
+   "https://en-gage.net/arvo-animation_saiyo/work_3880982/?via_recruit_page=1": {
+    "from": "https://en-gage.net/arvo-animation_saiyo/",
+    "kind": "求人網站",
+    "depth": 2,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "【27年3月卒／中途】デジタルアニメータースタッフ（東京スタジオ） 完全成果報酬※契約から3カ月間は10万円/月の固定報酬となります※3カ月経過後は月額固定報酬",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "動画工房": {},
+  "スタジオコロリド": {},
+  "CoMix Wave Films": {},
+  "TRIGGER": {},
+  "亜細亜堂": {
+   "https://ajiado.co.jp/recruit/job/UaGgAfjG": {
+    "from": "https://ajiado.co.jp/recruit",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "動画（新卒）募集概要＞> | ",
+    "fails": 0,
+    "art": true
+   },
+   "https://ajiado.co.jp/recruit/job/u5drltG0": {
+    "from": "https://ajiado.co.jp/recruit",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "動画検査（中途）募集概要＞> | ",
+    "fails": 0,
+    "art": true
+   },
+   "https://ajiado.co.jp/recruit/job/5g24bK3T": {
+    "from": "https://ajiado.co.jp/recruit",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "動画（中途）募集概要＞> | ",
+    "fails": 0,
+    "art": true
+   },
+   "https://ajiado.co.jp/recruit/job/4R5S-s4U": {
+    "from": "https://ajiado.co.jp/recruit",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "原画（中途）募集概要＞> | ",
+    "fails": 0,
+    "art": true
+   },
+   "https://ajiado.co.jp/recruit/job": {
+    "from": "https://ajiado.co.jp/recruit",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "ENTRY募集要項・エントリー | keyboard_arrow_leftpausekeyboard_arrow_rightAJIADO RECRUIT SIT",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "SynergySP": {
+   "https://synergy-sp.com/recruit/sakuga/": {
+    "from": "https://synergy-sp.com/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "募集要項 | ・動画［募集要項］",
+    "fails": 0,
+    "art": true
+   },
+   "https://synergy-sp.com/recruit/sakuga_career/": {
+    "from": "https://synergy-sp.com/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "募集要項 | ・動画［募集要項］",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "ゼロジー": {},
+  "project No.9": {},
+  "GEEK TOYS": {
+   "https://hrmos.co/pages/geekpictures/jobs": {
+    "from": "https://geekpictures.co.jp/jp/geektoys/topics/20661/",
+    "kind": "求人網站",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "RECRUIT | RECRUIT",
+    "fails": 0,
+    "art": false
+   }
+  },
+  "Studio One Base": {},
+  "Studio KAI": {},
+  "オー・エル・エム": {},
+  "シンエイ動画": {},
+  "日本アニメーション": {
+   "https://www.nippon-animation.co.jp/recruit/": {
+    "from": "https://www.nippon-animation.co.jp/recruit/career/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "採用情報 | 採用情報",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "手塚プロダクション": {},
+  "東映アニメーション": {
+   "https://corp.toei-anim.co.jp/ja/recruit/mid-career_recruitment.html": {
+    "from": "https://corp.toei-anim.co.jp/ja/recruit.html",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "キャリア採用 | キャリア採用",
+    "fails": 0,
+    "art": true
+   },
+   "https://corp.toei-anim.co.jp/ja/recruit_grad.html": {
+    "from": "https://corp.toei-anim.co.jp/ja/recruit.html",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "新卒採用情報 | 新卒採用情報",
+    "fails": 0,
+    "art": true
+   },
+   "https://corp.toei-anim.co.jp/ja/recruit/mid-career_recruitment/essentials.html": {
+    "from": "https://corp.toei-anim.co.jp/ja/recruit.html",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "キャリア採用 募集要項 | キャリア採用 募集要項",
+    "fails": 0,
+    "art": false
+   }
+  },
+  "スタジオ地図": {},
+  "Felix Film": {
+   "https://www.felixfilm.co.jp/recruit/tokyo.html": {
+    "from": "https://www.felixfilm.co.jp/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "東京本社の採用情報はこちら | 東京本社の採用情報はこちら",
+    "fails": 0,
+    "art": true
+   },
+   "https://www.felixfilm.co.jp/recruit/kobe.html": {
+    "from": "https://www.felixfilm.co.jp/recruit/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-16 00:56",
+    "miss": 0,
+    "why": "神戸支社の採用情報はこちら | 神戸支社の採用情報はこちら",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "C2C": {},
+  "アスリード": {},
+  "Makaria": {},
+  "TROYCA": {},
+  "Studio五組": {},
+  "P.A.WORKS 東京": {},
+  "朱夏": {},
+  "GoHands": {},
+  "颱風グラフィックス": {},
+  "スクーターフィルムズ": {},
+  "スタジオカフカ": {},
+  "NAGOMI": {},
+  "OUTLINE": {}
+ },
+ "https://actas-inc.co.jp/recruit/%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e4%b8%ad%e9%80%94%e6%8e%a1%e7%94%a8%ef%bc%89/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%e3%80%91/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e5%a5%91%e7%b4%84%e7%a4%be%e5%93%a1%ef%bc%89/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://lay-duce.co.jp/1790/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://en-gage.net/lay-duce/work_1512894/?via_recruit_page=1": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://en-gage.net/lay-duce/work_5285864/?via_recruit_page=1": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://davidproduction.jp/recruit/job/?id=5": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://davidproduction.jp/recruit/job/?id=6": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://davidproduction.jp/recruit/job/?id=13": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://hibari-group.jp/recruit/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://en-gage.net/kinemacitrus_jobs/work_1447651/?via_recruit_page=1": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://hrmos.co/pages/cyberagent-group/jobs/155777_04": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://www.sunrise-inc.co.jp/sakuga/requirements.php": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://www.satelight.co.jp/recruit_category/mid_career/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb%e6%a4%9c%e6%9f%bb/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://recruit.witstudio.co.jp/job/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://en-gage.net/arvo-animation_saiyo/work_3888127/?via_recruit_page=1": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://en-gage.net/arvo-animation_saiyo/work_3888124/?via_recruit_page=1": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://en-gage.net/arvo-animation_saiyo/work_3880982/?via_recruit_page=1": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://ajiado.co.jp/recruit/job/UaGgAfjG": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://ajiado.co.jp/recruit/job/u5drltG0": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://ajiado.co.jp/recruit/job/5g24bK3T": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://ajiado.co.jp/recruit/job/4R5S-s4U": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://ajiado.co.jp/recruit/job": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://synergy-sp.com/recruit/sakuga/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://synergy-sp.com/recruit/sakuga_career/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://www.nippon-animation.co.jp/recruit/": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://corp.toei-anim.co.jp/ja/recruit/mid-career_recruitment.html": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://corp.toei-anim.co.jp/ja/recruit_grad.html": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://www.felixfilm.co.jp/recruit/tokyo.html": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
+ },
+ "https://www.felixfilm.co.jp/recruit/kobe.html": {
+  "fails": 0,
+  "last_ok": "2026-12-16 00:56",
+  "status": "200"
  }
 }
