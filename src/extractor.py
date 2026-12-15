@@ -219,12 +219,19 @@ def _call(body: dict, api_key: str) -> dict:
                 raise
             print(f"  {MODELS[0]} 今天額度用完，改用 {MODELS[1]}", flush=True)
             MODELS.pop(0)
+        except (httpx.TimeoutException, httpx.HTTPStatusError) as e:
+            # 第一順位的模型塞車（503、逾時）時，這一包先交給下一個模型，不要整包放棄
+            busy = isinstance(e, httpx.TimeoutException) or e.response.status_code >= 500
+            if len(MODELS) == 1 or not busy:
+                raise
+            print(f"  {MODELS[0]} 沒回應（{type(e).__name__}），這一包改用 {MODELS[1]}", flush=True)
+            return _call_model(MODELS[1], body, api_key)
 
 
 def _call_model(model: str, body: dict, api_key: str) -> dict:
     url = API.format(m=model)
     for attempt in range(4):
-        r = httpx.post(url, json=body, headers={"x-goog-api-key": api_key}, timeout=300)
+        r = httpx.post(url, json=body, headers={"x-goog-api-key": api_key}, timeout=180)
         if r.status_code == 429:
             print(f"  Gemini 429：{r.text[:300]}", flush=True)
             if "PerDay" in r.text or "per day" in r.text.lower():
