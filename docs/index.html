@@ -196,6 +196,9 @@ function toCSV(){
 
 fetch("data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   DATA=d; $("#updated").textContent=d.updated;
+  // 排程一週跑三次；超過 4 天沒更新就提醒資料可能過期
+  if(Date.now()-new Date(d.updated.replace(" ","T")+":00+09:00")>4*864e5)
+    $("#updated").textContent+="（超過 4 天沒有更新，自動排程可能停了，以下資料可能已過期）";
   const lines=new Set();
   d.studios.forEach(s=>{ s.lines.forEach(l=>lines.add(l));
     s.jobs.forEach(j=>JOBS.push({...j,studio:s.name,station:s.station,lines:s.lines,work:s.work,work_url:s.work_url,extracted_at:s.extracted_at})); });

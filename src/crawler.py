@@ -26,7 +26,8 @@ class Page:
     url: str
     ok: bool = False
     status: str = ""
-    text: str = ""
+    text: str = ""   # 交給模型的部分（最多 MAX_CHARS）
+    full: str = ""   # 完整正文，給固定規則用
     method: str = ""
     pdf: bytes | None = None
     images: list[tuple[str, bytes]] = field(default_factory=list)  # (mime, bytes)
@@ -79,7 +80,8 @@ async def fetch_static(client: httpx.AsyncClient, url: str) -> Page:
             p.pdf, p.text, p.ok = r.content, "(PDF)", True
             return p
         html = r.text
-        p.text = _clean_html(html)[:MAX_CHARS]
+        p.full = _clean_html(html)
+        p.text = p.full[:MAX_CHARS]
         p.ok = True
         if _looks_thin(p.text):
             for img in _big_images(html, str(r.url)):
@@ -106,9 +108,10 @@ async def fetch_dynamic(browser, url: str) -> Page:
         except Exception:  # noqa: BLE001  一直有連線的頁面等不到 idle，直接讀
             pass
         await page.wait_for_timeout(1000)
-        p.text = _clean_html(await page.content())[:MAX_CHARS]
-        if len(p.text) < MIN_CHARS:
-            p.text = (await page.inner_text("body"))[:MAX_CHARS]
+        p.full = _clean_html(await page.content())
+        if len(p.full) < MIN_CHARS:
+            p.full = await page.inner_text("body")
+        p.text = p.full[:MAX_CHARS]
         p.ok = bool(r and r.status < 400)
     except Exception as e:  # noqa: BLE001  瀏覽器錯誤種類很多，一律記下來
         p.status = type(e).__name__
@@ -148,7 +151,8 @@ async def fetch_all(urls: list[str], force_browser: set[str]) -> dict[str, Page]
                 async with bsem:
                     dyn = await fetch_dynamic(browser, u)
                 old = results.get(u)
-                if old is None or len(dyn.text) > len(old.text):
+                # 瀏覽器也失敗時不要蓋掉原本抓到的內容
+                if old is None or (dyn.ok and (not old.ok or len(dyn.text) > len(old.text))):
                     results[u] = dyn
 
             await asyncio.gather(*(one(u) for u in need_browser))

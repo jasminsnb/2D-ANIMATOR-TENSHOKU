@@ -17,6 +17,7 @@ import httpx
 sys.path.insert(0, str(Path(__file__).parent))
 from crawler import fetch_all  # noqa: E402
 from extractor import MODEL, PROMPT_VERSION, QuotaExceeded, batches, closure_notice, extract_batch  # noqa: E402
+from rules import deadline_hash, expired, unique_keys  # noqa: E402
 import time  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
@@ -37,7 +38,10 @@ def load_sheet() -> list[dict]:
         if r.status_code != 200 or r.text.lstrip().startswith("<"):
             sys.exit("讀不到試算表：請把試算表設成「知道連結的任何人都能檢視」。")
         text = r.text
-    return [{k.strip(): (v or "").strip() for k, v in row.items()} for row in csv.DictReader(io.StringIO(text))]
+    rows = [{(k or "").strip(): (v or "").strip() for k, v in row.items()} for row in csv.DictReader(io.StringIO(text))]
+    if not rows or not {"公司名", "網址"} <= set(rows[0]):
+        sys.exit("試算表「公司名單」讀到的內容不對（沒有資料，或少了「公司名」「網址」欄）。這次不更新，網站保留上一版。")
+    return rows
 
 
 def group(rows: list[dict]) -> list[dict]:
@@ -82,6 +86,9 @@ def main() -> None:
     studios = group(load_sheet())
     state = load_json("state.json", {})
     old = {s["name"]: s for s in load_json("jobs.json", {"studios": []})["studios"]}
+    if len(studios) < len(old) * 0.5:
+        sys.exit(f"公司名單只剩 {len(studios)} 間（上次 {len(old)} 間），少太多了。這次不更新，網站保留上一版。")
+    empty_once = state.setdefault("_empty_once", {})
 
     urls = [src["url"] for s in studios for src in s["sources"]]
     force = {src["url"] for s in studios for src in s["sources"] if src["browser"]}
@@ -107,13 +114,16 @@ def main() -> None:
                 st.update(fails=st.get("fails", 0) + 1, status=p.status)
             src["fails"] = st["fails"]
         combined = hashlib.sha256((PROMPT_VERSION + "".join(sorted(p.fingerprint for p in ok_pages))).encode()).hexdigest()
+        # 截止日另外記一份：日期改了（延長、換年度）也要重新抽取
+        dl = hashlib.sha256("".join(sorted(deadline_hash(p.full) for p in ok_pages)).encode()).hexdigest()
         rec = {**s, "jobs": prev.get("jobs", []), "checked_at": now,
                "extracted_at": prev.get("extracted_at", ""), "error": "",
-               "fingerprint": prev.get("fingerprint", "")}
+               "fingerprint": prev.get("fingerprint", ""),
+               "deadline_fp": prev.get("deadline_fp", "") or (dl if ok_pages and not failed else "")}
         if not ok_pages and s["sources"]:
             rec["error"] = "所有網址都抓不到，沿用上次資料"
-        elif ok_pages and combined != rec["fingerprint"]:
-            todo.append((rec, ok_pages, failed, combined))
+        elif ok_pages and (combined != rec["fingerprint"] or (not failed and dl != rec["deadline_fp"])):
+            todo.append((rec, ok_pages, failed, (combined, dl)))
             rec["error"] = "內容有變，還沒交給 Gemini" if api_key else "沒有 GEMINI_API_KEY，沒更新內容"
         recs.append(rec)
 
@@ -147,24 +157,54 @@ def main() -> None:
                 if name not in result:
                     rec["error"] = "Gemini 漏掉這間，下次再試"
                     continue
+                # 原本有職缺、這次模型卻說一筆都沒有：先留著，下次再確認一次才拿掉
+                had = [j for j in rec["jobs"] if j["source_url"] not in failed]
+                if had and not result[name] and empty_once.get(name) != comb[0]:
+                    empty_once[name] = comb[0]
+                    rec["error"] = "Gemini 這次說沒有職缺，下次再確認一次"
+                    continue
+                empty_once.pop(name, None)
                 # 這次抓失敗的網址，沿用上次從那裡抽到的職缺
                 jobs = result[name] + [j for j in rec["jobs"] if j["source_url"] in failed]
-                rec.update(jobs=jobs, extracted_at=now, fingerprint=comb, error="")
+                rec.update(jobs=jobs, extracted_at=now, fingerprint=comb[0], error="")
+                if not failed:
+                    rec["deadline_fp"] = comb[1]
 
+    today = datetime.now(JST).date()
     out = []
     for rec in recs:
         prev_jobs = old.get(rec["name"], {}).get("jobs", [])
         kinds = {src["url"]: src["kind"] for src in rec["sources"]}
         first_seen = {j["key"]: j.get("first_seen", now) for j in prev_jobs if "key" in j}
+        targets: dict[str, set] = {}
         for j in rec["jobs"]:
+            targets.setdefault(j["source_url"], set()).add(j["target"])
+        for j in rec["jobs"]:
+            # status_raw、note_raw 是模型讀到的；status、note 是每次用固定規則重算後給網站看的
+            if "status_raw" not in j:
+                j["status_raw"] = j["status"]
+                j["note_raw"] = "" if j["note"].startswith("頁面公告：") else j["note"]
+            status, reason = j["status_raw"], ""
             page = pages.get(j["source_url"])
-            notice = closure_notice(j, page.text) if page and page.ok else ""
-            if notice and j["status"] != "✕":
-                j["status"] = "✕"
-                j["note"] = f"頁面公告：{notice[:40]}"
+            if page and page.ok:
+                j["last_verified"] = now
+                notice = closure_notice(j, page.full)
+                if notice:
+                    status, reason = "✕", f"頁面公告：{notice[:40]}"
+                elif status != "✕":
+                    st, why = expired(j, page.full, today, len(targets[j["source_url"]]) > 1)
+                    if st:
+                        status, reason = st, why
+            elif status == "◯":
+                seen = j.get("last_verified") or rec.get("extracted_at") or "不明"
+                status, reason = "△", f"這次連不上來源，沒辦法確認還在招（上次確認 {seen[:10]}）"
+            j["status"] = status
+            j["note"] = "｜".join(x for x in (reason, j["note_raw"]) if x)
             j["key"] = job_key(rec["name"], j)
-            j["first_seen"] = first_seen.get(j["key"], now)
             j["source_kind"] = kinds.get(j["source_url"], "官網")
+        unique_keys(rec["jobs"])
+        for j in rec["jobs"]:
+            j["first_seen"] = first_seen.get(j["key"], now)
         out.append(rec)
 
     DATA.mkdir(parents=True, exist_ok=True)

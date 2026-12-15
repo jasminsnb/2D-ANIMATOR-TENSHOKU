@@ -191,7 +191,6 @@ def extract_batch(batch: list[tuple[str, list[Page]]], api_key: str) -> dict[str
             continue  # 模型漏掉這間，留到下次
         urls = {p.url for p in pages}
         all_text = _norm(" ".join(p.text for p in pages))
-        has_binary = any(p.pdf or p.images for p in pages)
         jobs = []
         for j in by_name[name]:
             try:
@@ -201,7 +200,7 @@ def extract_batch(batch: list[tuple[str, list[Page]]], api_key: str) -> dict[str
             if job.source_url not in urls:  # 防止別間公司的資訊混進來
                 continue
             q = _norm(job.source_quote)
-            job.quote_verified = bool(q) and (q in all_text or has_binary)
+            job.quote_verified = bool(q) and q in all_text  # PDF、圖片上的字對不到，照實標未驗證
             jobs.append(job.model_dump())
         out[name] = jobs
     return out
