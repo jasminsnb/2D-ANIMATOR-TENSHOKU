@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from crawler import fetch_all  # noqa: E402
 from crawler import Page  # noqa: E402
 from extractor import INVALID, MODEL, PROMPT_VERSION, QuotaExceeded, batches, closure_notice, extract_batch, split  # noqa: E402
-from rules import deadline_hash, expired, model_deadline_passed, outside_tokyo, skip_reason, unique_keys  # noqa: E402
+from rules import deadline_hash, exp_years, expired, model_deadline_passed, outside_tokyo, skip_reason, unique_keys  # noqa: E402
 import discover  # noqa: E402
 import re  # noqa: E402
 import time  # noqa: E402
@@ -438,6 +438,7 @@ def main() -> None:
             if "status_raw" not in j:
                 j["status_raw"] = j["status"]
                 j["note_raw"] = "" if j["note"].startswith("頁面公告：") else j["note"]
+            j["exp_years"] = exp_years(j.get("experience", ""))
             status, reason = j["status_raw"], ""
             page = pages.get(j["source_url"])
             if status != "✕" and model_deadline_passed(j, today):

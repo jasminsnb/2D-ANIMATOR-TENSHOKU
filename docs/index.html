@@ -78,6 +78,8 @@
         <legend>數字條件</legend>
         <label class="chk">月收下限 ≥ <input type="number" id="f-pay" min="0" step="0.5"> 萬</label><br>
         <label class="chk">固定残業 ≤ <input type="number" id="f-ot" min="0" step="5"> h</label><br>
+        <label class="chk">要求經驗 ≤ <input type="number" id="f-exp" min="0" step="1"> 年</label><br>
+        <label class="chk"><input type="checkbox" id="f-expkn"> 也藏掉「要經驗但沒寫年數」的</label><br>
         <label class="chk"><input type="checkbox" id="f-paykn"> 只看有寫月收的</label>
       </fieldset>
       <fieldset>
@@ -149,7 +151,7 @@ const picked=id=>[...document.querySelectorAll(id+" input:checked")].map(i=>i.va
 
 function filtered(){
   const role=picked("#f-role"),st=picked("#f-status"),tg=picked("#f-target"),ct=picked("#f-contract"),
-    ln=picked("#f-line"),wh=picked("#f-where"),ti=picked("#f-tier"),pay=parseFloat($("#f-pay").value),ot=parseFloat($("#f-ot").value),
+    ln=picked("#f-line"),wh=picked("#f-where"),ti=picked("#f-tier"),pay=parseFloat($("#f-pay").value),ot=parseFloat($("#f-ot").value),ex=parseFloat($("#f-exp").value),exKn=$("#f-expkn").checked,
     payKnown=$("#f-paykn").checked,q=$("#f-q").value.trim().toLowerCase();
   let r=JOBS.filter(j=>role.includes(j.role)&&st.includes(j.status)&&tg.includes(j.target)&&ct.includes(j.contract)
     &&j.source_kind===KIND
@@ -158,6 +160,7 @@ function filtered(){
     &&(j.away||(j.lines.length===0?ln.includes("（不明）"):j.lines.some(l=>ln.includes(l))))
     &&(isNaN(pay)||(j.monthly_min_man??-1)>=pay||(!payKnown&&j.monthly_min_man==null))
     &&(isNaN(ot)||(j.fixed_overtime_hours??0)<=ot)
+    &&(isNaN(ex)||(j.exp_years!=null?j.exp_years<=ex:!(exKn&&j.experience)))
     &&(!payKnown||j.monthly_min_man!=null)
     &&(!q||[j.studio,j.work,j.note,j.experience,j.station,j.location].join(" ").toLowerCase().includes(q)));
   const s=$("#sort").value;
@@ -207,7 +210,7 @@ function render(){
 function toCSV(){
   const cols=[["studio","公司"],["role","職種"],["status","狀態"],["target","對象"],["age_limit","年齡上限"],["contract","契約"],
     ["pay_type","計酬"],["monthly_min_man","月收下限(萬)"],["fixed_overtime_hours","固定残業(h)"],["promotion_training","升格・研修"],
-    ["experience","經驗"],["note","備註"],["deadline","截止日"],["location","勤務地"],["station","車站"],["source_kind","來源種類"],["source_url","來源網址"],["source_quote","原文摘錄"]];
+    ["experience","經驗"],["exp_years","經驗年數"],["note","備註"],["deadline","截止日"],["location","勤務地"],["station","車站"],["source_kind","來源種類"],["source_url","來源網址"],["source_quote","原文摘錄"]];
   const q=v=>`"${String(v??"").replace(/"/g,'""')}"`;
   const text="﻿"+[cols.map(c=>q(c[1])).join(",")].concat(filtered().map(j=>cols.map(c=>q(j[c[0]])).join(","))).join("\n");
   const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([text],{type:"text/csv"}));
@@ -225,7 +228,7 @@ fetch("data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
       work:s.work,work_url:s.work_url,extracted_at:s.extracted_at,tier:s.tier})); });
   checks("#f-where",WHERE); checks("#f-tier",TIERS); checks("#f-role",ROLES); checks("#f-status",STATUS); checks("#f-target",TARGETS); checks("#f-contract",CONTRACTS);
 checks("#f-line",[...lines].sort((a,b)=>a.localeCompare(b,"ja")).concat("（不明）"));
-  ["#f-pay","#f-ot","#f-q","#f-paykn","#sort"].forEach(id=>$(id).addEventListener("input",render));
+  ["#f-pay","#f-ot","#f-exp","#f-expkn","#f-q","#f-paykn","#sort"].forEach(id=>$(id).addEventListener("input",render));
   $("#rows").addEventListener("click",e=>{const tr=e.target.closest("tr.job"); if(!tr)return;
     const k=tr.dataset.k; open.has(k)?open.delete(k):open.add(k); render();});
   $("#tabs").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b)return; KIND=b.dataset.kind; open.clear(); render();});

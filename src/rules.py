@@ -131,3 +131,20 @@ def skip_reason(text: str, has_attachment: bool = False) -> str:
     if SHIN_WORD.search(text) and not MID_WORD.search(text):
         return "頁面只有新卒招募"
     return ""
+
+
+# 經驗年數：從 experience 文字推出「至少要幾年」。0＝不問／未經驗可；None＝沒寫年數
+NO_EXP = re.compile(r"^\s*不問\s*$|経験不問|經驗不問|未経験|未經驗|経験なし|経験無し|新卒|卒業見込|卒業予定|畢業")
+YEARS = re.compile(r"(\d+(?:\.\d+)?)\s*(?:[~〜～\-ー－]\s*\d+\s*)?(?:年|years?)", re.I)
+
+
+def exp_years(text: str) -> float | None:
+    t = (text or "").translate(str.maketrans("０１２３４５６７８９", "0123456789"))
+    if re.search(r"\d+\s*年未満", t):
+        return 0
+    m = next((m for m in YEARS.finditer(t) if float(m.group(1)) < 30), None)
+    if m:
+        return float(m.group(1)) if "." in m.group(1) else int(m.group(1))
+    if NO_EXP.search(t):
+        return 0
+    return None

@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 import discover  # noqa: E402
 import main  # noqa: E402
 from extractor import closure_notice  # noqa: E402
-from rules import deadlines, expired, model_deadline_passed, outside_tokyo, skip_reason, unique_keys  # noqa: E402
+from rules import exp_years, deadlines, expired, model_deadline_passed, outside_tokyo, skip_reason, unique_keys  # noqa: E402
 
 TODAY = date(2026, 12, 16)
 JOB = {"role": "動画", "target": "中途", "status": "◯", "deadline": "", "location": ""}
@@ -302,6 +302,21 @@ def prefilter_keywords():
     assert skip_reason("アニメーター募集（経験者）") == ""
     assert skip_reason("動画編集スタッフ募集") == "頁面沒提到作画職"
     assert skip_reason("会社概要", has_attachment=True) == ""
+
+
+@case
+def experience_years():
+    assert exp_years("実務3年以上又は同等") == 3
+    assert exp_years("作画監督経験３年以上") == 3
+    assert exp_years("制作会社で動画経験（1~3年程度）") == 1
+    assert exp_years("1年未満可") == 0
+    assert exp_years("未経験OK") == 0
+    assert exp_years("不問") == 0
+    assert exp_years("要経験") is None
+    assert exp_years("") is None
+    assert exp_years("2027年3月卒業見込み") == 0
+    assert exp_years("商業用アニメ作画経験（動画〜原画不問）") is None
+    assert exp_years("経験者、学歴不問") is None
 
 
 if __name__ == "__main__":
