@@ -144,13 +144,14 @@ class P:
     ok = True
 
 
-def _events(prev_jobs, new_jobs, extracted_at="2026-12-16 18:17"):
+def _events(prev_jobs, new_jobs, reread=("u",), migrated=()):
     with tempfile.TemporaryDirectory() as d:
         main.DATA = Path(d)
         (main.DATA / "events.json").write_text('{"events": []}', encoding="utf-8")
         main.load_json = lambda name, default: json.loads((Path(d) / name).read_text(encoding="utf-8"))
         old = {"X": {"name": "X", "prompt_version": "5", "jobs": prev_jobs}}
-        rec = {"name": "X", "prompt_version": "5", "jobs": new_jobs, "extracted_at": extracted_at}
+        rec = {"name": "X", "prompt_version": "5", "jobs": new_jobs,
+               "_reread": set(reread), "_migrated": set(migrated)}
         main.write_events([rec], old, {"u": P()}, "2026-12-16 18:17")
         return [e["type"] for e in json.loads((Path(d) / "events.json").read_text(encoding="utf-8"))["events"]]
 
@@ -182,8 +183,14 @@ def events_condition_change():
 
 @case
 def events_gone_only_when_reread():
-    assert _events([_job("◯")], [], extracted_at="2026-12-16 18:17") == ["消失"]
-    assert _events([_job("◯")], [], extracted_at="2026-12-14 13:17") == []
+    assert _events([_job("◯")], [], reread=("u",)) == ["消失"]
+    assert _events([_job("◯")], [], reread=()) == []
+
+
+@case
+def events_skip_pages_reread_under_new_rules():
+    # 規則改版重讀的頁只當基準：職種、條件被新規則改寫不算公司改條件
+    assert _events([_job("◯", monthly_min_man=20)], [_job("◯", monthly_min_man=22)], migrated=("u",)) == []
 
 
 @case

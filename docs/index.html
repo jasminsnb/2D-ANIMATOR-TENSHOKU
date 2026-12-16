@@ -233,12 +233,17 @@ checks("#f-line",[...lines].sort((a,b)=>a.localeCompare(b,"ja")).concat("（不�
     .map(s=>`<li>${esc(s.name)}　${s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.kind)}</a>`).join("・")}</li>`).join("")||"<li>無</li>";
   // 分四類：要自己看的／可能有變的／系統會自己補的／還沒收錄網址的。技術錯誤放在 title 給維護者看
   const link=x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.kind)}</a>`;
-  const mine=[], maybe=[], auto=[], none=[];
+  const mine=[], maybe=[], auto=[], none=[], down=[];
+  // 連不上兩週以上（或從來沒成功、已試 6 次以上）才請妳看；其餘系統會繼續自動試
+  const twoWeeks=new Date(Date.now()-14*864e5).toISOString().slice(0,10);
+  const longDown=x=>x.last_ok?x.last_ok.slice(0,10)<twoWeeks:x.fails>=6;
   d.studios.forEach(s=>{
     if(!s.sources.length){ none.push(esc(s.name)); return; }
     const bad=s.sources.filter(x=>x.manual||(!x.ok&&(x.fails>=2||s.error_kind==="fetch")));
-    bad.forEach(x=>mine.push(`<li>${esc(s.name)}：${link(x)}　${x.manual?"條款限制轉載，不自動讀取"
-      :`暫時無法自動取得（上次成功 ${esc((x.last_ok||"沒有紀錄").slice(0,10))}）`}</li>`));
+    bad.forEach(x=>{
+      const li=`<li>${esc(s.name)}：${link(x)}　${x.manual?"條款限制轉載，不自動讀取"
+        :`${longDown(x)?"一直無法自動取得":"暫時連不上"}（上次成功 ${esc((x.last_ok||"沒有紀錄").slice(0,10))}）`}</li>`;
+      (x.manual||longDown(x)?mine:down).push(li); });
     if(s.error_kind==="empty"){
       const live=s.jobs.some(j=>j.status!=="✕");
       maybe.push(`<li title="${esc(s.error)}">${live?"<b>優先</b>　":""}${esc(s.name)}：${live?"原本在招的職缺這次沒找到，下次再確認":"之前的職缺都已結束，正在看有沒有新的"}</li>`);
@@ -249,6 +254,7 @@ checks("#f-line",[...lines].sort((a,b)=>a.localeCompare(b,"ja")).concat("（不�
     `<h3>🔗 請自己點連結看（${mine.length}）</h3><ul class="plain">${mine.join("")||"<li>無</li>"}</ul>`+
     `<h3>△ 職缺可能有變，等下次確認（${maybe.length}）</h3><ul class="plain">${maybe.join("")||"<li>無</li>"}</ul>`+
     `<details><summary>🔄 頁面已取得、等系統自動重新讀取（${auto.length}）</summary><p>${auto.join("、")||"無"}</p></details>`+
+    `<details><summary>⏳ 網站暫時連不上，系統會繼續自動試（${down.length}）</summary><ul class="plain">${down.join("")||"<li>無</li>"}</ul></details>`+
     `<details><summary>還沒收錄招募網址（${none.length}）</summary><p>${none.join("、")||"無"}</p></details>`;
   render();
   fetch("data/events.json",{cache:"no-store"}).then(r=>r.ok?r.json():{events:[]}).then(ev=>{EVENTS=ev.events||[]; renderEvents();})

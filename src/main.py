@@ -180,11 +180,12 @@ def write_events(out: list[dict], old: dict, pages: dict, now: str) -> None:
 
     for rec in out:
         prev = old.get(rec["name"])
-        # 第一次跑、新公司、或這間剛用新版抽取規則重抽：只當基準，不記變更（否則規則改版會被當成公司改條件）
-        if first_run or prev is None or prev.get("prompt_version", "") != rec.get("prompt_version", ""):
+        # 第一次跑、新公司：只當基準。剛用新版抽取規則重讀的頁也只當基準（否則規則改版會被當成公司改條件）
+        if first_run or prev is None:
             continue
-        before = {j["key"]: j for j in prev.get("jobs", []) if "key" in j}
-        after = {j["key"]: j for j in rec["jobs"]}
+        mig = rec.get("_migrated", set())
+        before = {j["key"]: j for j in prev.get("jobs", []) if "key" in j and j["source_url"] not in mig}
+        after = {j["key"]: j for j in rec["jobs"] if j["source_url"] not in mig}
         for k, j in after.items():
             o = before.get(k)
             if o is None:
@@ -201,13 +202,18 @@ def write_events(out: list[dict], old: dict, pages: dict, now: str) -> None:
                      for f, label in WATCH.items() if f in o and o.get(f) != j.get(f)]
             if diffs and j["status"] != "✕":
                 add(rec, j, "條件變更", "；".join(diffs))
-        fresh = rec.get("extracted_at") == now  # 這次 AI 有重新讀過，才能說「找不到了」
+        reread = rec.get("_reread", set())  # 這次 AI 有重新讀過那一頁，才能說「找不到了」
         for k, o in before.items():
             pg = pages.get(o["source_url"])
-            if fresh and k not in after and o["status"] != "✕" and pg is not None and pg.ok:
+            if o["source_url"] in reread and k not in after and o["status"] != "✕" and pg is not None and pg.ok:
                 add(rec, o, "消失", "頁面上已經找不到這個職缺")
     log["events"] = events
     path.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def pages_of(rec: dict, pages: dict) -> list:
+    """這間公司這次抓得到的頁。"""
+    return [pages[src["url"]] for src in rec["sources"] if pages[src["url"]].ok]
 
 
 def main() -> None:
@@ -245,7 +251,7 @@ def main() -> None:
     recs, todo = [], []
     for s in studios:
         prev = old.get(s["name"], {})
-        ok_pages, failed = [], []
+        ok_pages, failed, dirty, changed = [], [], [], set()
         for src in s["sources"]:
             p = pages[src["url"]]
             st = state.setdefault(src["url"], {"fails": 0})
@@ -260,51 +266,59 @@ def main() -> None:
                 st.update(fails=st.get("fails", 0) + 1, status=p.status)
             src["fails"] = st["fails"]
             src["last_ok"] = st.get("last_ok", "")
-        # 這次抓不到的頁用上次的指紋：來源暫時連不上，不該讓整間公司看起來「內容變了」而重抽
-        fps = [p.fingerprint for p in ok_pages] + [state.get(u, {}).get("fp", "") for u in failed]
-        raw = "".join(sorted(fps))
-        content = hashlib.sha256(raw.encode()).hexdigest()
-        combined = hashlib.sha256((PROMPT_VERSION + raw).encode()).hexdigest()
-        # 截止日另外記一份：日期改了（延長、換年度）也要重新抽取
-        dl = hashlib.sha256("".join(sorted(deadline_hash(p.full) for p in ok_pages)).encode()).hexdigest()
+        # 從公司級指紋（1e0688b 以前）接到頁面級：上次已用目前規則抽完、而且內容都沒變，就把每頁記成已讀
+        raw = "".join(sorted([p.fingerprint for p in ok_pages] + [state.get(u, {}).get("fp", "") for u in failed]))
+        if prev.get("prompt_version") == PROMPT_VERSION and prev.get("fingerprint") == \
+                hashlib.sha256((PROMPT_VERSION + raw).encode()).hexdigest():
+            for p in ok_pages:
+                state[p.url].setdefault("ex_fp", p.fingerprint)
+                state[p.url].setdefault("ex_dl", deadline_hash(p.full))
+                state[p.url].setdefault("ex_pv", PROMPT_VERSION)
+        for p in ok_pages:
+            st = state[p.url]
+            # 頁面級：這一頁上次成功交給 AI 時的指紋、截止日、規則版本，有一個不同才要重讀
+            dl = deadline_hash(p.full)
+            if st.get("ex_fp") and (p.fingerprint != st["ex_fp"] or dl != st.get("ex_dl", dl)):
+                dirty.append(p)
+                changed.add(p.url)       # 內容真的變了
+                if os.environ.get("DEBUG_DIRTY"):
+                    print("  變了", s["name"], p.url, flush=True)
+            elif st.get("ex_pv") != PROMPT_VERSION:
+                dirty.append(p)          # 頁面沒變，只是規則改版（或還沒有頁面級紀錄）
         # 舊資料要複製一份：直接共用的話，後面改狀態會連舊快照一起改，變更紀錄就比不出差別
         rec = {**s, "jobs": copy.deepcopy(prev.get("jobs", [])), "checked_at": now,
                "extracted_at": prev.get("extracted_at", ""), "error": "", "error_kind": "",
-               "fingerprint": prev.get("fingerprint", ""), "prompt_version": prev.get("prompt_version", ""),
-               "content_fp": prev.get("content_fp", ""),
-               "deadline_fp": prev.get("deadline_fp", "") or (dl if ok_pages and not failed else "")}
+               "prompt_version": prev.get("prompt_version", "")}
+        rec["_changed_urls"] = changed
         if not ok_pages and s["sources"]:
             rec["error"] = "所有網址都抓不到，沿用上次資料"
             rec["error_kind"] = "fetch"
-        elif ok_pages and (combined != rec["fingerprint"] or (not failed and dl != rec["deadline_fp"])):
-            # 內容真的變了（或截止日變了）＝優先；只是抽取規則改版＝之後再補
-            # 只有上次成功抽取時記下的 content_fp 可以比；舊資料沒有就當「只是規則改版」，不降級
-            changed = bool(rec["content_fp"]) and content != rec["content_fp"]
-            rec["_changed"] = changed
-            todo.append((rec, ok_pages, failed, (combined, dl, content)))
+        elif dirty:
+            # 公司的主招募頁（試算表那幾列）有動，就整間重讀：首頁的「全部募集終了」會影響子頁的職缺
+            top = {src["url"] for src in s["sources"] if not src.get("discovered")}
+            send = ok_pages if any(p.url in top for p in dirty) else dirty
+            rec["_changed"] = bool(changed)
+            todo.append((rec, send))
             rec["error"] = "內容有變，還沒交給 Gemini" if api_key else "沒有 GEMINI_API_KEY，沒更新內容"
             rec["error_kind"] = "ai"
         recs.append(rec)
 
-    # 第二輪：把有變的公司打包交給 Gemini
-    print(f"內容有變的公司：{len(todo)} 間", flush=True)
-    # 內容真的變了的先做，只是規則改版的排後面（額度不夠時慢慢補，不會擋住新資料）
-    todo.sort(key=lambda t: not t[0].get("_changed"))
-    # 頁面沒變、只是規則改版的公司：有上限，超過的排隊（沿用舊資料，不降級）
-    # 最久沒成功抽取的先補（之前失敗的公司會排前面）
-    migrate = sorted((t for t in todo if not t[0].get("_changed") and t[0]["prompt_version"]),
-                     key=lambda t: t[0]["extracted_at"])
-    for rec, *_ in migrate[MIGRATE_MAX:]:
+    # 第二輪：把要重讀的頁（按公司打包）交給 Gemini
+    print(f"要重讀的公司：{len(todo)} 間、{sum(len(t[1]) for t in todo)} 頁", flush=True)
+    # 頁面沒變、只是規則改版的公司：有上限，超過的排隊（沿用舊資料，不降級）；最久沒成功抽取的先補
+    migrate = sorted((t for t in todo if not t[0]["_changed"]), key=lambda t: t[0]["extracted_at"])
+    for rec, _ in migrate[MIGRATE_MAX:]:
         rec.update(error="抽取規則改版，排隊中，之後自動補", error_kind="queue")
     later = {id(t[0]) for t in migrate[MIGRATE_MAX:]}
-    todo = [t for t in todo if id(t[0]) not in later]
+    # 內容真的變了的先做
+    todo = sorted((t for t in todo if id(t[0]) not in later), key=lambda t: not t[0]["_changed"])
     if api_key and todo:
-        lookup = {rec["name"]: (rec, ok, failed, comb) for rec, ok, failed, comb in todo}
-        queue = list(batches([(rec["name"], ok) for rec, ok, _, _ in todo]))
+        lookup = {rec["name"]: (rec, sent) for rec, sent in todo}
+        queue = list(batches([(rec["name"], sent) for rec, sent in todo]))
         retry, retried = [], False
         while queue or (retry and not retried):
             if not queue:
-                # 塞車失敗的包，等其他包做完、隔一段時間再試一次（只補一輪）
+                # 塞車失敗的包，等其他包做完、隔一段時間拆半再試一次（只補一輪）
                 retried, queue, retry = True, retry, []
                 print(f"  等 60 秒後重試 {len(queue)} 包", flush=True)
                 time.sleep(60)
@@ -320,7 +334,7 @@ def main() -> None:
                 print(f"  {len(batch)} 間（{time.monotonic() - t1:.0f} 秒）：{names}", flush=True)
             except QuotaExceeded:
                 print("  Gemini 今天的額度用完，剩下的下次處理", flush=True)
-                for rec, _, _, _ in todo:
+                for rec, _ in todo:
                     if rec["error"] == "內容有變，還沒交給 Gemini":
                         rec["error"] = "Gemini 今天的額度用完，下次執行再處理"
                 break
@@ -332,26 +346,30 @@ def main() -> None:
                     retry.extend(split(batch))
                 continue
             for name, _ in batch:
-                rec, _, failed, comb = lookup[name]
+                rec, sent = lookup[name]
                 if name not in result:
                     rec["error"] = ("Gemini 回的資料格式不對，下次再試" if name in INVALID
                                     else "Gemini 漏掉這間，下次再試")
                     continue
-                # 原本有職缺、這次模型卻說一筆都沒有：先留著，下次再確認一次才拿掉
-                had = [j for j in rec["jobs"] if j["source_url"] not in failed]
-                if had and not result[name] and empty_once.get(name) != comb[0]:
-                    empty_once[name] = comb[0]
+                sent_urls = {p.url for p in sent}
+                sig = hashlib.sha256("".join(sorted(p.fingerprint for p in sent)).encode()).hexdigest()
+                # 原本這幾頁有職缺、這次模型卻說一筆都沒有：先留著，下次再確認一次才拿掉
+                had = [j for j in rec["jobs"] if j["source_url"] in sent_urls]
+                if had and not result[name] and empty_once.get(name) != sig:
+                    empty_once[name] = sig
                     rec["error"] = "Gemini 這次說沒有職缺，下次再確認一次"
                     rec["error_kind"] = "empty"
                     continue
                 empty_once.pop(name, None)
-                # 這次抓失敗的網址，沿用上次從那裡抽到的職缺
-                jobs = result[name] + [j for j in rec["jobs"] if j["source_url"] in failed]
-                rec.update(jobs=jobs, extracted_at=now, fingerprint=comb[0], error="", error_kind="",
-                           content_fp=comb[2])
-                rec["prompt_version"] = PROMPT_VERSION
-                if not failed:
-                    rec["deadline_fp"] = comb[1]
+                # 這次沒重讀的頁（沒變、或抓不到），沿用上次從那裡抽到的職缺
+                rec["jobs"] = result[name] + [j for j in rec["jobs"] if j["source_url"] not in sent_urls]
+                rec.update(extracted_at=now, error="", error_kind="")
+                rec["_reread"] = sent_urls
+                rec["_migrated"] = {u for u in sent_urls if state[u].get("ex_pv") != PROMPT_VERSION}
+                for p in sent:
+                    state[p.url].update(ex_fp=p.fingerprint, ex_dl=deadline_hash(p.full), ex_pv=PROMPT_VERSION)
+                if all(state[p.url].get("ex_pv") == PROMPT_VERSION for p in pages_of(rec, pages)):
+                    rec["prompt_version"] = PROMPT_VERSION
 
     today = datetime.now(JST).date()
     out = []
@@ -371,7 +389,8 @@ def main() -> None:
             page = pages.get(j["source_url"])
             if status != "✕" and model_deadline_passed(j, today):
                 status, reason = "✕", f"應徵截止日 {j['deadline']} 已過"
-            elif page and page.ok and rec.get("_changed") and rec.get("extracted_at") != now:
+            elif page and page.ok and j["source_url"] in rec["_changed_urls"] and \
+                    j["source_url"] not in rec.get("_reread", ()):
                 # 頁面改過了，但這次 AI 沒讀成功：不能說「確認過還在招」
                 if status == "◯":
                     seen = j.get("last_verified") or rec.get("extracted_at") or "不明"
@@ -394,13 +413,15 @@ def main() -> None:
             j["key"] = job_key(rec["name"], j)
             j["source_kind"] = kinds.get(j["source_url"], "官網")
         unique_keys(rec["jobs"])
-        rec.pop("_changed", None)
         for j in rec["jobs"]:
             j["first_seen"] = first_seen.get(j["key"], now)
         out.append(rec)
 
     DATA.mkdir(parents=True, exist_ok=True)
     write_events(out, old, pages, now)
+    for rec in out:
+        for k in ("_changed", "_changed_urls", "_reread", "_migrated"):
+            rec.pop(k, None)
     (DATA / "jobs.json").write_text(json.dumps({"updated": now, "studios": out},
                                                ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
