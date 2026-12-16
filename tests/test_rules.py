@@ -275,6 +275,23 @@ def quote_must_be_on_its_own_page():
     assert got == {"u2": False, "u1": True}, (got, out)
 
 
+@case
+def relay_page_freshness():
+    import main
+    from datetime import datetime, timedelta
+    with tempfile.TemporaryDirectory() as d:
+        main.RELAY = Path(d)
+        (Path(d) / "pages").mkdir()
+        (Path(d) / "pages" / "a.html").write_text("<html><body><p>動画マン募集 月給22万円</p>" + "あ" * 300 +
+                                               "</body></html>", encoding="utf-8")
+        fresh = (datetime.now(main.JST) - timedelta(days=1)).strftime("%Y-%m-%d %H:%M")
+        old = (datetime.now(main.JST) - timedelta(days=9)).strftime("%Y-%m-%d %H:%M")
+        p = main.relay_page("u", {"file": "pages/a.html", "fetched_at": fresh}, "")
+        assert p.ok and "動画マン募集" in p.full, p
+        assert not main.relay_page("u", {"file": "pages/a.html", "fetched_at": old}, "").ok
+        assert not main.relay_page("u", {}, "").ok
+
+
 if __name__ == "__main__":
     bad = 0
     for fn in CASES:

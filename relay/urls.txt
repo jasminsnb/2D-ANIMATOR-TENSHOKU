@@ -1,0 +1,3 @@
+# 從 GitHub 連不上、但在日本的筆電讀得到的招募頁（一行一個）。筆電的 tools/relay_fetch.py 每週一三五 17:30 抓。
+https://nutinc.jp/recruit.html
+https://www.c2c2009.com/recruit/

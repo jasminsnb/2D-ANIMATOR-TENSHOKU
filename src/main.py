@@ -211,6 +211,33 @@ def write_events(out: list[dict], old: dict, pages: dict, now: str) -> None:
     path.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+RELAY = ROOT / "relay"
+RELAY_DAYS = 5  # 筆電代抓的檔案超過幾天就不算數（筆電沒開）
+
+
+def load_relay() -> dict:
+    """relay/urls.txt 列的網址由筆電代抓（這些網站擋海外連線）；回傳 {網址: index 紀錄}。"""
+    f = RELAY / "urls.txt"
+    if not f.exists():
+        return {}
+    idx = json.loads((RELAY / "index.json").read_text(encoding="utf-8")) if (RELAY / "index.json").exists() else {}
+    urls = [ln.strip() for ln in f.read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#")]
+    return {u: idx.get(u, {}) for u in urls}
+
+
+def relay_page(url: str, info: dict, now: str) -> Page:
+    from crawler import MAX_CHARS, _clean_html
+    got = info.get("fetched_at", "")
+    limit = (datetime.now(JST) - timedelta(days=RELAY_DAYS)).strftime("%Y-%m-%d %H:%M")
+    if not got or got < limit or not (RELAY / info.get("file", "-")).exists():
+        return Page(url=url, method="relay",
+                    status=f"筆電代抓：{RELAY_DAYS} 天內沒有新檔（上次 {got[:10] or '沒有紀錄'}）")
+    html = (RELAY / info["file"]).read_text(encoding="utf-8")
+    full = _clean_html(html)
+    return Page(url=url, ok=True, status=f"200（筆電代抓 {got[:10]}）", method="relay", html=html,
+                final_url=url, full=full, text=full[:MAX_CHARS])
+
+
 def pages_of(rec: dict, pages: dict) -> list:
     """這間公司這次抓得到的頁。"""
     return [pages[src["url"]] for src in rec["sources"] if pages[src["url"]].ok]
@@ -239,8 +266,10 @@ def main() -> None:
     t0 = time.monotonic()
     def manual(u: str) -> bool:
         return bool(MANUAL_HOSTS.search(urlparse(u).netloc.lower()))
-    pages = asyncio.run(fetch_all([u for u in sheet_urls + known_sub if not manual(u)], force))
+    relay = load_relay()
+    pages = asyncio.run(fetch_all([u for u in sheet_urls + known_sub if not manual(u) and u not in relay], force))
     pages.update({u: Page(url=u, status=MANUAL_NOTE, method="manual") for u in sheet_urls if manual(u)})
+    pages.update({u: relay_page(u, relay[u], now) for u in sheet_urls if u in relay})
     pages.update(discover_subpages(studios, disc_all, pages, set(sheet_urls), now))
     urls = sheet_urls + [u for s in studios for u in disc_all.get(s["name"], {}) if u not in sheet_urls]
     print(f"抓完 {len(urls)} 個網址（試算表 {len(sheet_urls)}、自動找到的子頁 {len(urls) - len(sheet_urls)}），"
