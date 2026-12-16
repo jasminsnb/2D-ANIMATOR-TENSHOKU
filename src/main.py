@@ -61,13 +61,14 @@ def group(rows: list[dict]) -> list[dict]:
         if not name:
             continue
         s = studios.setdefault(name, {
-            "name": name, "station": "", "lines": [], "work": "", "work_url": "", "sources": [],
+            "name": name, "station": "", "lines": [], "work": "", "work_url": "", "sources": [], "tier": "",
         })
         s["station"] = s["station"] or r.get("車站", "")
         for line in r.get("路線", "").replace("・", "、").split("、"):
             if line and line not in s["lines"]:
                 s["lines"].append(line)
         s["work"] = s["work"] or r.get("代表作", "")
+        s["tier"] = s["tier"] or r.get("元請/下請", "")  # 元請／下請（Gemini 補的會帶「（待確認）」）
         s["work_url"] = s["work_url"] or r.get("作品官網", "")
         url = r.get("網址", "")
         if url and url not in [x["url"] for x in s["sources"]]:

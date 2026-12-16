@@ -72,6 +72,7 @@
       <fieldset id="f-target"><legend>招募對象</legend></fieldset>
       <fieldset id="f-contract"><legend>契約</legend></fieldset>
       <fieldset id="f-where"><legend>勤務地</legend></fieldset>
+      <fieldset id="f-tier"><legend>元請/下請</legend></fieldset>
       <fieldset id="f-line"><legend>路線（東京的職缺）</legend></fieldset>
       <fieldset>
         <legend>數字條件</legend>
@@ -128,7 +129,7 @@
 const ROLES=["動画","動検","二原・LO","原画","作監"], STATUS=["◯","△","✕"],
   TARGETS=["中途","新卒","新卒・既卒","不限","不明"],
   CONTRACTS=["正社員","契約社員","正社員／契約社員","業務委託","不明"], KINDS=["官網","求人網站"],
-  WHERE=["東京（含沒寫的）","東京以外"];
+  WHERE=["東京（含沒寫的）","東京以外"], TIERS=["元請","下請","未分類"];
 const DEFAULT={status:["◯","△"],where:["東京（含沒寫的）"]};
 let EVENTS=[];
 let DATA=null, JOBS=[], open=new Set(), KIND="官網";
@@ -148,11 +149,12 @@ const picked=id=>[...document.querySelectorAll(id+" input:checked")].map(i=>i.va
 
 function filtered(){
   const role=picked("#f-role"),st=picked("#f-status"),tg=picked("#f-target"),ct=picked("#f-contract"),
-    ln=picked("#f-line"),wh=picked("#f-where"),pay=parseFloat($("#f-pay").value),ot=parseFloat($("#f-ot").value),
+    ln=picked("#f-line"),wh=picked("#f-where"),ti=picked("#f-tier"),pay=parseFloat($("#f-pay").value),ot=parseFloat($("#f-ot").value),
     payKnown=$("#f-paykn").checked,q=$("#f-q").value.trim().toLowerCase();
   let r=JOBS.filter(j=>role.includes(j.role)&&st.includes(j.status)&&tg.includes(j.target)&&ct.includes(j.contract)
     &&j.source_kind===KIND
     &&wh.includes(j.away?"東京以外":"東京（含沒寫的）")
+    &&ti.includes((j.tier||"").replace(/（待確認）/,"")||"未分類")
     &&(j.away||(j.lines.length===0?ln.includes("（不明）"):j.lines.some(l=>ln.includes(l))))
     &&(isNaN(pay)||(j.monthly_min_man??-1)>=pay||(!payKnown&&j.monthly_min_man==null))
     &&(isNaN(ot)||(j.fixed_overtime_hours??0)<=ot)
@@ -220,8 +222,8 @@ fetch("data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   const lines=new Set();
   d.studios.forEach(s=>{ s.lines.forEach(l=>lines.add(l));
     s.jobs.forEach(j=>JOBS.push({...j,studio:s.name,station:j.away||s.station,lines:j.away?[]:s.lines,
-      work:s.work,work_url:s.work_url,extracted_at:s.extracted_at})); });
-  checks("#f-where",WHERE); checks("#f-role",ROLES); checks("#f-status",STATUS); checks("#f-target",TARGETS); checks("#f-contract",CONTRACTS);
+      work:s.work,work_url:s.work_url,extracted_at:s.extracted_at,tier:s.tier})); });
+  checks("#f-where",WHERE); checks("#f-tier",TIERS); checks("#f-role",ROLES); checks("#f-status",STATUS); checks("#f-target",TARGETS); checks("#f-contract",CONTRACTS);
 checks("#f-line",[...lines].sort((a,b)=>a.localeCompare(b,"ja")).concat("（不明）"));
   ["#f-pay","#f-ot","#f-q","#f-paykn","#sort"].forEach(id=>$(id).addEventListener("input",render));
   $("#rows").addEventListener("click",e=>{const tr=e.target.closest("tr.job"); if(!tr)return;
