@@ -2,7 +2,7 @@ name: 更新職缺
 
 on:
   schedule:
-    - cron: "17 4 * * 1,3,5"  # 每週一、三、五 13:17（日本時間；避開整點的尖峰）
+    - cron: "17 9 * * 1,3,5"  # 每週一、三、五 18:17（日本時間；Gemini 免費額度在美西午夜重置之後）
   workflow_dispatch:           # 也可以在 Actions 頁面手動按「Run workflow」
 
 permissions:
@@ -24,6 +24,8 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m playwright install --with-deps chromium
+      - name: 回歸測試（規則改壞了就不更新網站）
+        run: python tests/test_rules.py
       - name: 抓招募頁並更新資料
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

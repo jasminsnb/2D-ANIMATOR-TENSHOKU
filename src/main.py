@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import asyncio
+import copy
 import csv
 import hashlib
 import io
@@ -139,9 +140,11 @@ def discover_subpages(studios: list[dict], disc_all: dict, pages: dict, sheet_ur
             if v["fails"] >= 3:
                 del d[u]
                 continue
-            v["art"] = bool(pg.ok and not discover.is_listing(u)
-                            and (pg.pdf or pg.images or discover.ART.search(pg.full)))
-            if v["art"]:
+            if pg.ok:
+                v["art"] = bool(not discover.is_listing(u)
+                                and (pg.pdf or pg.images or discover.ART.search(pg.full)))
+            # 抓失敗時沿用上次的判斷，讓這個子頁的舊職缺照樣受到「連不上就保留」的保護
+            if v.get("art"):
                 s["sources"].append({"url": u, "kind": v["kind"], "target_hint": "", "browser": False,
                                      "discovered": True, "from": v["from"]})
             elif v.get("depth") == 2 and pg.ok:
@@ -151,7 +154,7 @@ def discover_subpages(studios: list[dict], disc_all: dict, pages: dict, sheet_ur
 
 EVENT_DAYS = 120   # 變更紀錄保留天數
 WATCH = {"monthly_min_man": "月收下限", "fixed_overtime_hours": "固定残業", "contract": "契約",
-         "target": "對象", "deadline": "截止日", "pay_type": "計酬"}
+         "deadline": "截止日", "pay_type": "計酬"}   # 對象（target）是識別碼的一部分，改了會變成新增＋消失
 
 
 def write_events(out: list[dict], old: dict, pages: dict, now: str) -> None:
@@ -182,15 +185,18 @@ def write_events(out: list[dict], old: dict, pages: dict, now: str) -> None:
                 continue
             if o["status"] != "✕" and j["status"] == "✕":
                 add(rec, j, "結束", j["note"].split("｜")[0] or "標為已結束")
-            elif o["status"] == "✕" and j["status"] != "✕":
+            elif o["status"] == "✕" and j["status"] == "◯":
                 add(rec, j, "重新開放", "又開始招募")
+            elif o["status"] == "◯" and j["status"] == "△":
+                add(rec, j, "待確認", j["note"].split("｜")[0] or "暫時無法確認還在招")
             diffs = [f"{label} {o.get(f) if o.get(f) not in (None, '') else '—'} → {j.get(f) if j.get(f) not in (None, '') else '—'}"
                      for f, label in WATCH.items() if f in o and o.get(f) != j.get(f)]
             if diffs and j["status"] != "✕":
                 add(rec, j, "條件變更", "；".join(diffs))
+        fresh = rec.get("extracted_at") == now  # 這次 AI 有重新讀過，才能說「找不到了」
         for k, o in before.items():
             pg = pages.get(o["source_url"])
-            if k not in after and o["status"] != "✕" and pg is not None and pg.ok:
+            if fresh and k not in after and o["status"] != "✕" and pg is not None and pg.ok:
                 add(rec, o, "消失", "頁面上已經找不到這個職缺")
     log["events"] = events
     path.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -240,25 +246,43 @@ def main() -> None:
                 failed.append(src["url"])
                 st.update(fails=st.get("fails", 0) + 1, status=p.status)
             src["fails"] = st["fails"]
-        combined = hashlib.sha256((PROMPT_VERSION + "".join(sorted(p.fingerprint for p in ok_pages))).encode()).hexdigest()
+        raw = "".join(sorted(p.fingerprint for p in ok_pages))
+        content = hashlib.sha256(raw.encode()).hexdigest()
+        combined = hashlib.sha256((PROMPT_VERSION + raw).encode()).hexdigest()
         # 截止日另外記一份：日期改了（延長、換年度）也要重新抽取
         dl = hashlib.sha256("".join(sorted(deadline_hash(p.full) for p in ok_pages)).encode()).hexdigest()
-        rec = {**s, "jobs": prev.get("jobs", []), "checked_at": now,
+        # 舊資料要複製一份：直接共用的話，後面改狀態會連舊快照一起改，變更紀錄就比不出差別
+        rec = {**s, "jobs": copy.deepcopy(prev.get("jobs", [])), "checked_at": now,
                "extracted_at": prev.get("extracted_at", ""), "error": "",
                "fingerprint": prev.get("fingerprint", ""), "prompt_version": prev.get("prompt_version", ""),
+               "content_fp": prev.get("content_fp", ""),
                "deadline_fp": prev.get("deadline_fp", "") or (dl if ok_pages and not failed else "")}
         if not ok_pages and s["sources"]:
             rec["error"] = "所有網址都抓不到，沿用上次資料"
         elif ok_pages and (combined != rec["fingerprint"] or (not failed and dl != rec["deadline_fp"])):
-            todo.append((rec, ok_pages, failed, (combined, dl)))
+            # 內容真的變了（或截止日變了）＝優先；只是抽取規則改版＝之後再補
+            # 只有上次成功抽取時記下的 content_fp 可以比；舊資料沒有就當「只是規則改版」，不降級
+            changed = bool(rec["content_fp"]) and content != rec["content_fp"]
+            rec["_changed"] = changed
+            todo.append((rec, ok_pages, failed, (combined, dl, content)))
             rec["error"] = "內容有變，還沒交給 Gemini" if api_key else "沒有 GEMINI_API_KEY，沒更新內容"
         recs.append(rec)
 
     # 第二輪：把有變的公司打包交給 Gemini
     print(f"內容有變的公司：{len(todo)} 間", flush=True)
+    # 內容真的變了的先做，只是規則改版的排後面（額度不夠時慢慢補，不會擋住新資料）
+    todo.sort(key=lambda t: not t[0].get("_changed"))
     if api_key and todo:
         lookup = {rec["name"]: (rec, ok, failed, comb) for rec, ok, failed, comb in todo}
-        for batch in batches([(rec["name"], ok) for rec, ok, _, _ in todo]):
+        queue = list(batches([(rec["name"], ok) for rec, ok, _, _ in todo]))
+        retry, retried = [], False
+        while queue or (retry and not retried):
+            if not queue:
+                # 塞車失敗的包，等其他包做完、隔一段時間再試一次（只補一輪）
+                retried, queue, retry = True, retry, []
+                print(f"  等 60 秒後重試 {len(queue)} 包", flush=True)
+                time.sleep(60)
+            batch = queue.pop(0)
             if time.monotonic() > budget_end:
                 for name, _ in batch:
                     lookup[name][0]["error"] = "這次時間用完，下次執行再處理"
@@ -278,6 +302,8 @@ def main() -> None:
                 print(f"  失敗 {type(e).__name__}：{e}；{names}", file=sys.stderr, flush=True)
                 for name, _ in batch:
                     lookup[name][0]["error"] = f"Gemini 失敗：{type(e).__name__}"
+                if not retried:
+                    retry.append(batch)
                 continue
             for name, _ in batch:
                 rec, _, failed, comb = lookup[name]
@@ -293,7 +319,7 @@ def main() -> None:
                 empty_once.pop(name, None)
                 # 這次抓失敗的網址，沿用上次從那裡抽到的職缺
                 jobs = result[name] + [j for j in rec["jobs"] if j["source_url"] in failed]
-                rec.update(jobs=jobs, extracted_at=now, fingerprint=comb[0], error="")
+                rec.update(jobs=jobs, extracted_at=now, fingerprint=comb[0], error="", content_fp=comb[2])
                 rec["prompt_version"] = PROMPT_VERSION
                 if not failed:
                     rec["deadline_fp"] = comb[1]
@@ -316,6 +342,11 @@ def main() -> None:
             page = pages.get(j["source_url"])
             if status != "✕" and model_deadline_passed(j, today):
                 status, reason = "✕", f"應徵截止日 {j['deadline']} 已過"
+            elif page and page.ok and rec.get("_changed") and rec.get("extracted_at") != now:
+                # 頁面改過了，但這次 AI 沒讀成功：不能說「確認過還在招」
+                if status == "◯":
+                    seen = j.get("last_verified") or rec.get("extracted_at") or "不明"
+                    status, reason = "△", f"頁面有更新，AI 還沒重新讀（上次確認 {seen[:10]}）"
             elif page and page.ok:
                 j["last_verified"] = now
                 notice = closure_notice(j, page.full)
@@ -334,6 +365,7 @@ def main() -> None:
             j["key"] = job_key(rec["name"], j)
             j["source_kind"] = kinds.get(j["source_url"], "官網")
         unique_keys(rec["jobs"])
+        rec.pop("_changed", None)
         for j in rec["jobs"]:
             j["first_seen"] = first_seen.get(j["key"], now)
         out.append(rec)

@@ -15,7 +15,7 @@ from crawler import Page
 # 依序嘗試：前面的模型今天額度用完就換下一個
 MODELS = os.environ.get("GEMINI_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",")
 MODEL = MODELS[0]
-PROMPT_VERSION = "4"  # 改了抽取規則就加一，讓所有公司重新抽取
+PROMPT_VERSION = "5"  # 改了抽取規則就加一，讓所有公司重新抽取
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 GAP_SECONDS = float(os.environ.get("GEMINI_GAP", "6"))  # 免費額度每分鐘次數有限
 
@@ -127,7 +127,8 @@ PROMPT = """你是日本動畫業界的招募資訊整理員。以下是幾間�
 回傳的 studios 要包含下面每一間公司（studio 填「## 公司：」後面的名字，一字不改），沒有職缺的公司 jobs 給空陣列。
 
 規則：
-- 一個職種一筆。「動画・原画」寫在同一個職缺裡就拆成兩筆；「動画〜作画監督」就拆成動画、動検、原画、作監各一筆。作監＝作画監督（含総作監）。演出、3DCG、製作進行、撮影、仕上、背景不要列。
+- 只列「現在可以直接應徵」的職種，一個職種一筆。公告明寫同時招募多種（例如「動画・原画募集」「経験に応じて動画／原画／作画監督として採用」）才拆成多筆。
+- 【重要】「動画からスタートし、適性に応じて原画・作画監督へ」「将来的に原画」這類是升格路線，不是職缺：只列入口職種（通常是動画），升格內容寫進 promotion_training。作監＝作画監督（含総作監）。演出、3DCG、製作進行、撮影、仕上、背景、作画の業務管理・マネジメント不要列。
 - status：頁面明確在招＝◯；看不出是否還在招（例如很舊的頁面、只寫「隨時受理」）＝△；明寫募集終了或只有過去的資訊＝✕。
 - 【重要】先讀整頁有沒有「募集は終了しました」「募集を締め切りました」「受付終了」「現在募集しておりません」這類公告（常在頁首的 ※ 註記）。公告點名的職缺，即使下面還留著完整的募集要項，status 也必須是 ✕，note 開頭寫「募集已結束」。公告只點名某個工作室或職種時，只把那幾筆標 ✕。
 - 應徵期限（締切日）已經早於今天（{today}）的，也標 ✕。
@@ -241,16 +242,16 @@ def _call(body: dict, api_key: str) -> dict:
 
 def _call_model(model: str, body: dict, api_key: str) -> dict:
     url = API.format(m=model)
-    for attempt in range(4):
+    for attempt in range(3):
+        if attempt:
+            time.sleep(15 * attempt)  # 最後一次失敗後不再空等
         r = httpx.post(url, json=body, headers={"x-goog-api-key": api_key}, timeout=180)
         if r.status_code == 429:
             print(f"  Gemini 429：{r.text[:300]}", flush=True)
             if "PerDay" in r.text or "per day" in r.text.lower():
                 raise QuotaExceeded(r.text[:200])
-            time.sleep(min(60, 15 * (attempt + 1)))
             continue
-        if r.status_code in (500, 503):
-            time.sleep(10 * (attempt + 1))
+        if r.status_code in (500, 502, 503, 504):
             continue
         if r.status_code >= 400:
             print(f"  Gemini {r.status_code}：{r.text[:300]}", flush=True)
@@ -258,13 +259,16 @@ def _call_model(model: str, body: dict, api_key: str) -> dict:
         time.sleep(GAP_SECONDS)
         return r.json()
     r.raise_for_status()
-    raise RuntimeError("Gemini 重試五次都失敗")
+    raise RuntimeError("Gemini 重試三次都失敗")
 
 
 CLOSED = re.compile(
     r"(?:募集|受付|応募|エントリー)[^。]{0,15}?(?:終了|締め?切り?)(?:いた)?し?(?:ました|ております|となりました)"
     r"|募集.{0,8}(?:おりません|いません|ありません)")
 ANIMATOR = re.compile(r"アニメーター|作画|動画|原画")
+# 公告點名了哪些職種；只寫「アニメーター」「作画」就當作全部
+ROLE_WORDS = {"動画": r"動画(?!検査|チェック)|動画マン", "動検": r"動画検査|動検|動画チェック",
+              "二原・LO": r"第二原画|二原|レイアウト", "原画": r"(?<!第二)原画", "作監": r"作画監督|作監"}
 
 
 def closure_notice(job: dict, page_text: str) -> str:
@@ -278,9 +282,14 @@ def closure_notice(job: dict, page_text: str) -> str:
             continue
         if not ANIMATOR.search(line):
             continue  # 沒點名作画職的公告可能是在講別的職種，交給模型判斷
-        if "新卒" in line and job["target"] == "中途":
+        # 「動画の募集は終了しました。原画は募集中です」：只看結束那一句點名的對象與職種
+        closed_part = " ".join(c for c in re.split(r"[。！!]", line) if CLOSED.search(c)) or line
+        if "新卒" in closed_part and job["target"] == "中途":
             continue
-        if re.search(r"中途|キャリア|経験者", line) and job["target"] in ("新卒", "新卒・既卒"):
+        if re.search(r"中途|キャリア|経験者", closed_part) and job["target"] in ("新卒", "新卒・既卒"):
+            continue
+        named = [r for r, pat in ROLE_WORDS.items() if re.search(pat, closed_part)]
+        if named and job["role"] not in named:
             continue
         return line
     return ""

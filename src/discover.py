@@ -93,15 +93,14 @@ def links(html: str, base: str) -> list[tuple[str, str]]:
         return []
     for bad in doc.xpath("//nav|//header|//footer|//script|//style"):
         bad.drop_tree()
-    out, seen = [], set()
+    best: dict[str, str] = {}
     for a in doc.iter("a"):
         href = (a.get("href") or "").strip()
         if not href or href.startswith(("#", "javascript:")):
             continue
         url = urldefrag(urljoin(base, href))[0]
-        if not url.startswith("http") or url in seen:
+        if not url.startswith("http"):
             continue
-        seen.add(url)
         text = " ".join(a.text_content().split())
         imgs = " ".join(i.get("alt", "") for i in a.iter("img"))
         ctx, node = "", a
@@ -115,8 +114,10 @@ def links(html: str, base: str) -> list[tuple[str, str]]:
             ctx = t
             if node.tag in ("li", "tr", "article", "dd", "dl"):
                 break
-        out.append((url, f"{text} {imgs}".strip() + f" | {ctx}"[:200]))
-    return out
+        item = f"{text} {imgs}".strip() + f" | {ctx}"[:200]
+        if len(item) > len(best.get(url, "")):  # 同一網址有好幾個連結時，留說明最完整的那個
+            best[url] = item
+    return list(best.items())
 
 
 def allowed_link(parent_url: str, url: str) -> bool:
@@ -124,7 +125,9 @@ def allowed_link(parent_url: str, url: str) -> bool:
     if BOARDS.search(u.netloc) or SKIP_EXT.search(u.path):
         return False
     if ats_of(p.netloc):  # 從招募系統出發：只留在同一家公司的路徑裡
-        return url.lower().split("://", 1)[1].startswith(tenant(parent_url).lower())
+        t = tenant(parent_url).lower().rstrip("/")
+        rest = url.lower().split("://", 1)[1]
+        return rest == t or rest.startswith(t + "/") or rest.startswith(t + "?")
     if site(u.netloc) == site(p.netloc):
         return True
     return ats_of(u.netloc) is not None  # 官網直接連出去的招募系統
@@ -176,6 +179,8 @@ def candidates(parent_url: str, page_html: str, parent_text: str, studio: str = 
         years = [int(y) for y in OLD_YEAR.findall(anchor)]
         if years and max(years) <= this_year:
             continue  # 已經過去的年度（2026年卒、2025年度…）
+        if re.search(r"管理|マネジメント|デスク|進行|事務|営業|人事", anchor):
+            continue  # 「作画業務管理」這類不是作画職
         art = bool(ART.search(hay))
         if ONLY_3D.search(hay) and not re.search(r"2D|手描き|作画", hay):
             continue
