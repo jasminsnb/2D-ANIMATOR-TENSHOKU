@@ -24,9 +24,9 @@ import discover  # noqa: E402
 import re  # noqa: E402
 import time  # noqa: E402
 
-# 使用條款限制轉載的求人網站：不自動抓，只在網頁上留連結請使用者自己看
+# 使用條款限制轉載的求人網站：不讀、不顯示，以官網為準（2026-12-16 她決定）
 MANUAL_HOSTS = re.compile(r"(^|\.)doda\.jp$")
-MANUAL_NOTE = "這個網站的條款限制轉載，不自動讀取，請自己點連結看"
+MANUAL_NOTE = "這個網站的條款限制轉載，不讀取"
 # 只是抽取規則改版（頁面沒變）的公司，每次最多重抽幾間，其餘慢慢補
 MIGRATE_MAX = int(os.environ.get("MIGRATE_MAX", "16"))
 
@@ -250,6 +250,9 @@ def main() -> None:
               "請確認 repo 的 Settings → Secrets and variables → Actions → Repository secrets 有這個名字。")
     now = datetime.now(JST).strftime("%Y-%m-%d %H:%M")
     studios = group(load_sheet())
+    # 條款限制轉載的求人網站（doda）不讀也不顯示，改以官網為準（官網會連過去）
+    for st_ in studios:
+        st_["sources"] = [src for src in st_["sources"] if not MANUAL_HOSTS.search(urlparse(src["url"]).netloc.lower())]
     state = load_json("state.json", {})
     old = {s["name"]: s for s in load_json("jobs.json", {"studios": []})["studios"]}
     if len(studios) < len(old) * 0.5:
