@@ -193,7 +193,14 @@ def extract_batch(batch: list[tuple[str, list[Page]]], api_key: str) -> dict[str
         "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
                              "responseSchema": SCHEMA},
     }
+    t0 = time.monotonic()
     data = _call(body, api_key)
+    u = data.get("usageMetadata", {})
+    chars = sum(len(b) for b in blocks)
+    # 留下診斷用的數字（不印內容）：之後才分得出是輸入太大、想太久，還是伺服器塞車
+    print(f"    {data.get('modelVersion', '?')}：{len(batch)} 間、{chars} 字、附件 {len(files)}、"
+          f"輸入 {u.get('promptTokenCount', '?')}、思考 {u.get('thoughtsTokenCount', 0)}、"
+          f"輸出 {u.get('candidatesTokenCount', '?')} token、{time.monotonic() - t0:.0f} 秒", flush=True)
     raw = json.loads(data["candidates"][0]["content"]["parts"][0]["text"])
     by_name = {r.get("studio", ""): r.get("jobs", []) for r in raw.get("studios", [])}
 
@@ -201,21 +208,35 @@ def extract_batch(batch: list[tuple[str, list[Page]]], api_key: str) -> dict[str
     for name, pages in batch:
         if name not in by_name:
             continue  # 模型漏掉這間，留到下次
-        urls = {p.url for p in pages}
-        all_text = _norm(" ".join(p.text for p in pages))
+        texts = {p.url: _norm(p.text) for p in pages}
         jobs = []
         for j in by_name[name]:
             try:
                 job = Job(**j)
             except ValidationError:
                 continue
-            if job.source_url not in urls:  # 防止別間公司的資訊混進來
+            if job.source_url not in texts:  # 防止別間公司的資訊混進來
                 continue
             q = _norm(job.source_quote)
-            job.quote_verified = bool(q) and q in all_text  # PDF、圖片上的字對不到，照實標未驗證
+            # 摘錄要出現在「它說的那一頁」；PDF、圖片上的字對不到，照實標未驗證
+            job.quote_verified = bool(q) and q in texts[job.source_url]
             jobs.append(job.model_dump())
+        if by_name[name] and not jobs:
+            INVALID.add(name)  # 模型有回職缺，但全部格式不對：這是抽取失敗，不是「沒有職缺」
+            continue
         out[name] = jobs
     return out
+
+
+INVALID: set[str] = set()
+
+
+def split(batch: list) -> list[list]:
+    """失敗的包拆成兩半再試，讓一次失敗只影響一半的公司。"""
+    if len(batch) <= 1:
+        return [batch]
+    h = len(batch) // 2
+    return [batch[:h], batch[h:]]
 
 
 class QuotaExceeded(RuntimeError):

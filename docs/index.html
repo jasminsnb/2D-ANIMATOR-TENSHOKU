@@ -119,9 +119,9 @@
     <ul class="plain" id="nojobs"></ul>
   </section>
   <section>
-    <h2>需要人工確認</h2>
-    <div class="sub">連續抓取失敗 2 次以上、沒有招募頁網址、或 AI 處理失敗的公司。失敗時保留上次的資料。</div>
-    <ul class="plain" id="problems"></ul>
+    <h2>資料更新狀況</h2>
+    <div class="sub">更新沒完成的公司會先顯示上次的資料；每筆職缺的「上次確認」日期是準的。應徵前請以官方公告為準。</div>
+    <div id="problems"></div>
   </section>
 </main>
 <script>
@@ -231,13 +231,25 @@ checks("#f-line",[...lines].sort((a,b)=>a.localeCompare(b,"ja")).concat("（不�
 
   $("#nojobs").innerHTML=d.studios.filter(s=>s.jobs.length===0&&s.sources.some(x=>x.ok)&&!s.error)
     .map(s=>`<li>${esc(s.name)}　${s.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.kind)}</a>`).join("・")}</li>`).join("")||"<li>無</li>";
-  const probs=[];
+  // 分四類：要自己看的／可能有變的／系統會自己補的／還沒收錄網址的。技術錯誤放在 title 給維護者看
+  const link=x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.kind)}</a>`;
+  const mine=[], maybe=[], auto=[], none=[];
   d.studios.forEach(s=>{
-    if(!s.sources.length) probs.push(`<li>${esc(s.name)}：沒有招募頁網址</li>`);
-    s.sources.filter(x=>x.fails>=2).forEach(x=>probs.push(`<li>${esc(s.name)}：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url)}</a> 連續失敗 ${x.fails} 次（${esc(x.status)}）</li>`));
-    if(s.error) probs.push(`<li>${esc(s.name)}：${esc(s.error)}</li>`);
+    if(!s.sources.length){ none.push(esc(s.name)); return; }
+    const bad=s.sources.filter(x=>x.manual||(!x.ok&&(x.fails>=2||s.error_kind==="fetch")));
+    bad.forEach(x=>mine.push(`<li>${esc(s.name)}：${link(x)}　${x.manual?"條款限制轉載，不自動讀取"
+      :`暫時無法自動取得（上次成功 ${esc((x.last_ok||"沒有紀錄").slice(0,10))}）`}</li>`));
+    if(s.error_kind==="empty"){
+      const live=s.jobs.some(j=>j.status!=="✕");
+      maybe.push(`<li title="${esc(s.error)}">${live?"<b>優先</b>　":""}${esc(s.name)}：${live?"原本在招的職缺這次沒找到，下次再確認":"之前的職缺都已結束，正在看有沒有新的"}</li>`);
+    } else if(s.error_kind==="ai"||s.error_kind==="queue") auto.push(`<span title="${esc(s.error)}">${esc(s.name)}</span>`);
   });
-  $("#problems").innerHTML=probs.join("")||"<li>無</li>";
+  maybe.sort((a,b)=>b.includes("<b>")-a.includes("<b>"));
+  $("#problems").innerHTML=
+    `<h3>🔗 請自己點連結看（${mine.length}）</h3><ul class="plain">${mine.join("")||"<li>無</li>"}</ul>`+
+    `<h3>△ 職缺可能有變，等下次確認（${maybe.length}）</h3><ul class="plain">${maybe.join("")||"<li>無</li>"}</ul>`+
+    `<details><summary>🔄 頁面已取得、等系統自動重新讀取（${auto.length}）</summary><p>${auto.join("、")||"無"}</p></details>`+
+    `<details><summary>還沒收錄招募網址（${none.length}）</summary><p>${none.join("、")||"無"}</p></details>`;
   render();
   fetch("data/events.json",{cache:"no-store"}).then(r=>r.ok?r.json():{events:[]}).then(ev=>{EVENTS=ev.events||[]; renderEvents();})
     .catch(()=>{EVENTS=[]; renderEvents();});

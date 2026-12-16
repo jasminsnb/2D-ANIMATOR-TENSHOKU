@@ -11,16 +11,24 @@ import os
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 import httpx
 
 sys.path.insert(0, str(Path(__file__).parent))
 from crawler import fetch_all  # noqa: E402
-from extractor import MODEL, PROMPT_VERSION, QuotaExceeded, batches, closure_notice, extract_batch  # noqa: E402
+from crawler import Page  # noqa: E402
+from extractor import INVALID, MODEL, PROMPT_VERSION, QuotaExceeded, batches, closure_notice, extract_batch, split  # noqa: E402
 from rules import deadline_hash, expired, model_deadline_passed, outside_tokyo, unique_keys  # noqa: E402
 import discover  # noqa: E402
+import re  # noqa: E402
 import time  # noqa: E402
+
+# 使用條款限制轉載的求人網站：不自動抓，只在網頁上留連結請使用者自己看
+MANUAL_HOSTS = re.compile(r"(^|\.)doda\.jp$")
+MANUAL_NOTE = "這個網站的條款限制轉載，不自動讀取，請自己點連結看"
+# 只是抽取規則改版（頁面沒變）的公司，每次最多重抽幾間，其餘慢慢補
+MIGRATE_MAX = int(os.environ.get("MIGRATE_MAX", "16"))
 
 JST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
@@ -223,7 +231,10 @@ def main() -> None:
             del disc_all[name]
     known_sub = [u for s in studios for u in disc_all.get(s["name"], {}) if u not in sheet_urls]
     t0 = time.monotonic()
-    pages = asyncio.run(fetch_all(sheet_urls + known_sub, force))
+    def manual(u: str) -> bool:
+        return bool(MANUAL_HOSTS.search(urlparse(u).netloc.lower()))
+    pages = asyncio.run(fetch_all([u for u in sheet_urls + known_sub if not manual(u)], force))
+    pages.update({u: Page(url=u, status=MANUAL_NOTE, method="manual") for u in sheet_urls if manual(u)})
     pages.update(discover_subpages(studios, disc_all, pages, set(sheet_urls), now))
     urls = sheet_urls + [u for s in studios for u in disc_all.get(s["name"], {}) if u not in sheet_urls]
     print(f"抓完 {len(urls)} 個網址（試算表 {len(sheet_urls)}、自動找到的子頁 {len(urls) - len(sheet_urls)}），"
@@ -238,27 +249,33 @@ def main() -> None:
         for src in s["sources"]:
             p = pages[src["url"]]
             st = state.setdefault(src["url"], {"fails": 0})
-            src.update(status=p.status, method=p.method, ok=p.ok)
-            if p.ok:
+            src.update(status=p.status, method=p.method, ok=p.ok, manual=p.method == "manual")
+            if p.method == "manual":
+                st.update(fails=0, status=p.status)
+            elif p.ok:
                 ok_pages.append(p)
-                st.update(fails=0, last_ok=now, status=p.status)
+                st.update(fails=0, last_ok=now, status=p.status, fp=p.fingerprint)
             else:
                 failed.append(src["url"])
                 st.update(fails=st.get("fails", 0) + 1, status=p.status)
             src["fails"] = st["fails"]
-        raw = "".join(sorted(p.fingerprint for p in ok_pages))
+            src["last_ok"] = st.get("last_ok", "")
+        # 這次抓不到的頁用上次的指紋：來源暫時連不上，不該讓整間公司看起來「內容變了」而重抽
+        fps = [p.fingerprint for p in ok_pages] + [state.get(u, {}).get("fp", "") for u in failed]
+        raw = "".join(sorted(fps))
         content = hashlib.sha256(raw.encode()).hexdigest()
         combined = hashlib.sha256((PROMPT_VERSION + raw).encode()).hexdigest()
         # 截止日另外記一份：日期改了（延長、換年度）也要重新抽取
         dl = hashlib.sha256("".join(sorted(deadline_hash(p.full) for p in ok_pages)).encode()).hexdigest()
         # 舊資料要複製一份：直接共用的話，後面改狀態會連舊快照一起改，變更紀錄就比不出差別
         rec = {**s, "jobs": copy.deepcopy(prev.get("jobs", [])), "checked_at": now,
-               "extracted_at": prev.get("extracted_at", ""), "error": "",
+               "extracted_at": prev.get("extracted_at", ""), "error": "", "error_kind": "",
                "fingerprint": prev.get("fingerprint", ""), "prompt_version": prev.get("prompt_version", ""),
                "content_fp": prev.get("content_fp", ""),
                "deadline_fp": prev.get("deadline_fp", "") or (dl if ok_pages and not failed else "")}
         if not ok_pages and s["sources"]:
             rec["error"] = "所有網址都抓不到，沿用上次資料"
+            rec["error_kind"] = "fetch"
         elif ok_pages and (combined != rec["fingerprint"] or (not failed and dl != rec["deadline_fp"])):
             # 內容真的變了（或截止日變了）＝優先；只是抽取規則改版＝之後再補
             # 只有上次成功抽取時記下的 content_fp 可以比；舊資料沒有就當「只是規則改版」，不降級
@@ -266,12 +283,19 @@ def main() -> None:
             rec["_changed"] = changed
             todo.append((rec, ok_pages, failed, (combined, dl, content)))
             rec["error"] = "內容有變，還沒交給 Gemini" if api_key else "沒有 GEMINI_API_KEY，沒更新內容"
+            rec["error_kind"] = "ai"
         recs.append(rec)
 
     # 第二輪：把有變的公司打包交給 Gemini
     print(f"內容有變的公司：{len(todo)} 間", flush=True)
     # 內容真的變了的先做，只是規則改版的排後面（額度不夠時慢慢補，不會擋住新資料）
     todo.sort(key=lambda t: not t[0].get("_changed"))
+    # 頁面沒變、只是規則改版的公司：有上限，超過的排隊（沿用舊資料，不降級）
+    migrate = [t for t in todo if not t[0].get("_changed") and t[0]["prompt_version"]]
+    for rec, *_ in migrate[MIGRATE_MAX:]:
+        rec.update(error="抽取規則改版，排隊中，之後自動補", error_kind="queue")
+    later = {id(t[0]) for t in migrate[MIGRATE_MAX:]}
+    todo = [t for t in todo if id(t[0]) not in later]
     if api_key and todo:
         lookup = {rec["name"]: (rec, ok, failed, comb) for rec, ok, failed, comb in todo}
         queue = list(batches([(rec["name"], ok) for rec, ok, _, _ in todo]))
@@ -303,23 +327,26 @@ def main() -> None:
                 for name, _ in batch:
                     lookup[name][0]["error"] = f"Gemini 失敗：{type(e).__name__}"
                 if not retried:
-                    retry.append(batch)
+                    retry.extend(split(batch))
                 continue
             for name, _ in batch:
                 rec, _, failed, comb = lookup[name]
                 if name not in result:
-                    rec["error"] = "Gemini 漏掉這間，下次再試"
+                    rec["error"] = ("Gemini 回的資料格式不對，下次再試" if name in INVALID
+                                    else "Gemini 漏掉這間，下次再試")
                     continue
                 # 原本有職缺、這次模型卻說一筆都沒有：先留著，下次再確認一次才拿掉
                 had = [j for j in rec["jobs"] if j["source_url"] not in failed]
                 if had and not result[name] and empty_once.get(name) != comb[0]:
                     empty_once[name] = comb[0]
                     rec["error"] = "Gemini 這次說沒有職缺，下次再確認一次"
+                    rec["error_kind"] = "empty"
                     continue
                 empty_once.pop(name, None)
                 # 這次抓失敗的網址，沿用上次從那裡抽到的職缺
                 jobs = result[name] + [j for j in rec["jobs"] if j["source_url"] in failed]
-                rec.update(jobs=jobs, extracted_at=now, fingerprint=comb[0], error="", content_fp=comb[2])
+                rec.update(jobs=jobs, extracted_at=now, fingerprint=comb[0], error="", error_kind="",
+                           content_fp=comb[2])
                 rec["prompt_version"] = PROMPT_VERSION
                 if not failed:
                     rec["deadline_fp"] = comb[1]

@@ -131,12 +131,19 @@ ROBOTS: dict[str, RobotFileParser | None] = {}
 ROBOTS_BLOCKED = "robots.txt 不允許自動抓取"
 
 
-async def _robots_ok(client: httpx.AsyncClient, url: str) -> bool:
-    """照網站的 robots.txt。讀不到 robots.txt（404 等）就當作沒有限制。"""
+ROBOTS_UNREACHABLE = "robots.txt 暫時讀不到，這次先不抓"
+_NO_RULES, _UNREACHABLE = "none", "unreachable"
+
+
+async def _robots_ok(client: httpx.AsyncClient, url: str) -> bool | None:
+    """照網站的 robots.txt（RFC 9309）。
+
+    True＝可以抓；False＝不允許；None＝robots.txt 因伺服器或網路問題讀不到，這次先不抓。
+    404 等「沒有這個檔案」才當作沒有限制。
+    """
     u = urlparse(url)
     key = f"{u.scheme}://{u.netloc}"
     if key not in ROBOTS:
-        rp = None
         try:
             r = await client.get(key + "/robots.txt", timeout=15)
             if r.status_code == 200 and "text/html" not in r.headers.get("content-type", ""):
@@ -145,11 +152,17 @@ async def _robots_ok(client: httpx.AsyncClient, url: str) -> bool:
             elif r.status_code in (401, 403):
                 rp = RobotFileParser()
                 rp.disallow_all = True
+            elif r.status_code == 429 or r.status_code >= 500:
+                rp = _UNREACHABLE
+            else:
+                rp = _NO_RULES  # 404、410，或首頁導回 HTML：沒有 robots.txt
         except httpx.HTTPError:
-            rp = None
+            rp = _UNREACHABLE
         ROBOTS[key] = rp
     rp = ROBOTS[key]
-    return rp is None or rp.can_fetch("*", url)
+    if rp == _UNREACHABLE:
+        return None
+    return rp == _NO_RULES or rp.can_fetch("*", url)
 
 
 async def fetch_all(urls: list[str], force_browser: set[str]) -> dict[str, Page]:
@@ -166,8 +179,10 @@ async def fetch_all(urls: list[str], force_browser: set[str]) -> dict[str, Page]
         async def host_worker(us: list[str]):
             async with sem:
                 for u in us:
-                    if not await _robots_ok(client, u):
-                        results[u] = Page(url=u, status=ROBOTS_BLOCKED, method="robots")
+                    allowed = await _robots_ok(client, u)
+                    if not allowed:
+                        results[u] = Page(url=u, status=ROBOTS_BLOCKED if allowed is False else ROBOTS_UNREACHABLE,
+                                          method="robots")
                         blocked.add(u)
                         continue
                     if u not in force_browser:

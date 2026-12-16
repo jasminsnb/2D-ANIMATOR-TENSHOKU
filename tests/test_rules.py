@@ -196,6 +196,78 @@ def events_see_status_change_after_copy():
     assert _events(prev, new) == ["結束"]
 
 
+# ---- R3：robots.txt 讀不到就不抓、失敗包拆半、格式全錯不算「沒職缺」、摘錄要在同一頁 ----
+def _robots(status=200, body="", exc=None):
+    import asyncio
+    import httpx
+    import crawler
+    crawler.ROBOTS.clear()
+
+    def handler(req):
+        if exc:
+            raise exc("x", request=req)
+        return httpx.Response(status, text=body, headers={"content-type": "text/plain"})
+
+    async def go():
+        async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as c:
+            return await crawler._robots_ok(c, "https://a.jp/recruit/")
+    return asyncio.run(go())
+
+
+@case
+def robots_rules():
+    import httpx
+    assert _robots(200, "User-agent: *\nDisallow: /recruit/") is False
+    assert _robots(200, "User-agent: *\nDisallow: /x/") is True
+    assert _robots(404) is True
+    assert _robots(403) is False
+    assert _robots(503) is None
+    assert _robots(exc=httpx.ConnectTimeout) is None
+
+
+@case
+def split_batch():
+    from extractor import split
+    assert split([1, 2, 3, 4, 5, 6, 7, 8]) == [[1, 2, 3, 4], [5, 6, 7, 8]]
+    assert split([1]) == [[1]]
+
+
+def _fake_extract(jobs_json, pages):
+    import extractor
+    extractor.INVALID.clear()
+    orig = extractor._call
+    extractor._call = lambda body, key: {"candidates": [{"content": {"parts": [{"text": json.dumps(
+        {"studios": [{"studio": "X", "jobs": jobs_json}]}, ensure_ascii=False)}]}}]}
+    try:
+        return extractor.extract_batch([("X", pages)], "k"), extractor.INVALID
+    finally:
+        extractor._call = orig
+
+
+def _page(url, text):
+    from crawler import Page
+    return Page(url=url, ok=True, text=text, full=text)
+
+
+@case
+def invalid_jobs_are_not_empty():
+    out, bad = _fake_extract([{"role": "不存在的職種"}], [_page("u1", "動画募集")])
+    assert "X" not in out and "X" in bad, (out, bad)
+
+
+@case
+def quote_must_be_on_its_own_page():
+    import extractor
+    base = {"role": "動画", "status": "◯", "target": "中途", "contract": "契約社員", "pay_type": "固定月薪",
+            "source_quote": "動画マン募集中", "note": ""}
+    fields = set(extractor.Job.model_fields)
+    j = {k: v for k, v in base.items() if k in fields}
+    pages = [_page("u1", "動画マン募集中です"), _page("u2", "会社概要")]
+    out, _ = _fake_extract([{**j, "source_url": "u2"}, {**j, "source_url": "u1"}], pages)
+    got = {x["source_url"]: x["quote_verified"] for x in out.get("X", [])}
+    assert got == {"u2": False, "u1": True}, (got, out)
+
+
 if __name__ == "__main__":
     bad = 0
     for fn in CASES:
