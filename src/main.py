@@ -291,7 +291,9 @@ def main() -> None:
     # 內容真的變了的先做，只是規則改版的排後面（額度不夠時慢慢補，不會擋住新資料）
     todo.sort(key=lambda t: not t[0].get("_changed"))
     # 頁面沒變、只是規則改版的公司：有上限，超過的排隊（沿用舊資料，不降級）
-    migrate = [t for t in todo if not t[0].get("_changed") and t[0]["prompt_version"]]
+    # 最久沒成功抽取的先補（之前失敗的公司會排前面）
+    migrate = sorted((t for t in todo if not t[0].get("_changed") and t[0]["prompt_version"]),
+                     key=lambda t: t[0]["extracted_at"])
     for rec, *_ in migrate[MIGRATE_MAX:]:
         rec.update(error="抽取規則改版，排隊中，之後自動補", error_kind="queue")
     later = {id(t[0]) for t in migrate[MIGRATE_MAX:]}
