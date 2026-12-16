@@ -1,3 +1,24 @@
 {
- "events": []
+ "events": [
+  {
+   "at": "2026-12-17 08:39",
+   "studio": "CA Soa",
+   "role": "動画",
+   "key": "0733d5f6cf53",
+   "type": "新增",
+   "text": "新出現（新卒・既卒・正社員）",
+   "source_url": "https://ca-animation-recruit.jp/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-17 08:39",
+   "studio": "Studio五組",
+   "role": "動画",
+   "key": "4321907b6123",
+   "type": "待確認",
+   "text": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-16）",
+   "source_url": "https://www.gokumi.co.jp/animation",
+   "source_kind": "官網"
+  }
+ ]
 }
