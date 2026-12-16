@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 import discover  # noqa: E402
 import main  # noqa: E402
 from extractor import closure_notice  # noqa: E402
-from rules import deadlines, expired, model_deadline_passed, outside_tokyo, unique_keys  # noqa: E402
+from rules import deadlines, expired, model_deadline_passed, outside_tokyo, skip_reason, unique_keys  # noqa: E402
 
 TODAY = date(2026, 12, 16)
 JOB = {"role": "動画", "target": "中途", "status": "◯", "deadline": "", "location": ""}
@@ -290,6 +290,18 @@ def relay_page_freshness():
         assert p.ok and "動画マン募集" in p.full, p
         assert not main.relay_page("u", {"file": "pages/a.html", "fetched_at": old}, "").ok
         assert not main.relay_page("u", {}, "").ok
+
+
+# ---- 送 AI 前的關鍵字過濾 ----
+@case
+def prefilter_keywords():
+    assert skip_reason("制作進行 募集中 中途採用") == "頁面沒提到作画職"
+    assert skip_reason("2027年3月卒業見込みの方 新卒採用 動画マン") == "頁面只有新卒招募"
+    assert skip_reason("新卒採用・既卒可 動画マン") == ""
+    assert skip_reason("動画マン 中途採用 契約社員") == ""
+    assert skip_reason("アニメーター募集（経験者）") == ""
+    assert skip_reason("動画編集スタッフ募集") == "頁面沒提到作画職"
+    assert skip_reason("会社概要", has_attachment=True) == ""
 
 
 if __name__ == "__main__":

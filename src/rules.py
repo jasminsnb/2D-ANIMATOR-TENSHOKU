@@ -113,3 +113,21 @@ def unique_keys(jobs: list[dict]) -> None:
         seen[j["key"]] = n
         if n > 1:
             j["key"] = f"{j['key']}-{n}"
+
+
+# 送 Gemini 前的關鍵字過濾：沒提到作画職、或只寫新卒的頁不送（省免費額度）
+ART_WORD = re.compile(r"作画|作畫|動画(?!編集|制作|撮影|配信|クリエイター)|原画|二原|作監|作画監督|動検|動画検査|動画チェック|"
+                      r"アニメーター|douga|genga|animator|sakuga", re.I)
+MID_WORD = re.compile(r"中途|キャリア|経験者|既卒|第二新卒|契約社員|業務委託|通年|随時")
+SHIN_WORD = re.compile(r"新卒|卒業見込|卒業予定|\d{2,4}年[3３]月卒")
+
+
+def skip_reason(text: str, has_attachment: bool = False) -> str:
+    """回傳不送 AI 的理由；空字串＝要送。有 PDF／圖片的頁文字不完整，一律送。"""
+    if has_attachment:
+        return ""
+    if not ART_WORD.search(text):
+        return "頁面沒提到作画職"
+    if SHIN_WORD.search(text) and not MID_WORD.search(text):
+        return "頁面只有新卒招募"
+    return ""

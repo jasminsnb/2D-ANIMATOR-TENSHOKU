@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from crawler import fetch_all  # noqa: E402
 from crawler import Page  # noqa: E402
 from extractor import INVALID, MODEL, PROMPT_VERSION, QuotaExceeded, batches, closure_notice, extract_batch, split  # noqa: E402
-from rules import deadline_hash, expired, model_deadline_passed, outside_tokyo, unique_keys  # noqa: E402
+from rules import deadline_hash, expired, model_deadline_passed, outside_tokyo, skip_reason, unique_keys  # noqa: E402
 import discover  # noqa: E402
 import re  # noqa: E402
 import time  # noqa: E402
@@ -28,7 +28,7 @@ import time  # noqa: E402
 MANUAL_HOSTS = re.compile(r"(^|\.)doda\.jp$")
 MANUAL_NOTE = "這個網站的條款限制轉載，不讀取"
 # 只是抽取規則改版（頁面沒變）的公司，每次最多重抽幾間，其餘慢慢補
-MIGRATE_MAX = int(os.environ.get("MIGRATE_MAX", "16"))
+MIGRATE_MAX = int(os.environ.get("MIGRATE_MAX", "40"))
 
 JST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
@@ -318,18 +318,38 @@ def main() -> None:
                     print("  變了", s["name"], p.url, flush=True)
             elif st.get("ex_pv") != PROMPT_VERSION:
                 dirty.append(p)          # 頁面沒變，只是規則改版（或還沒有頁面級紀錄）
+        # 關鍵字過濾：沒提到作画職、或只有新卒的頁不送 AI，直接記成已讀（這頁沒有要列的職缺）
+        skipped = {}
+        for p in dirty:
+            why = skip_reason(p.full or p.text, bool(p.pdf or p.images))
+            if why:
+                skipped[p.url] = why
+                state[p.url].update(ex_fp=p.fingerprint, ex_dl=deadline_hash(p.full), ex_pv=PROMPT_VERSION, skip=why)
+            else:
+                state[p.url].pop("skip", None)
+        dirty = [p for p in dirty if p.url not in skipped]
+        ok_send = [p for p in ok_pages if p.url not in skipped and not state[p.url].get("skip")]
         # 舊資料要複製一份：直接共用的話，後面改狀態會連舊快照一起改，變更紀錄就比不出差別
         rec = {**s, "jobs": copy.deepcopy(prev.get("jobs", [])), "checked_at": now,
                "extracted_at": prev.get("extracted_at", ""), "error": "", "error_kind": "",
                "prompt_version": prev.get("prompt_version", "")}
         rec["_changed_urls"] = changed
+        if skipped:
+            # 原本從這些頁抽到的職缺拿掉；內容真的變了才記「消失」，只是規則改版就當基準
+            rec["jobs"] = [j for j in rec["jobs"] if j["source_url"] not in skipped]
+            rec["_reread"] = {u for u in skipped if u in changed}
+            rec["_migrated"] = {u for u in skipped if u not in changed}
+            if os.environ.get("DEBUG_DIRTY"):
+                print("  不送", s["name"], skipped, flush=True)
+        if ok_pages and all(state[p.url].get("ex_pv") == PROMPT_VERSION for p in ok_pages):
+            rec["prompt_version"] = PROMPT_VERSION
         if not ok_pages and s["sources"]:
             rec["error"] = "所有網址都抓不到，沿用上次資料"
             rec["error_kind"] = "fetch"
         elif dirty:
             # 公司的主招募頁（試算表那幾列）有動，就整間重讀：首頁的「全部募集終了」會影響子頁的職缺
             top = {src["url"] for src in s["sources"] if not src.get("discovered")}
-            send = ok_pages if any(p.url in top for p in dirty) else dirty
+            send = ok_send if any(p.url in top for p in dirty) else dirty
             rec["_changed"] = bool(changed)
             todo.append((rec, send))
             rec["error"] = "內容有變，還沒交給 Gemini" if api_key else "沒有 GEMINI_API_KEY，沒更新內容"
@@ -397,8 +417,8 @@ def main() -> None:
                 # 這次沒重讀的頁（沒變、或抓不到），沿用上次從那裡抽到的職缺
                 rec["jobs"] = result[name] + [j for j in rec["jobs"] if j["source_url"] not in sent_urls]
                 rec.update(extracted_at=now, error="", error_kind="")
-                rec["_reread"] = sent_urls
-                rec["_migrated"] = {u for u in sent_urls if state[u].get("ex_pv") != PROMPT_VERSION}
+                rec["_reread"] = rec.get("_reread", set()) | sent_urls
+                rec["_migrated"] = rec.get("_migrated", set()) | {u for u in sent_urls if state[u].get("ex_pv") != PROMPT_VERSION}
                 for p in sent:
                     state[p.url].update(ex_fp=p.fingerprint, ex_dl=deadline_hash(p.full), ex_pv=PROMPT_VERSION)
                 if all(state[p.url].get("ex_pv") == PROMPT_VERSION for p in pages_of(rec, pages)):
