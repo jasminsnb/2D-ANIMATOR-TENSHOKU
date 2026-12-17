@@ -54,6 +54,12 @@ def load_sheet() -> list[dict]:
     return rows
 
 
+def sheet_fp(rows: list[dict]) -> str:
+    """公司名單內容的指紋：每小時檢查用，名單有改才跑完整流程。"""
+    return hashlib.sha256(json.dumps(sorted(json.dumps(r, sort_keys=True, ensure_ascii=False) for r in rows),
+                                     ensure_ascii=False).encode()).hexdigest()
+
+
 def group(rows: list[dict]) -> list[dict]:
     studios: dict[str, dict] = {}
     for r in rows:
@@ -250,7 +256,8 @@ def main() -> None:
         print("::warning::沒有讀到 GEMINI_API_KEY，這次只抓網頁、不更新職缺內容。"
               "請確認 repo 的 Settings → Secrets and variables → Actions → Repository secrets 有這個名字。")
     now = datetime.now(JST).strftime("%Y-%m-%d %H:%M")
-    studios = group(load_sheet())
+    sheet_rows = load_sheet()
+    studios = group(sheet_rows)
     # 條款限制轉載的求人網站（doda）不讀也不顯示，改以官網為準（官網會連過去）
     for st_ in studios:
         st_["sources"] = [src for src in st_["sources"] if not MANUAL_HOSTS.search(urlparse(src["url"]).netloc.lower())]
@@ -259,6 +266,7 @@ def main() -> None:
     if len(studios) < len(old) * 0.5:
         sys.exit(f"公司名單只剩 {len(studios)} 間（上次 {len(old)} 間），少太多了。這次不更新，網站保留上一版。")
     empty_once = state.setdefault("_empty_once", {})
+    state["_sheet_fp"] = sheet_fp(sheet_rows)
 
     sheet_urls = [src["url"] for s in studios for src in s["sources"]]
     force = {src["url"] for s in studios for src in s["sources"] if src["browser"]}

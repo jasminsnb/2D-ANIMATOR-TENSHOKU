@@ -2,7 +2,8 @@ name: 更新職缺
 
 on:
   schedule:
-    - cron: "17 9 * * *"  # 每天 18:17（日本時間；Gemini 免費額度在美西午夜重置之後）
+    - cron: "17 9 * * *"  # 每天 18:17 完整檢查（日本時間；Gemini 免費額度在美西午夜重置之後）
+    - cron: "47 * * * *"  # 每小時看一次公司名單，有新增或修改才跑
   workflow_dispatch:           # 也可以在 Actions 頁面手動按「Run workflow」
 
 permissions:
@@ -23,14 +24,22 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m playwright install --with-deps chromium
+      - name: 公司名單有沒有變（每小時那次才看）
+        id: sheet
+        run: |
+          if [ "${{ github.event.schedule }}" = "47 * * * *" ]; then python src/sheet_changed.py; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.sheet.outputs.changed == 'true'
+        run: python -m playwright install --with-deps chromium
       - name: 回歸測試（規則改壞了就不更新網站）
+        if: steps.sheet.outputs.changed == 'true'
         run: python tests/test_rules.py
       - name: 抓招募頁並更新資料
+        if: steps.sheet.outputs.changed == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python src/main.py
       - name: 提交資料
+        if: steps.sheet.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
