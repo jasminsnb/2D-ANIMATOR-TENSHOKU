@@ -352,7 +352,7 @@ def main() -> None:
             send = ok_send if any(p.url in top for p in dirty) else dirty
             rec["_changed"] = bool(changed)
             todo.append((rec, send))
-            rec["error"] = "內容有變，還沒交給 Gemini" if api_key else "沒有 GEMINI_API_KEY，沒更新內容"
+            rec["error"] = "內容有變，還沒重新整理" if api_key else "沒有 GEMINI_API_KEY，沒更新內容"
             rec["error_kind"] = "ai"
         recs.append(rec)
 
@@ -388,21 +388,21 @@ def main() -> None:
             except QuotaExceeded:
                 print("  Gemini 今天的額度用完，剩下的下次處理", flush=True)
                 for rec, _ in todo:
-                    if rec["error"] == "內容有變，還沒交給 Gemini":
-                        rec["error"] = "Gemini 今天的額度用完，下次執行再處理"
+                    if rec["error"] == "內容有變，還沒重新整理":
+                        rec["error"] = "今天的讀取次數用完，下次執行再處理"
                 break
             except Exception as e:  # noqa: BLE001
                 print(f"  失敗 {type(e).__name__}：{e}；{names}", file=sys.stderr, flush=True)
                 for name, _ in batch:
-                    lookup[name][0]["error"] = f"Gemini 失敗：{type(e).__name__}"
+                    lookup[name][0]["error"] = f"讀取失敗：{type(e).__name__}"
                 if not retried:
                     retry.extend(split(batch))
                 continue
             for name, _ in batch:
                 rec, sent = lookup[name]
                 if name not in result:
-                    rec["error"] = ("Gemini 回的資料格式不對，下次再試" if name in INVALID
-                                    else "Gemini 漏掉這間，下次再試")
+                    rec["error"] = ("讀到的資料格式不對，下次再試" if name in INVALID
+                                    else "這次漏掉這間，下次再試")
                     continue
                 sent_urls = {p.url for p in sent}
                 sig = hashlib.sha256("".join(sorted(p.fingerprint for p in sent)).encode()).hexdigest()
@@ -410,7 +410,7 @@ def main() -> None:
                 had = [j for j in rec["jobs"] if j["source_url"] in sent_urls]
                 if had and not result[name] and empty_once.get(name) != sig:
                     empty_once[name] = sig
-                    rec["error"] = "Gemini 這次說沒有職缺，下次再確認一次"
+                    rec["error"] = "這次沒讀到職缺，下次再確認一次"
                     rec["error_kind"] = "empty"
                     continue
                 empty_once.pop(name, None)
@@ -448,7 +448,7 @@ def main() -> None:
                 # 頁面改過了，但這次 AI 沒讀成功：不能說「確認過還在招」
                 if status == "◯":
                     seen = j.get("last_verified") or rec.get("extracted_at") or "不明"
-                    status, reason = "△", f"頁面有更新，AI 還沒重新讀（上次確認 {seen[:10]}）"
+                    status, reason = "△", f"頁面有更新，還沒重新整理（上次確認 {seen[:10]}）"
             elif page and page.ok:
                 j["last_verified"] = now
                 notice = closure_notice(j, page.full)

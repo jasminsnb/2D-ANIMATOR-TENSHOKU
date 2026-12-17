@@ -2199,7 +2199,7 @@
    ],
    "checked_at": "2026-12-17 08:39",
    "extracted_at": "2026-12-16 00:11",
-   "error": "Gemini 這次說沒有職缺，下次再確認一次",
+   "error": "這次沒讀到職缺，下次再確認一次",
    "error_kind": "empty",
    "prompt_version": ""
   },
@@ -2296,7 +2296,7 @@
    ],
    "checked_at": "2026-12-17 08:39",
    "extracted_at": "2026-12-16 00:11",
-   "error": "Gemini 這次說沒有職缺，下次再確認一次",
+   "error": "這次沒讀到職缺，下次再確認一次",
    "error_kind": "empty",
    "prompt_version": ""
   },
@@ -3219,7 +3219,7 @@
    ],
    "checked_at": "2026-12-17 08:39",
    "extracted_at": "2026-12-14 10:50",
-   "error": "Gemini 這次說沒有職缺，下次再確認一次",
+   "error": "這次沒讀到職缺，下次再確認一次",
    "error_kind": "empty",
    "prompt_version": ""
   },
@@ -4390,7 +4390,7 @@
    ],
    "checked_at": "2026-12-17 08:39",
    "extracted_at": "2026-12-15 23:11",
-   "error": "Gemini 這次說沒有職缺，下次再確認一次",
+   "error": "這次沒讀到職缺，下次再確認一次",
    "error_kind": "empty",
    "prompt_version": ""
   },

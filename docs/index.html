@@ -60,7 +60,7 @@
 <body>
 <header>
   <h1>東京 2D 動畫公司 作画職缺一覽</h1>
-  <div class="sub">動画・動検・二原/LO・原画・作監的公開招募。每天自動檢查各公司招募頁（也會自己找招募頁裡的作画職子頁），用 AI 摘要條件；截止日過了、或來源連不上時由程式自動改狀態。點一列可看原文摘錄與來源。<br>
+  <div class="sub">動画・動検・二原/LO・原画・作監的公開招募。每天自動檢查各公司招募頁（也會自己找招募頁裡的作画職子頁），整理出條件；截止日過了、或來源連不上時由程式自動改狀態。點一列可看原文摘錄與來源。<br>
   最後更新：<span id="updated">—</span></div>
 </header>
 <main>
@@ -189,7 +189,7 @@ function render(){
     h+=`<tr class="job status-${j.status}" data-k="${k}">
       <td><a href="${esc(j.source_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(j.studio)}</a>
         ${isNew?'<span class="tag new">新</span>':""}
-        ${j.quote_verified?"":'<span class="tag warn" title="AI 摘錄的原文在頁面上找不到，請自行確認">未驗證</span>'}</td>
+        ${j.quote_verified?"":'<span class="tag warn" title="摘錄的原文在頁面上找不到，請自行確認">未驗證</span>'}</td>
       <td>${esc(j.role)}</td><td>${esc(j.status)}</td><td class="hide-sm">${esc(j.target)}${j.age_limit?`（≤${j.age_limit}歲）`:""}</td>
       <td>${esc(j.contract)}<br><span class="sub">${esc(j.pay_type)}</span></td>
       <td class="num">${j.monthly_min_man!=null?(Math.round(j.monthly_min_man*10)/10)+" 萬":"—"}</td>
