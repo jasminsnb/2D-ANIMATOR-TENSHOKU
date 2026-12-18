@@ -69,6 +69,66 @@
    "text": "頁面上已經找不到這個職缺",
    "source_url": "https://ca-animation-recruit.jp/",
    "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-19 00:46",
+   "studio": "CA Soa",
+   "role": "動画",
+   "key": "0733d5f6cf53",
+   "type": "新增",
+   "text": "新出現（新卒・既卒・正社員）",
+   "source_url": "https://ca-animation-recruit.jp/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-19 00:46",
+   "studio": "CA Soa",
+   "role": "動検",
+   "key": "fb25604709dc",
+   "type": "條件變更",
+   "text": "契約 正社員 → 正社員／契約社員；計酬 固定月薪＋固定残業 → 不明",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_08",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-19 00:46",
+   "studio": "CA Soa",
+   "role": "原画",
+   "key": "e0b2be8675e5",
+   "type": "條件變更",
+   "text": "契約 正社員 → 正社員／契約社員；計酬 固定月薪＋固定残業 → 不明",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-19 00:46",
+   "studio": "CA Soa",
+   "role": "作監",
+   "key": "646fedd04418",
+   "type": "條件變更",
+   "text": "契約 正社員 → 正社員／契約社員；計酬 固定月薪＋固定残業 → 不明",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-19 00:46",
+   "studio": "CA Soa",
+   "role": "動検",
+   "key": "35c88d07e3a0",
+   "type": "消失",
+   "text": "頁面上已經找不到這個職缺",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-19 00:46",
+   "studio": "亜細亜堂",
+   "role": "動画",
+   "key": "48ce2f760abb",
+   "type": "新增",
+   "text": "新出現（新卒・契約社員）",
+   "source_url": "https://ajiado.co.jp/recruit/job/UaGgAfjG",
+   "source_kind": "官網"
   }
  ]
 }
