@@ -328,8 +328,14 @@ def main() -> None:
                 dirty.append(p)          # 頁面沒變，只是規則改版（或還沒有頁面級紀錄）
         # 關鍵字過濾：沒提到作画職、或只有新卒的頁不送 AI，直接記成已讀（這頁沒有要列的職缺）
         skipped = {}
+        had_jobs = {j.get("source_url") for j in prev.get("jobs", [])}
         for p in dirty:
             why = skip_reason(p.full or p.text, bool(p.pdf or p.images))
+            # 上次這頁還有職缺，這次卻突然沒有關鍵字：多半是網站暫時給了別的內容（12-18 Yostar），
+            # 不能直接當職缺消失，照樣交給 AI 讀一次
+            if why and p.url in had_jobs:
+                print(f"  {s['name']}：上次有職缺的頁這次{why}，照樣送 AI 確認", flush=True)
+                why = ""
             if why:
                 skipped[p.url] = why
                 state[p.url].update(ex_fp=p.fingerprint, ex_dl=deadline_hash(p.full), ex_pv=PROMPT_VERSION, skip=why)
