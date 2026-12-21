@@ -179,6 +179,146 @@
    "text": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-19）",
    "source_url": "https://elephant-animation.com/%E5%86%8D%E6%9C%89%E5%8A%B9%E5%8C%96/",
    "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "Studio Kurm",
+   "role": "動画",
+   "key": "029e6db7cd8c",
+   "type": "新增",
+   "text": "新出現（新卒・既卒・正社員）",
+   "source_url": "https://ca-animation-recruit.jp/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "Studio Kurm",
+   "role": "動画",
+   "key": "2827ef027b5a",
+   "type": "條件變更",
+   "text": "契約 契約社員 → 正社員／契約社員；計酬 固定月薪＋固定残業 → 不明",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_08",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "Studio Kurm",
+   "role": "動画",
+   "key": "0d151a691e69",
+   "type": "新增",
+   "text": "新出現（中途・正社員／契約社員）",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "Studio Kurm",
+   "role": "原画",
+   "key": "3a1149e5ee5b",
+   "type": "新增",
+   "text": "新出現（中途・正社員／契約社員）",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "Studio Kurm",
+   "role": "動画",
+   "key": "70cd0722ca89",
+   "type": "消失",
+   "text": "頁面上已經找不到這個職缺",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "Studio Kurm",
+   "role": "原画",
+   "key": "1182bc7c03fd",
+   "type": "消失",
+   "text": "頁面上已經找不到這個職缺",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "CA Soa",
+   "role": "動画",
+   "key": "0733d5f6cf53",
+   "type": "新增",
+   "text": "新出現（新卒・既卒・正社員）",
+   "source_url": "https://ca-animation-recruit.jp/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "CA Soa",
+   "role": "動検",
+   "key": "fb25604709dc",
+   "type": "條件變更",
+   "text": "計酬 固定月薪＋固定残業 → 不明",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_08",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "CA Soa",
+   "role": "原画",
+   "key": "e0b2be8675e5",
+   "type": "條件變更",
+   "text": "計酬 固定月薪＋固定残業 → 不明",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "CA Soa",
+   "role": "作監",
+   "key": "646fedd04418",
+   "type": "條件變更",
+   "text": "計酬 固定月薪＋固定残業 → 不明",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "CA Soa",
+   "role": "動検",
+   "key": "35c88d07e3a0",
+   "type": "新增",
+   "text": "新出現（中途・正社員／契約社員）",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "CygamesPictures",
+   "role": "原画",
+   "key": "01813eed5453",
+   "type": "條件變更",
+   "text": "契約 契約社員 → 正社員／契約社員",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/31290003",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "CygamesPictures",
+   "role": "作監",
+   "key": "2ebf2e9fcf42",
+   "type": "條件變更",
+   "text": "契約 契約社員 → 正社員／契約社員",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/31290003",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-22 03:57",
+   "studio": "CygamesPictures",
+   "role": "動検",
+   "key": "d748d94de321",
+   "type": "條件變更",
+   "text": "契約 契約社員 → 正社員／契約社員",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/31290003",
+   "source_kind": "求人網站"
   }
  ]
 }
