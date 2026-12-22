@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 03:57",
+ "updated": "2026-12-23 01:48",
  "studios": [
   {
    "name": "Yostar Pictures",
@@ -21,7 +21,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -45,7 +45,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "試用期6個月條件不變；將來可轉正",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "2120bf02d1e9",
      "source_kind": "官網",
@@ -71,7 +71,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "專案制或長期委託；試用期6個月",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "db6a6e6b3b15",
      "source_kind": "官網",
@@ -79,7 +79,7 @@
      "exp_years": null
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -104,7 +104,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://actas-inc.co.jp/recruit/%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e4%b8%ad%e9%80%94%e6%8e%a1%e7%94%a8%ef%bc%89/",
@@ -118,7 +118,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%e3%80%91/",
@@ -132,7 +132,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e5%a5%91%e7%b4%84%e7%a4%be%e5%93%a1%ef%bc%89/",
@@ -146,7 +146,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -170,7 +170,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "正社員有試用期；契約社員期6個月",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "039369626678",
      "source_kind": "官網",
@@ -196,7 +196,7 @@
      "quote_verified": true,
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "53821e508bb6",
      "source_kind": "官網",
@@ -222,7 +222,7 @@
      "quote_verified": true,
      "status_raw": "✕",
      "note_raw": "募集已結束",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "7a8b5355492f",
      "source_kind": "官網",
@@ -230,7 +230,7 @@
      "exp_years": 0
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -253,7 +253,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -278,7 +278,7 @@
      "status_raw": "◯",
      "note_raw": "試用期間あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "9742fad62471",
      "source_kind": "官網",
@@ -304,7 +304,7 @@
      "status_raw": "◯",
      "note_raw": "試用期間あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "068d52ab32fb",
      "source_kind": "官網",
@@ -330,7 +330,7 @@
      "status_raw": "◯",
      "note_raw": "試用期間あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "7578ddc84eba",
      "source_kind": "官網",
@@ -356,14 +356,14 @@
      "status_raw": "◯",
      "note_raw": "試用期間あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "6f4c6c9717d7",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -388,18 +388,18 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://en-gage.net/lay-duce/work_6515871/",
      "kind": "求人網站",
      "target_hint": "不分",
      "browser": false,
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     },
     {
@@ -407,11 +407,11 @@
      "kind": "求人網站",
      "target_hint": "不分",
      "browser": false,
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     },
     {
@@ -426,7 +426,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://en-gage.net/lay-duce/work_1512894/?via_recruit_page=1",
@@ -435,11 +435,11 @@
      "browser": false,
      "discovered": true,
      "from": "https://en-gage.net/lay-duce/",
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     },
     {
@@ -449,11 +449,11 @@
      "browser": false,
      "discovered": true,
      "from": "https://en-gage.net/lay-duce/",
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
@@ -461,7 +461,7 @@
    "jobs": [
     {
      "role": "動画",
-     "status": "◯",
+     "status": "△",
      "target": "新卒・既卒",
      "age_limit": null,
      "contract": "契約社員",
@@ -470,7 +470,7 @@
      "fixed_overtime_hours": 8.0,
      "promotion_training": "數月一次考原畫",
      "experience": "未經驗可、學歷職歷不問",
-     "note": "試用期6個月條件相同；有正社員登用",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）｜試用期6個月條件相同；有正社員登用",
      "deadline": null,
      "location": "新中野作画部動画分室 東京都中野区中央5-2-1 第3ナカノビル6階",
      "source_url": "https://en-gage.net/lay-duce/work_6515871/",
@@ -487,7 +487,7 @@
     },
     {
      "role": "原画",
-     "status": "◯",
+     "status": "△",
      "target": "中途",
      "age_limit": null,
      "contract": "契約社員",
@@ -496,7 +496,7 @@
      "fixed_overtime_hours": 8.0,
      "promotion_training": "",
      "experience": "動畫原畫或作監實務經驗",
-     "note": "試用期6個月；固定殘業8~42h；正社員登用",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）｜試用期6個月；固定殘業8~42h；正社員登用",
      "deadline": null,
      "location": "東京都中野区中央1-13-8 大橋セントラルビル6F",
      "source_url": "https://en-gage.net/lay-duce/work_1512894/?via_recruit_page=1",
@@ -513,7 +513,7 @@
     },
     {
      "role": "二原・LO",
-     "status": "◯",
+     "status": "△",
      "target": "中途",
      "age_limit": null,
      "contract": "業務委託",
@@ -522,7 +522,7 @@
      "fixed_overtime_hours": null,
      "promotion_training": "",
      "experience": "動畫師實務經驗",
-     "note": "拘束或單價制；可轉正；完全在宅",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）｜拘束或單價制；可轉正；完全在宅",
      "deadline": null,
      "location": "フルリモート（完全在宅）",
      "source_url": "https://en-gage.net/lay-duce/work_5285864/?via_recruit_page=1",
@@ -538,7 +538,7 @@
      "exp_years": null
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -563,7 +563,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -587,7 +587,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "2～3か月後に正社員登用面談あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1b2b4388e7a8",
      "source_kind": "官網",
@@ -595,7 +595,7 @@
      "exp_years": 0
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -620,7 +620,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://davidproduction.jp/recruit/job/?id=5",
@@ -634,7 +634,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://davidproduction.jp/recruit/job/?id=6",
@@ -648,7 +648,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://davidproduction.jp/recruit/job/?id=13",
@@ -662,7 +662,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -686,7 +686,7 @@
      "quote_verified": false,
      "status_raw": "◯",
      "note_raw": "試用期間90日、毎月20日締切定員次第終了",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "f1e1205b9ce5",
      "source_kind": "官網",
@@ -712,7 +712,7 @@
      "quote_verified": false,
      "status_raw": "◯",
      "note_raw": "試用期間90日、毎月20日締切定員次第終了",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "f6d87362e27f",
      "source_kind": "官網",
@@ -738,7 +738,7 @@
      "quote_verified": false,
      "status_raw": "◯",
      "note_raw": "試用期間90日、毎月20日締切定員次第終了",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "be53a0a5d981",
      "source_kind": "官網",
@@ -746,7 +746,7 @@
      "exp_years": 0
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -771,7 +771,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://hibari-group.jp/recruit/",
@@ -785,12 +785,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -815,7 +815,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -839,7 +839,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、フレックス制",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "大阪スタジオ 大阪府大阪市北区",
      "key": "6c9531184f7a",
      "source_kind": "官網",
@@ -865,7 +865,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、フレックス制",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "52b14a933008",
      "source_kind": "官網",
@@ -891,7 +891,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "試用期間6ヶ月、フレックス制",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "2f6f3a8181ba",
      "source_kind": "官網",
@@ -899,7 +899,7 @@
      "exp_years": 2
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -924,7 +924,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -948,7 +948,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "専門業務型裁量労働制、試用期間6ヶ月、正社員登用あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1c78c220c941",
      "source_kind": "官網",
@@ -974,7 +974,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "専門業務型裁量労働制、試用期間6ヶ月、正社員登用あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "4f2c58983375",
      "source_kind": "官網",
@@ -1000,7 +1000,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "専門業務型裁量労働制、試用期間6ヶ月、正社員登用あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "7e6e53b480a4",
      "source_kind": "官網",
@@ -1026,7 +1026,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "専門業務型裁量労働制、試用期間6ヶ月、正社員登用あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "187566b05c46",
      "source_kind": "官網",
@@ -1034,7 +1034,7 @@
      "exp_years": null
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -1059,7 +1059,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://hrmos.co/pages/twinengine/jobs/03_01_02_02",
@@ -1071,7 +1071,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -1095,7 +1095,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "専門業務型裁量労働制、試用期間6ヶ月、正社員登用あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "99bc1b036f3f",
      "source_kind": "求人網站",
@@ -1121,7 +1121,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "専門業務型裁量労働制、試用期間6ヶ月、正社員登用あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "e7d65c8ac05f",
      "source_kind": "求人網站",
@@ -1147,7 +1147,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "専門業務型裁量労働制、試用期間6ヶ月、正社員登用あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "ba2bc5a6978d",
      "source_kind": "求人網站",
@@ -1173,7 +1173,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "専門業務型裁量労働制、試用期間6ヶ月、正社員登用あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "f8c94e463dea",
      "source_kind": "求人網站",
@@ -1181,7 +1181,7 @@
      "exp_years": null
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -1206,7 +1206,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -1230,7 +1230,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "フレックスタイム制、正社員登用あり",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "0aaeb957daea",
      "source_kind": "官網",
@@ -1238,7 +1238,7 @@
      "exp_years": null
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -1261,11 +1261,37 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
    "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員／契約社員",
+     "pay_type": "固定月薪＋固定残業",
+     "monthly_min_man": 29.2,
+     "fixed_overtime_hours": 45.0,
+     "promotion_training": "",
+     "experience": "デッサン力、アナトミー等",
+     "note": "試用期間3ヶ月",
+     "deadline": null,
+     "location": "事業所所在地と同じ",
+     "source_url": "https://e-h-pro.co.jp/recruit/",
+     "source_quote": "月給292,000円～（経験・能力により考慮） ※みなし残業手当（時間外労働の有無に関わらず45時間分の時間外手当）含む",
+     "quote_verified": true,
+     "status_raw": "◯",
+     "note_raw": "試用期間3ヶ月",
+     "exp_years": null,
+     "last_verified": "2026-12-23 01:48",
+     "away": "",
+     "key": "b0f6fdc43350",
+     "source_kind": "官網",
+     "first_seen": "2026-12-13 21:03"
+    },
     {
      "role": "動画",
      "status": "◯",
@@ -1276,17 +1302,17 @@
      "monthly_min_man": 29.2,
      "fixed_overtime_hours": 45.0,
      "promotion_training": "",
-     "experience": "デッサン力、人体構造、パース知識",
-     "note": "試用期間3ヶ月、正社員登用あり",
+     "experience": "デッサン力、アナトミー等",
+     "note": "試用期間3ヶ月",
      "deadline": null,
-     "location": "",
+     "location": "事業所所在地と同じ",
      "source_url": "https://e-h-pro.co.jp/recruit/",
-     "source_quote": "月給292,000円～（経験・能力により考慮）",
+     "source_quote": "月給292,000円～（経験・能力により考慮） ※みなし残業手当（時間外労働の有無に関わらず45時間分の時間外手当）含む",
      "quote_verified": true,
      "status_raw": "◯",
-     "note_raw": "試用期間3ヶ月、正社員登用あり",
+     "note_raw": "試用期間3ヶ月",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "4e47a89ae016",
      "source_kind": "官網",
@@ -1302,51 +1328,25 @@
      "monthly_min_man": 29.2,
      "fixed_overtime_hours": 45.0,
      "promotion_training": "",
-     "experience": "デッサン力、人体構造、パース知識",
-     "note": "試用期間3ヶ月、正社員登用あり",
+     "experience": "デッサン力、アナトミー等",
+     "note": "試用期間3ヶ月",
      "deadline": null,
-     "location": "",
+     "location": "事業所所在地と同じ",
      "source_url": "https://e-h-pro.co.jp/recruit/",
-     "source_quote": "月給292,000円～（経験・能力により考慮）",
+     "source_quote": "月給292,000円～（経験・能力により考慮） ※みなし残業手当（時間外労働の有無に関わらず45時間分の時間外手当）含む",
      "quote_verified": true,
      "status_raw": "◯",
-     "note_raw": "試用期間3ヶ月、正社員登用あり",
+     "note_raw": "試用期間3ヶ月",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "acf0b6afee93",
      "source_kind": "官網",
      "first_seen": "2026-12-13 21:03"
-    },
-    {
-     "role": "原画",
-     "status": "◯",
-     "target": "中途",
-     "age_limit": null,
-     "contract": "正社員／契約社員",
-     "pay_type": "固定月薪＋固定残業",
-     "monthly_min_man": 29.2,
-     "fixed_overtime_hours": 45.0,
-     "promotion_training": "",
-     "experience": "デッサン力、人体構造、パース知識",
-     "note": "試用期間3ヶ月、正社員登用あり",
-     "deadline": null,
-     "location": "",
-     "source_url": "https://e-h-pro.co.jp/recruit/",
-     "source_quote": "月給292,000円～（経験・能力により考慮）",
-     "quote_verified": true,
-     "status_raw": "◯",
-     "note_raw": "試用期間3ヶ月、正社員登用あり",
-     "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
-     "away": "",
-     "key": "b0f6fdc43350",
-     "source_kind": "官網",
-     "first_seen": "2026-12-13 21:03"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
-   "extracted_at": "2026-12-19 00:46",
+   "checked_at": "2026-12-23 01:48",
+   "extracted_at": "2026-12-23 01:48",
    "error": "",
    "error_kind": "",
    "prompt_version": "5"
@@ -1370,18 +1370,18 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://en-gage.net/kinemacitrus_jobs/work_3182389",
      "kind": "求人網站",
      "target_hint": "不分",
      "browser": false,
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     },
     {
@@ -1394,7 +1394,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -1419,7 +1419,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束。正社員登用あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "a8d5b9c276a0",
      "source_kind": "官網",
@@ -1427,7 +1427,7 @@
     },
     {
      "role": "動画",
-     "status": "◯",
+     "status": "△",
      "target": "中途",
      "age_limit": null,
      "contract": "業務委託",
@@ -1436,7 +1436,7 @@
      "fixed_overtime_hours": null,
      "promotion_training": "課題試験で昇給",
      "experience": "商業アニメ作画経験（動画〜原画不問）",
-     "note": "正社員登用あり、試用期間なし",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）｜正社員登用あり、試用期間なし",
      "deadline": null,
      "location": "東京都国分寺市",
      "source_url": "https://en-gage.net/kinemacitrus_jobs/work_3182389",
@@ -1453,7 +1453,7 @@
     },
     {
      "role": "原画",
-     "status": "◯",
+     "status": "△",
      "target": "中途",
      "age_limit": null,
      "contract": "業務委託",
@@ -1462,7 +1462,7 @@
      "fixed_overtime_hours": null,
      "promotion_training": "課題試験で昇給",
      "experience": "商業アニメ作画経験（動画〜原画不問）",
-     "note": "正社員登用あり、試用期間なし",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）｜正社員登用あり、試用期間なし",
      "deadline": null,
      "location": "東京都国分寺市",
      "source_url": "https://en-gage.net/kinemacitrus_jobs/work_3182389",
@@ -1478,7 +1478,7 @@
      "first_seen": "2026-12-15 23:11"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -1503,7 +1503,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -1527,7 +1527,7 @@
      "quote_verified": true,
      "status_raw": "△",
      "note_raw": "研修期間3カ月前後は固定16万円",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "b7eab9aef071",
      "source_kind": "官網",
@@ -1535,7 +1535,7 @@
      "exp_years": 1
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -1560,7 +1560,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_08",
@@ -1572,7 +1572,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14",
@@ -1584,7 +1584,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
@@ -1609,7 +1609,7 @@
      "status_raw": "△",
      "note_raw": "本選考/採用イベントは現在準備中。既卒可",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "029e6db7cd8c",
      "source_kind": "官網",
@@ -1635,7 +1635,7 @@
      "status_raw": "◯",
      "note_raw": "年俸制。固定残業80h含む。試用3ヶ月",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "2827ef027b5a",
      "source_kind": "求人網站",
@@ -1661,7 +1661,7 @@
      "status_raw": "◯",
      "note_raw": "第二新卒採用。年俸制。固定残業80h含む",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "0d151a691e69",
      "source_kind": "求人網站",
@@ -1687,14 +1687,14 @@
      "status_raw": "◯",
      "note_raw": "第二新卒採用。年俸制。固定残業80h含む",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "3a1149e5ee5b",
      "source_kind": "求人網站",
      "first_seen": "2026-12-22 03:57"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-22 03:57",
    "error": "",
    "error_kind": "",
@@ -1719,7 +1719,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_08",
@@ -1731,7 +1731,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://directscout.recruit.co.jp/job_descriptions/12333586",
@@ -1743,7 +1743,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
@@ -1757,7 +1757,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
@@ -1782,7 +1782,7 @@
      "status_raw": "△",
      "note_raw": "本選考/採用イベントは現在準備中。既卒可",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "0733d5f6cf53",
      "source_kind": "官網",
@@ -1808,7 +1808,7 @@
      "status_raw": "◯",
      "note_raw": "年俸制。固定残業80h。業務委託相談可",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "fb25604709dc",
      "source_kind": "求人網站",
@@ -1834,7 +1834,7 @@
      "status_raw": "◯",
      "note_raw": "年俸制。固定残業80h。業務委託相談可",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "e0b2be8675e5",
      "source_kind": "求人網站",
@@ -1860,7 +1860,7 @@
      "status_raw": "◯",
      "note_raw": "年俸制。固定残業80h。業務委託相談可",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "646fedd04418",
      "source_kind": "求人網站",
@@ -1886,14 +1886,14 @@
      "status_raw": "◯",
      "note_raw": "年俸制。固定残業80h。業務委託相談可",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "35c88d07e3a0",
      "source_kind": "求人網站",
      "first_seen": "2026-12-22 03:57"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-22 03:57",
    "error": "",
    "error_kind": "",
@@ -1918,7 +1918,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -1942,7 +1942,7 @@
      "quote_verified": true,
      "status_raw": "△",
      "note_raw": "見習い期間あり、アナログ・デジタル作画",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "b5d069e2c5cd",
      "source_kind": "官網",
@@ -1950,7 +1950,7 @@
      "exp_years": null
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -1973,12 +1973,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2003,12 +2003,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2033,12 +2033,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -2063,12 +2063,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -2088,20 +2088,20 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": true,
-     "status": "robots.txt 暫時讀不到，這次先不抓",
-     "method": "robots",
-     "ok": false,
+     "status": "200",
+     "method": "browser",
+     "ok": true,
      "manual": false,
-     "fails": 1,
-     "last_ok": "2026-12-21 00:15"
+     "fails": 0,
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
-   "error": "所有網址都抓不到，沿用上次資料",
-   "error_kind": "fetch",
+   "error": "",
+   "error_kind": "",
    "prompt_version": "5"
   },
   {
@@ -2121,7 +2121,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -2145,7 +2145,7 @@
      "quote_verified": true,
      "status_raw": "△",
      "note_raw": "社內全數位環境",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "2613fa36b8ef",
      "source_kind": "官網",
@@ -2171,7 +2171,7 @@
      "quote_verified": true,
      "status_raw": "△",
      "note_raw": "社內全數位環境",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "徳島県",
      "key": "34095be2c5e9",
      "source_kind": "官網",
@@ -2179,7 +2179,7 @@
      "exp_years": null
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2204,7 +2204,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -2229,14 +2229,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "fdede71f1307",
      "source_kind": "官網",
      "first_seen": "2026-12-14 10:50"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -2261,7 +2261,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.production-ig.co.jp/recruit/graduates",
@@ -2273,13 +2273,13 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
-   "extracted_at": "2026-12-17 20:17",
+   "checked_at": "2026-12-23 01:48",
+   "extracted_at": "2026-12-23 01:48",
    "error": "",
    "error_kind": "",
    "prompt_version": "5"
@@ -2303,7 +2303,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -2328,14 +2328,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "77cc523147a3",
      "source_kind": "官網",
      "first_seen": "2026-12-14 10:50"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -2360,7 +2360,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://tenshoku.mynavi.jp/company/288309/joblist/",
@@ -2371,7 +2371,7 @@
      "method": "robots",
      "ok": false,
      "manual": false,
-     "fails": 11,
+     "fails": 12,
      "last_ok": "2026-12-16 00:11"
     }
    ],
@@ -2402,7 +2402,7 @@
      "exp_years": 3
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2427,7 +2427,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.sunrise-inc.co.jp/animator/",
@@ -2439,7 +2439,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.sunrise-inc.co.jp/sakuga/requirements.php",
@@ -2453,7 +2453,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -2484,7 +2484,7 @@
      "exp_years": 0
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2510,7 +2510,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.shaft-web.co.jp/recruit/13pvbilt83rr",
@@ -2524,7 +2524,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -2534,30 +2534,30 @@
      "status": "◯",
      "target": "中途",
      "age_limit": null,
-     "contract": "契約社員",
+     "contract": "正社員／契約社員",
      "pay_type": "不明",
      "monthly_min_man": null,
      "fixed_overtime_hours": null,
      "promotion_training": "",
-     "experience": "動画実務1年以上",
-     "note": "CLIP STUDIO使用、機材貸出",
+     "experience": "動画は1年以上経験の方",
+     "note": "ご希望により業務委託契約となる場合あり",
      "deadline": "2027-01-31",
-     "location": "東京都杉並区",
+     "location": "東京都杉並区上荻2-37-12 制作スタジオ",
      "source_url": "https://www.shaft-web.co.jp/recruit/13pvbilt83rr",
-     "source_quote": "動画は1年以上経験の方",
+     "source_quote": "【キャリア採用の方】 経験・能力を考慮の上、当社規定により決定します",
      "quote_verified": true,
      "status_raw": "◯",
-     "note_raw": "CLIP STUDIO使用、機材貸出",
+     "note_raw": "ご希望により業務委託契約となる場合あり",
      "exp_years": 1,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "aafcbfa16cfa",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
-   "extracted_at": "2026-12-19 00:46",
+   "checked_at": "2026-12-23 01:48",
+   "extracted_at": "2026-12-23 01:48",
    "error": "",
    "error_kind": "",
    "prompt_version": "5"
@@ -2581,12 +2581,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2611,7 +2611,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -2635,7 +2635,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "障がい者雇用・有期契約社員（3ヶ月毎に更新）",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "81d1ebd3bcce",
      "source_kind": "官網",
@@ -2643,7 +2643,7 @@
      "exp_years": null
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2668,12 +2668,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2698,7 +2698,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.satelight.co.jp/recruit_category/mid_career/",
@@ -2712,12 +2712,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2741,13 +2741,13 @@
      "method": "robots",
      "ok": false,
      "manual": false,
-     "fails": 1,
+     "fails": 2,
      "last_ok": "2026-12-21 00:15"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-21 00:15",
    "error": "所有網址都抓不到，沿用上次資料",
    "error_kind": "fetch",
@@ -2772,7 +2772,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -2803,7 +2803,7 @@
      "exp_years": 0
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2828,12 +2828,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -2858,7 +2858,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB2025%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8/",
@@ -2870,7 +2870,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb%e6%a4%9c%e6%9f%bb/",
@@ -2884,7 +2884,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb/",
@@ -2898,7 +2898,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -2922,7 +2922,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月有り",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "30b1fc626663",
      "source_kind": "官網",
@@ -2948,7 +2948,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "2027年度新卒採用・試用期間最長3ヶ月",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "6f0f6fe6f301",
      "source_kind": "官網",
@@ -2956,7 +2956,7 @@
      "exp_years": 0
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -2981,24 +2981,24 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://en-gage.net/cloverworks_career/",
      "kind": "求人網站",
      "target_hint": "中途",
      "browser": false,
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -3023,7 +3023,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -3047,7 +3047,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "在宅作業（希望で当社作業可）",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "75b7c30c93a9",
      "source_kind": "官網",
@@ -3073,7 +3073,7 @@
      "quote_verified": true,
      "status_raw": "◯",
      "note_raw": "在宅作業（希望で当社作業可）",
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "8cddcad8a71d",
      "source_kind": "官網",
@@ -3081,7 +3081,7 @@
      "exp_years": null
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -3108,12 +3108,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -3138,7 +3138,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://recruit.witstudio.co.jp/job/job-12",
@@ -3150,7 +3150,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://recruit.witstudio.co.jp/job/",
@@ -3164,7 +3164,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -3189,7 +3189,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "69ea3ec3ae01",
      "source_kind": "官網",
@@ -3215,14 +3215,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "bd1899cced47",
      "source_kind": "官網",
      "first_seen": "2026-12-22 03:57"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-22 03:57",
    "error": "",
    "error_kind": "",
@@ -3245,7 +3245,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -3270,14 +3270,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "79bd46b168a1",
      "source_kind": "官網",
      "first_seen": "2026-12-14 10:50"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -3300,13 +3300,40 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
-   "jobs": [],
-   "checked_at": "2026-12-22 03:57",
-   "extracted_at": "2026-12-16 19:16",
+   "jobs": [
+    {
+     "role": "原画",
+     "status": "◯",
+     "target": "中途",
+     "age_limit": null,
+     "contract": "正社員",
+     "pay_type": "固定月薪",
+     "monthly_min_man": 33.33,
+     "fixed_overtime_hours": null,
+     "promotion_training": "",
+     "experience": "不明",
+     "note": "",
+     "deadline": null,
+     "location": "東京都渋谷区",
+     "source_url": "https://herp.careers/careers/companies/andent2026/jobs",
+     "source_quote": "アニメーター（3DCG/デジタル作画） 年収400～800万円 正社員 東京都渋谷区",
+     "quote_verified": true,
+     "status_raw": "◯",
+     "note_raw": "",
+     "exp_years": null,
+     "last_verified": "2026-12-23 01:48",
+     "away": "",
+     "key": "25a44ae79bc0",
+     "source_kind": "求人網站",
+     "first_seen": "2026-12-23 01:48"
+    }
+   ],
+   "checked_at": "2026-12-23 01:48",
+   "extracted_at": "2026-12-23 01:48",
    "error": "",
    "error_kind": "",
    "prompt_version": "5"
@@ -3328,7 +3355,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://en-gage.net/arvo-animation_saiyo/work_3888127/?via_recruit_page=1",
@@ -3337,11 +3364,11 @@
      "browser": false,
      "discovered": true,
      "from": "https://en-gage.net/arvo-animation_saiyo/",
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     },
     {
@@ -3351,11 +3378,11 @@
      "browser": false,
      "discovered": true,
      "from": "https://en-gage.net/arvo-animation_saiyo/",
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     },
     {
@@ -3365,11 +3392,11 @@
      "browser": false,
      "discovered": true,
      "from": "https://en-gage.net/arvo-animation_saiyo/",
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
@@ -3454,7 +3481,7 @@
      "exp_years": 0
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -3477,7 +3504,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.dogakobo.com/recruit/pdf/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC(2027%E6%96%B0%E5%8D%92).pdf",
@@ -3489,7 +3516,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -3570,7 +3597,7 @@
      "exp_years": 0
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -3593,7 +3620,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -3618,14 +3645,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束。研修あり、1年契約",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "548c44ec4c0b",
      "source_kind": "官網",
      "first_seen": "2026-12-14 10:50"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -3648,12 +3675,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -3676,12 +3703,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -3704,7 +3731,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://ajiado.co.jp/recruit/job/UaGgAfjG",
@@ -3718,7 +3745,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://ajiado.co.jp/recruit/job/u5drltG0",
@@ -3732,7 +3759,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://ajiado.co.jp/recruit/job/5g24bK3T",
@@ -3746,7 +3773,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://ajiado.co.jp/recruit/job/4R5S-s4U",
@@ -3760,7 +3787,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://ajiado.co.jp/recruit/job",
@@ -3774,7 +3801,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -3799,7 +3826,7 @@
      "status_raw": "◯",
      "note_raw": "賞与年2回、2027年度新卒3次募集",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "埼玉県さいたま市",
      "key": "48ce2f760abb",
      "source_kind": "官網",
@@ -3825,7 +3852,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "a5461da8aefc",
      "source_kind": "官網",
@@ -3851,7 +3878,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "55a4884d98f9",
      "source_kind": "官網",
@@ -3877,14 +3904,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "d2605daa70fc",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:56"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -3907,7 +3934,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://synergy-sp.com/recruit/sakuga/",
@@ -3921,7 +3948,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://synergy-sp.com/recruit/sakuga_career/",
@@ -3935,7 +3962,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
@@ -3960,7 +3987,7 @@
      "status_raw": "△",
      "note_raw": "評価により出来高支給あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "54c7cf49a8ad",
      "source_kind": "官網",
@@ -3986,14 +4013,14 @@
      "status_raw": "△",
      "note_raw": "評価により出来高支給あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "9dad6aef158a",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:56"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -4018,12 +4045,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 00:56",
    "error": "",
    "error_kind": "",
@@ -4046,7 +4073,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
@@ -4071,14 +4098,14 @@
      "status_raw": "△",
      "note_raw": "隨時募集，契約形態可相談",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "88f15fdaac66",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -4103,12 +4130,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 00:56",
    "error": "",
    "error_kind": "",
@@ -4131,12 +4158,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 19:16",
    "error": "",
    "error_kind": "",
@@ -4161,12 +4188,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -4189,7 +4216,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.olm.co.jp/new-graduate",
@@ -4201,12 +4228,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 00:56",
    "error": "",
    "error_kind": "",
@@ -4229,7 +4256,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
@@ -4254,14 +4281,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "神戸スタジオ",
      "key": "510951b10325",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -4284,7 +4311,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.nippon-animation.co.jp/recruit/newgrad/",
@@ -4296,7 +4323,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.nippon-animation.co.jp/recruit/",
@@ -4310,12 +4337,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -4338,12 +4365,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 00:56",
    "error": "",
    "error_kind": "",
@@ -4366,7 +4393,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://corp.toei-anim.co.jp/ja/recruit/mid-career_recruitment.html",
@@ -4380,7 +4407,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://corp.toei-anim.co.jp/ja/recruit_grad.html",
@@ -4394,12 +4421,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 20:17",
    "error": "",
    "error_kind": "",
@@ -4422,12 +4449,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 00:56",
    "error": "",
    "error_kind": "",
@@ -4452,7 +4479,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.felixfilm.co.jp/recruit/tokyo.html",
@@ -4466,7 +4493,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.felixfilm.co.jp/recruit/kobe.html",
@@ -4480,7 +4507,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
@@ -4505,14 +4532,14 @@
      "status_raw": "◯",
      "note_raw": "随時応募、定員になり次第終了",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "d4187f270553",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:56"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -4535,12 +4562,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -4563,12 +4590,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-14 10:50",
    "error": "",
    "error_kind": "",
@@ -4591,7 +4618,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
@@ -4616,7 +4643,7 @@
      "status_raw": "△",
      "note_raw": "随時募集",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "e47df3e10553",
      "source_kind": "官網",
@@ -4642,14 +4669,14 @@
      "status_raw": "△",
      "note_raw": "随時募集",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "6c046a85d13f",
      "source_kind": "官網",
      "first_seen": "2026-12-16 00:11"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -4672,12 +4699,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 00:56",
    "error": "",
    "error_kind": "",
@@ -4700,7 +4727,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
@@ -4725,14 +4752,14 @@
      "status_raw": "◯",
      "note_raw": "追加枠1名",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "4ff08b0e4c19",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -4747,7 +4774,7 @@
    "sources": [],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -4762,7 +4789,7 @@
    "sources": [],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -4777,7 +4804,7 @@
    "sources": [],
    "tier": "元請",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -4792,7 +4819,7 @@
    "sources": [],
    "tier": "",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -4819,7 +4846,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
@@ -4844,7 +4871,7 @@
      "status_raw": "△",
      "note_raw": "随時受付中",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "48962ffa1fb8",
      "source_kind": "官網",
@@ -4870,14 +4897,14 @@
      "status_raw": "△",
      "note_raw": "随時受付中",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1ed4dbe82f03",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -4900,12 +4927,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -4928,12 +4955,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-16 00:56",
    "error": "",
    "error_kind": "",
@@ -4956,7 +4983,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "",
@@ -4981,14 +5008,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "9396cfe1c353",
      "source_kind": "官網",
      "first_seen": "2026-12-22 03:57"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-22 03:57",
    "error": "",
    "error_kind": "",
@@ -5011,7 +5038,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.deen.co.jp/recruitlist/midcareer-animater",
@@ -5025,7 +5052,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -5050,7 +5077,7 @@
      "status_raw": "△",
      "note_raw": "専属業務委託契約（社員登用制度あり）",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "99a86ba77c3f",
      "source_kind": "官網",
@@ -5076,7 +5103,7 @@
      "status_raw": "△",
      "note_raw": "専属業務委託契約（社員登用制度あり）",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "d665bb996f00",
      "source_kind": "官網",
@@ -5102,7 +5129,7 @@
      "status_raw": "△",
      "note_raw": "専属業務委託契約（社員登用制度あり）",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "298eaf79046c",
      "source_kind": "官網",
@@ -5128,14 +5155,14 @@
      "status_raw": "△",
      "note_raw": "専属業務委託契約（社員登用制度あり）",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "db255d02f2f4",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -5160,7 +5187,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.graphinica.com/recruit/",
@@ -5174,7 +5201,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -5199,7 +5226,7 @@
      "status_raw": "△",
      "note_raw": "正社員・契約社員への登用あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "3d879149cc05",
      "source_kind": "官網",
@@ -5225,7 +5252,7 @@
      "status_raw": "△",
      "note_raw": "正社員・契約社員への登用あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "ba5ddecdd97f",
      "source_kind": "官網",
@@ -5251,7 +5278,7 @@
      "status_raw": "△",
      "note_raw": "正社員・契約社員への登用あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "c3fd60bf7a32",
      "source_kind": "官網",
@@ -5277,14 +5304,14 @@
      "status_raw": "△",
      "note_raw": "正社員・契約社員への登用あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "f39019ba8132",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -5307,12 +5334,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -5337,12 +5364,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -5365,7 +5392,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://st-signpost.co.jp/recruit.html",
@@ -5379,7 +5406,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://st-signpost.co.jp/midcareer.html",
@@ -5393,7 +5420,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -5418,7 +5445,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束。見習い期間終了以降月給＋歩合",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1b6519c4df7a",
      "source_kind": "官網",
@@ -5444,7 +5471,7 @@
      "status_raw": "△",
      "note_raw": "雇用形態・給与は職種別・個人別に設定",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "9fbc09a49903",
      "source_kind": "官網",
@@ -5470,14 +5497,14 @@
      "status_raw": "△",
      "note_raw": "雇用形態・給与は職種別・個人別に設定",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "cc3b497b9f35",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -5500,7 +5527,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -5525,14 +5552,14 @@
      "status_raw": "◯",
      "note_raw": "新人動画は育成プログラム付契約で最大5年",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "d206515e7053",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -5555,7 +5582,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://studio0703.wixsite.com/flad/複製-採用情報",
@@ -5569,7 +5596,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://studio0703.wixsite.com/flad/複製-制作進行募集",
@@ -5583,7 +5610,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -5608,7 +5635,7 @@
      "status_raw": "◯",
      "note_raw": "試用期間中は交通費全額支給。正社員登用あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "e1e97e6e1326",
      "source_kind": "官網",
@@ -5634,7 +5661,7 @@
      "status_raw": "◯",
      "note_raw": "専属契約締結。正社員登用あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "27708db96ea6",
      "source_kind": "官網",
@@ -5660,14 +5687,14 @@
      "status_raw": "◯",
      "note_raw": "専属契約締結。正社員登用あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1c64f0157e54",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -5692,7 +5719,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://bibury-st.com/recruit/branch/06.php",
@@ -5706,7 +5733,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -5731,14 +5758,14 @@
      "status_raw": "◯",
      "note_raw": "契約社員または業務委託。試用期間2ヶ月",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "d3b5f801f9fe",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -5761,7 +5788,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -5786,7 +5813,7 @@
      "status_raw": "◯",
      "note_raw": "交通費上限月10,000円支給",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "bded86e7aa3d",
      "source_kind": "官網",
@@ -5812,14 +5839,14 @@
      "status_raw": "◯",
      "note_raw": "交通費上限月10,000円支給",
      "exp_years": 2,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "fc82c4784cbb",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -5842,7 +5869,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://okurutonoboru.co.jp/recruit/138/",
@@ -5856,7 +5883,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -5881,7 +5908,7 @@
      "status_raw": "◯",
      "note_raw": "雇用形態は正社員/契約社員/業務委託",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "fcfb07538245",
      "source_kind": "官網",
@@ -5907,7 +5934,7 @@
      "status_raw": "◯",
      "note_raw": "雇用形態は正社員/契約社員/業務委託",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "575442fec5a5",
      "source_kind": "官網",
@@ -5933,14 +5960,14 @@
      "status_raw": "◯",
      "note_raw": "雇用形態は正社員/契約社員/業務委託",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "8d6b6d412fda",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -5963,12 +5990,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -5991,7 +6018,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studiolings.co.jp/recruit/sakuga",
@@ -6005,7 +6032,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studiolings.co.jp/recruit/KeyAnimation",
@@ -6019,7 +6046,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studiolings.co.jp/recruit/In-betweeningAnimation",
@@ -6033,7 +6060,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studiolings.co.jp/recruit/in-betweeninspection",
@@ -6047,7 +6074,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studiolings.co.jp/recruit/animationdirector",
@@ -6061,7 +6088,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -6086,7 +6113,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束。研修期間最低保証5万円",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "9c84e9c456fb",
      "source_kind": "官網",
@@ -6112,7 +6139,7 @@
      "status_raw": "◯",
      "note_raw": "定員になり次第締切",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "38d16b1801e6",
      "source_kind": "官網",
@@ -6138,7 +6165,7 @@
      "status_raw": "◯",
      "note_raw": "未経験者は研修あり保証5万円。正社員登用有",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "c572c8334895",
      "source_kind": "官網",
@@ -6164,7 +6191,7 @@
      "status_raw": "◯",
      "note_raw": "定員になり次第締切。正社員登用あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "65c0eb6f6d2f",
      "source_kind": "官網",
@@ -6190,14 +6217,14 @@
      "status_raw": "◯",
      "note_raw": "定員になり次第締切。正社員登用あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "cf96170ca399",
      "source_kind": "官網",
      "first_seen": "2026-12-17 08:39"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -6220,7 +6247,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://puyukai.com/archives/611",
@@ -6234,12 +6261,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 08:39",
    "error": "",
    "error_kind": "",
@@ -6262,7 +6289,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -6287,7 +6314,7 @@
      "status_raw": "◯",
      "note_raw": "正社員登用もあり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "7b6a79787038",
      "source_kind": "官網",
@@ -6313,14 +6340,14 @@
      "status_raw": "◯",
      "note_raw": "正社員登用もあり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "943033f55a5b",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -6343,7 +6370,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://yumeta.co.jp/recruit/rookie02/",
@@ -6357,7 +6384,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://yumeta.co.jp/recruit/mid02-02/",
@@ -6371,7 +6398,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://yumeta.co.jp/recruit/mid02-01/",
@@ -6385,7 +6412,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://yumeta.co.jp/recruit/mid02-05/",
@@ -6399,7 +6426,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://yumeta.co.jp/recruit/mid02/",
@@ -6413,7 +6440,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -6438,7 +6465,7 @@
      "status_raw": "◯",
      "note_raw": "研修期間中初年度最低保証20万",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "a3706b10e3d2",
      "source_kind": "官網",
@@ -6464,7 +6491,7 @@
      "status_raw": "◯",
      "note_raw": "正社員登用実績あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "ba93a1ad1c0b",
      "source_kind": "官網",
@@ -6490,7 +6517,7 @@
      "status_raw": "◯",
      "note_raw": "デジタル動画チーフ",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "e34fa839a009",
      "source_kind": "官網",
@@ -6516,7 +6543,7 @@
      "status_raw": "◯",
      "note_raw": "正社員登用実績あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "154052d09775",
      "source_kind": "官網",
@@ -6542,14 +6569,14 @@
      "status_raw": "◯",
      "note_raw": "正社員登用実績あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "566e927f796f",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -6574,12 +6601,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -6604,7 +6631,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://marvyjack.co.jp/2416-2/",
@@ -6618,7 +6645,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://marvyjack.co.jp/2346-2/",
@@ -6632,12 +6659,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -6662,7 +6689,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -6687,14 +6714,14 @@
      "status_raw": "◯",
      "note_raw": "45時間固定残業代含む、社員登用あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "c18900453538",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -6717,7 +6744,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -6742,7 +6769,7 @@
      "status_raw": "◯",
      "note_raw": "出来高制、ベテランの教育あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "c94d6a026e7f",
      "source_kind": "官網",
@@ -6768,7 +6795,7 @@
      "status_raw": "◯",
      "note_raw": "出来高制+α、待遇委細面談",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "e64b549c05a1",
      "source_kind": "官網",
@@ -6794,7 +6821,7 @@
      "status_raw": "◯",
      "note_raw": "出来高制+α、待遇委細面談",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "415b7710314e",
      "source_kind": "官網",
@@ -6820,7 +6847,7 @@
      "status_raw": "◯",
      "note_raw": "出来高制+α、待遇委細面談",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "48577ad5cc33",
      "source_kind": "官網",
@@ -6846,14 +6873,14 @@
      "status_raw": "◯",
      "note_raw": "出来高制+α、待遇委細面談",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1c93999eb632",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -6876,7 +6903,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://msc-jp.biz/recruit/list/animator_ng",
@@ -6890,7 +6917,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://msc-jp.biz/recruit/list/",
@@ -6904,7 +6931,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -6929,14 +6956,14 @@
      "status_raw": "◯",
      "note_raw": "定員になり次第締切、賞与2年目以降",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "657fc7a1e64e",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -6961,12 +6988,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -6991,7 +7018,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://asahi-pro.co.jp/recruit/digital-sakuga-akagi",
@@ -7005,7 +7032,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://asahi-pro.co.jp/recruit/digital-sakuga-shiroishi",
@@ -7019,7 +7046,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -7044,7 +7071,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束。締切日2026-11-30已過",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1e02d5d371c5",
      "source_kind": "官網",
@@ -7070,14 +7097,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束。現在募集しておりません",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "宮城県白石市字亘理町37番3 白石市情報センター（アテネ）3Ｆ",
      "key": "f2e0a0def58f",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7102,7 +7129,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -7127,7 +7154,7 @@
      "status_raw": "◯",
      "note_raw": "定員達し次第終了、補償手当1年計3万",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "0d862b877652",
      "source_kind": "官網",
@@ -7153,14 +7180,14 @@
      "status_raw": "◯",
      "note_raw": "定員達し次第終了、補償手当1年計3万",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "京都スタジオ（伏見区竹田藁屋町）",
      "key": "5cdc5d463539",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7183,12 +7210,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7211,7 +7238,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://recruit.bn-pictures.co.jp/newgrads/",
@@ -7225,7 +7252,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://public.n-ats.hrmos.co/bn-pictures/jobs/2306373433408811008?src=3e294f63-7fa9-4b6a-a42b-147ae552083b",
@@ -7239,7 +7266,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://recruit.bn-pictures.co.jp/job-animation.html",
@@ -7253,7 +7280,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -7278,14 +7305,14 @@
      "status_raw": "◯",
      "note_raw": "2028新卒定期採用、外国籍はN1必須",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "8e6bbecf3574",
      "source_kind": "求人網站",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7308,7 +7335,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -7333,14 +7360,14 @@
      "status_raw": "◯",
      "note_raw": "受講料無料、奨励金支給あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "fc300af28dba",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7365,7 +7392,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -7390,14 +7417,14 @@
      "status_raw": "◯",
      "note_raw": "完全出来高制、社内作業推奨",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "bf9d6f5c8724",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7420,7 +7447,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -7445,7 +7472,7 @@
      "status_raw": "△",
      "note_raw": "動画作品必須、デジタル対応",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "2552b15a3443",
      "source_kind": "官網",
@@ -7471,14 +7498,14 @@
      "status_raw": "△",
      "note_raw": "動画作品必須、デジタル対応",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "332830c80acc",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7503,7 +7530,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://7arcs.co.jp/recruit/requirements/",
@@ -7517,7 +7544,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://7arcs.co.jp/recruit/requirements/animator_career/",
@@ -7531,7 +7558,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -7556,14 +7583,14 @@
      "status_raw": "◯",
      "note_raw": "フレックス制または裁量労働制",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "97107eee2dda",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7586,7 +7613,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://hrmos.co/pages/cyberagent-group/jobs/31290003",
@@ -7600,7 +7627,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -7625,7 +7652,7 @@
      "status_raw": "◯",
      "note_raw": "契約社員・正社員・業務委託。給与応相談",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "01813eed5453",
      "source_kind": "求人網站",
@@ -7651,7 +7678,7 @@
      "status_raw": "◯",
      "note_raw": "契約社員・正社員・業務委託。給与応相談",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "2ebf2e9fcf42",
      "source_kind": "求人網站",
@@ -7677,14 +7704,14 @@
      "status_raw": "◯",
      "note_raw": "契約社員・正社員・業務委託。給与応相談",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "d748d94de321",
      "source_kind": "求人網站",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-22 03:57",
    "error": "",
    "error_kind": "",
@@ -7709,12 +7736,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -7737,7 +7764,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.khara.co.jp/recruiting/digital/",
@@ -7751,12 +7778,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7781,12 +7808,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -7809,12 +7836,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -7837,12 +7864,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -7865,12 +7892,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -7893,12 +7920,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -7921,7 +7948,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://creators.kadokawa.co.jp/recruit_new",
@@ -7935,7 +7962,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://wwws.kadokawa.co.jp/support/creators-recruit-mid/",
@@ -7949,7 +7976,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -7974,14 +8001,14 @@
      "status_raw": "◯",
      "note_raw": "固定残業10h分含む、契約1年",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "46ada7a159e5",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -8004,7 +8031,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://nomad-inc.co.jp/saiyo202411.html",
@@ -8018,7 +8045,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -8043,14 +8070,14 @@
      "status_raw": "◯",
      "note_raw": "",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "727ad25a9a1d",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -8075,7 +8102,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "http://studio-voil.com/wp-content/uploads/2025/08/作画職_エントリーシート.pdf",
@@ -8089,7 +8116,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://studio-voil.com/wp-content/uploads/2025/09/作画職_ポートフォリオおよび課題-1.pdf",
@@ -8103,7 +8130,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -8128,14 +8155,14 @@
      "status_raw": "◯",
      "note_raw": "試用期6個月後條件可能變更為無固定加班",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "43b93826553a",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -8158,12 +8185,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -8186,12 +8213,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -8214,7 +8241,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://hayabusa-film.com/recruit/animator",
@@ -8228,7 +8255,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -8253,14 +8280,14 @@
      "status_raw": "◯",
      "note_raw": "試用期6個月；報酬應相談",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "b8f4dd9bab00",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -8283,7 +8310,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studioelle.jp/recruit/index/17",
@@ -8297,7 +8324,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -8322,7 +8349,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "b609ada9eadf",
      "source_kind": "官網",
@@ -8348,7 +8375,7 @@
      "status_raw": "◯",
      "note_raw": "",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "54947fb40c54",
      "source_kind": "官網",
@@ -8374,7 +8401,7 @@
      "status_raw": "◯",
      "note_raw": "",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "9078ba76c1cb",
      "source_kind": "官網",
@@ -8400,7 +8427,7 @@
      "status_raw": "◯",
      "note_raw": "",
      "exp_years": 1,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "b85d1a4e438e",
      "source_kind": "官網",
@@ -8426,7 +8453,7 @@
      "status_raw": "◯",
      "note_raw": "",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "b85d1a4e438e-2",
      "source_kind": "官網",
@@ -8452,14 +8479,14 @@
      "status_raw": "◯",
      "note_raw": "",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "7861809c2b86",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -8477,20 +8504,20 @@
      "kind": "求人網站",
      "target_hint": "不分",
      "browser": false,
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
-   "error": "",
-   "error_kind": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "error_kind": "fetch",
    "prompt_version": "5"
   },
   {
@@ -8512,7 +8539,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -8537,7 +8564,7 @@
      "status_raw": "△",
      "note_raw": "數位作畫環境、亦可純租借桌位",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "590ba359666d",
      "source_kind": "官網",
@@ -8563,7 +8590,7 @@
      "status_raw": "△",
      "note_raw": "數位作畫環境、亦可純租借桌位",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "af76b887209e",
      "source_kind": "官網",
@@ -8589,7 +8616,7 @@
      "status_raw": "△",
      "note_raw": "數位作畫環境、亦可純租借桌位",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "584e68a16f46",
      "source_kind": "官網",
@@ -8615,14 +8642,14 @@
      "status_raw": "△",
      "note_raw": "數位作畫環境、亦可純租借桌位",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "3d741a495fcc",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -8647,7 +8674,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://millepensee.com/20211020_601",
@@ -8661,7 +8688,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -8686,14 +8713,14 @@
      "status_raw": "△",
      "note_raw": "",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "141fb386c1ea",
      "source_kind": "官網",
      "first_seen": "2026-12-17 13:30"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 13:30",
    "error": "",
    "error_kind": "",
@@ -8716,12 +8743,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -8744,12 +8771,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -8772,12 +8799,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -8800,7 +8827,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.g-angle.co.jp/creative-solution/recruit-solution/movie/",
@@ -8814,7 +8841,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.g-angle.co.jp/movie/",
@@ -8828,12 +8855,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -8856,7 +8883,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -8881,14 +8908,14 @@
      "status_raw": "◯",
      "note_raw": "試用期間なし",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "147e349865e3",
      "source_kind": "官網",
      "first_seen": "2026-12-17 23:03"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -8911,12 +8938,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -8939,12 +8966,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -8967,12 +8994,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -8995,12 +9022,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9023,12 +9050,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9051,7 +9078,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://peuplier.co.jp/recruit/animator/",
@@ -9065,7 +9092,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -9090,14 +9117,14 @@
      "status_raw": "✕",
      "note_raw": "試用期間中は契約社員・20.5万円",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "79473a83d115",
      "source_kind": "官網",
      "first_seen": "2026-12-17 23:03"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9120,12 +9147,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -9148,12 +9175,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9176,12 +9203,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -9204,12 +9231,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9232,12 +9259,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9260,7 +9287,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://en-gage.net/ego-one_saiyo/work_18413657/?via_recruit_page=1",
@@ -9269,11 +9296,11 @@
      "browser": false,
      "discovered": true,
      "from": "https://en-gage.net/ego-one_saiyo/",
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     },
     {
@@ -9283,11 +9310,11 @@
      "browser": false,
      "discovered": true,
      "from": "https://en-gage.net/ego-one_saiyo/",
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
@@ -9295,7 +9322,7 @@
    "jobs": [
     {
      "role": "原画",
-     "status": "◯",
+     "status": "△",
      "target": "中途",
      "age_limit": null,
      "contract": "正社員",
@@ -9304,7 +9331,7 @@
      "fixed_overtime_hours": 0.0,
      "promotion_training": "有技術研修",
      "experience": "アニメ制作の原画の実務経験",
-     "note": "試用期間3ヶ月、専門業務型裁量労働制",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）｜試用期間3ヶ月、専門業務型裁量労働制",
      "deadline": null,
      "location": "東京都千代田区岩本町3丁目2-9 滝清ビル5階",
      "source_url": "https://en-gage.net/ego-one_saiyo/work_18413657/?via_recruit_page=1",
@@ -9321,7 +9348,7 @@
     },
     {
      "role": "原画",
-     "status": "◯",
+     "status": "△",
      "target": "中途",
      "age_limit": null,
      "contract": "契約社員",
@@ -9330,7 +9357,7 @@
      "fixed_overtime_hours": 0.0,
      "promotion_training": "有技術研修",
      "experience": "アニメ制作の原画の実務経験",
-     "note": "契約社員募集＊正社員登用アリ",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）｜契約社員募集＊正社員登用アリ",
      "deadline": null,
      "location": "東京都千代田区岩本町3丁目2-9 滝清ビル5階",
      "source_url": "https://en-gage.net/ego-one_saiyo/work_18418622/?via_recruit_page=1",
@@ -9346,7 +9373,7 @@
      "first_seen": "2026-12-17 23:03"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9369,12 +9396,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -9397,7 +9424,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -9422,7 +9449,7 @@
      "status_raw": "◯",
      "note_raw": "原画・動画工程をご担当いただきます。",
      "exp_years": 1,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "03fc08c8261c",
      "source_kind": "官網",
@@ -9448,14 +9475,14 @@
      "status_raw": "◯",
      "note_raw": "原画・動画工程をご担当いただきます。",
      "exp_years": 1,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "d711ac54054f",
      "source_kind": "官網",
      "first_seen": "2026-12-17 23:03"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9478,7 +9505,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.enishiya-inc.co.jp/recruit/ENISHIYA_recruit_douga_shinsotsu.pdf",
@@ -9492,7 +9519,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -9523,7 +9550,7 @@
      "first_seen": "2026-12-17 23:03"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9546,7 +9573,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -9571,14 +9598,14 @@
      "status_raw": "△",
      "note_raw": "服装髪型自由、リモート相談可",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "e21c7c5a9ce0",
      "source_kind": "官網",
      "first_seen": "2026-12-17 23:03"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9600,7 +9627,7 @@
      "method": "robots",
      "ok": false,
      "manual": false,
-     "fails": 2,
+     "fails": 3,
      "last_ok": "2026-12-19 23:59"
     }
    ],
@@ -9633,7 +9660,7 @@
      "first_seen": "2026-12-17 23:03"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "所有網址都抓不到，沿用上次資料",
    "error_kind": "fetch",
@@ -9656,12 +9683,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-17 23:03",
    "error": "",
    "error_kind": "",
@@ -9684,12 +9711,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -9712,7 +9739,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://ga-crew.co.jp/recruit/recruit",
@@ -9726,7 +9753,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -9751,7 +9778,7 @@
      "status_raw": "◯",
      "note_raw": "半年間資金保障あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "3d3d87738f1e",
      "source_kind": "官網",
@@ -9777,7 +9804,7 @@
      "status_raw": "◯",
      "note_raw": "半年間資金保障あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "f06f06d09c88",
      "source_kind": "官網",
@@ -9803,7 +9830,7 @@
      "status_raw": "◯",
      "note_raw": "契約社員への選択が可能",
      "exp_years": 2,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "3d3d87738f1e-2",
      "source_kind": "官網",
@@ -9829,14 +9856,14 @@
      "status_raw": "◯",
      "note_raw": "契約社員への選択が可能",
      "exp_years": 2,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "f06f06d09c88-2",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -9859,12 +9886,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -9887,7 +9914,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.geyeg-pictures.co.jp/recruit-job/animator/",
@@ -9901,7 +9928,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -9926,7 +9953,7 @@
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "9374905fb154",
      "source_kind": "官網",
@@ -9952,14 +9979,14 @@
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "fd6204ddf127",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -9982,7 +10009,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -10007,7 +10034,7 @@
      "status_raw": "△",
      "note_raw": "",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "363a661ea16c",
      "source_kind": "官網",
@@ -10033,14 +10060,14 @@
      "status_raw": "△",
      "note_raw": "",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "7bbb52f1b531",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10063,7 +10090,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -10088,14 +10115,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "643a42b7f6ce",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10118,12 +10145,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10146,12 +10173,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -10174,12 +10201,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10201,13 +10228,13 @@
      "method": "robots",
      "ok": false,
      "manual": false,
-     "fails": 6,
+     "fails": 7,
      "last_ok": ""
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "error_kind": "fetch",
@@ -10230,7 +10257,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.comptown.co/recruit-hub",
@@ -10244,7 +10271,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -10269,14 +10296,14 @@
      "status_raw": "△",
      "note_raw": "",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "370b70aa2054",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10299,12 +10326,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10327,12 +10354,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10350,11 +10377,11 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": false,
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 暫時讀不到，這次先不抓",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
@@ -10362,7 +10389,7 @@
    "jobs": [
     {
      "role": "動画",
-     "status": "◯",
+     "status": "△",
      "target": "不限",
      "age_limit": null,
      "contract": "業務委託",
@@ -10371,7 +10398,7 @@
      "fixed_overtime_hours": null,
      "promotion_training": "",
      "experience": "なし",
-     "note": "作画ソフトはCLIPSTUDIO",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）｜作画ソフトはCLIPSTUDIO",
      "deadline": null,
      "location": "サンシャインコーポレーション 詳しくは会社情報をご覧ください。",
      "source_url": "http://www.ssc-j.com/page/recruit",
@@ -10388,7 +10415,7 @@
     },
     {
      "role": "動画",
-     "status": "◯",
+     "status": "△",
      "target": "不限",
      "age_limit": null,
      "contract": "業務委託",
@@ -10397,7 +10424,7 @@
      "fixed_overtime_hours": null,
      "promotion_training": "",
      "experience": "なし",
-     "note": "",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）",
      "deadline": null,
      "location": "サンシャインコーポレーション 詳しくは会社情報をご覧ください。",
      "source_url": "http://www.ssc-j.com/page/recruit",
@@ -10413,10 +10440,10 @@
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
-   "error": "",
-   "error_kind": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "error_kind": "fetch",
    "prompt_version": "5"
   },
   {
@@ -10436,12 +10463,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10464,12 +10491,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10492,7 +10519,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -10517,14 +10544,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "946c608bae30",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10547,12 +10574,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10575,7 +10602,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -10600,14 +10627,14 @@
      "status_raw": "△",
      "note_raw": "",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "3774507e8a8a",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10630,7 +10657,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -10655,7 +10682,7 @@
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "09cd419975d2",
      "source_kind": "官網",
@@ -10681,14 +10708,14 @@
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "dce50872ece7",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10711,12 +10738,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -10739,7 +10766,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -10764,14 +10791,14 @@
      "status_raw": "◯",
      "note_raw": "2027年卒新卒採用",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "040d05d23fba",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10794,12 +10821,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -10822,12 +10849,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -10850,7 +10877,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -10875,14 +10902,14 @@
      "status_raw": "△",
      "note_raw": "動画部門なし、第2原画からスタート",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "816a6e040b0c",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10905,7 +10932,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -10930,7 +10957,7 @@
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月",
      "exp_years": 1,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "994323debc00",
      "source_kind": "官網",
@@ -10956,14 +10983,14 @@
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月",
      "exp_years": 1,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "6d9af4897bc9",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -10986,7 +11013,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -11011,14 +11038,14 @@
      "status_raw": "△",
      "note_raw": "生活のフォローが必要",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "40827f45a9d2",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11040,13 +11067,13 @@
      "method": "robots",
      "ok": false,
      "manual": false,
-     "fails": 6,
+     "fails": 7,
      "last_ok": ""
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "所有網址都抓不到，沿用上次資料",
    "error_kind": "fetch",
@@ -11069,7 +11096,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -11094,7 +11121,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "bb659c5440fc",
      "source_kind": "官網",
@@ -11120,14 +11147,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "c59c40401765",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11150,7 +11177,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studioclutch.co.jp/recruit-2/creator",
@@ -11164,7 +11191,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studioclutch.co.jp/copy-of-recruit-2/director",
@@ -11178,7 +11205,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -11203,7 +11230,7 @@
      "status_raw": "◯",
      "note_raw": "フレックスタイム制",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "b6daaac9fdac",
      "source_kind": "官網",
@@ -11229,7 +11256,7 @@
      "status_raw": "◯",
      "note_raw": "フレックスタイム制",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "ee49849c9dd4",
      "source_kind": "官網",
@@ -11255,14 +11282,14 @@
      "status_raw": "◯",
      "note_raw": "フレックスタイム制",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "bee9bf711235",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11285,7 +11312,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -11310,7 +11337,7 @@
      "status_raw": "◯",
      "note_raw": "立ち上げメンバー募集",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "69e6b1f305fb",
      "source_kind": "求人網站",
@@ -11336,14 +11363,14 @@
      "status_raw": "◯",
      "note_raw": "立ち上げメンバー募集",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "49ae1ba44f67",
      "source_kind": "求人網站",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11366,12 +11393,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11394,7 +11421,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -11419,7 +11446,7 @@
      "status_raw": "◯",
      "note_raw": "フリーランス契約",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "95c2cfda602a",
      "source_kind": "官網",
@@ -11445,14 +11472,14 @@
      "status_raw": "◯",
      "note_raw": "フリーランス契約",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "413ebf574a76",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11475,12 +11502,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -11503,12 +11530,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -11531,7 +11558,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -11556,14 +11583,14 @@
      "status_raw": "◯",
      "note_raw": "試用期間の給料記載",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "66f47c77e33c",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11586,12 +11613,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11614,12 +11641,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11642,7 +11669,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studio-peacock.co.jp/archives/1109",
@@ -11656,12 +11683,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -11684,7 +11711,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.studio-viv.com/home/",
@@ -11694,17 +11721,17 @@
      "discovered": true,
      "from": "https://www.studio-viv.com/%e6%b1%82%e4%ba%ba%e6%83%85%e5%a0%b1/",
      "status": "200",
-     "method": "static",
+     "method": "browser",
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
-   "extracted_at": "2026-12-21 00:15",
+   "checked_at": "2026-12-23 01:48",
+   "extracted_at": "2026-12-23 01:48",
    "error": "",
    "error_kind": "",
    "prompt_version": "5"
@@ -11726,12 +11753,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11754,7 +11781,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -11779,7 +11806,7 @@
      "status_raw": "◯",
      "note_raw": "作画・動画・仕上げ業務",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "6bea090c162c",
      "source_kind": "官網",
@@ -11805,14 +11832,14 @@
      "status_raw": "◯",
      "note_raw": "作画・動画・仕上げ業務",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "4cd276b2de55",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11830,11 +11857,11 @@
      "kind": "求人網站",
      "target_hint": "不分",
      "browser": false,
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     },
     {
@@ -11844,11 +11871,11 @@
      "browser": false,
      "discovered": true,
      "from": "https://en-gage.net/massket_saiyo/?banner=1",
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 不允許自動抓取",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
@@ -11856,7 +11883,7 @@
    "jobs": [
     {
      "role": "動画",
-     "status": "◯",
+     "status": "△",
      "target": "新卒・既卒",
      "age_limit": null,
      "contract": "契約社員",
@@ -11865,7 +11892,7 @@
      "fixed_overtime_hours": 10.0,
      "promotion_training": "有動画等研修",
      "experience": "経験者のみ募集",
-     "note": "試用期間3ヶ月は月給22万円",
+     "note": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-22）｜試用期間3ヶ月は月給22万円",
      "deadline": null,
      "location": "東京都杉並区阿佐谷南3-46-4",
      "source_url": "https://en-gage.net/massket_saiyo/work_15367548/?via_recruit_page=1&banner=1",
@@ -11881,10 +11908,10 @@
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
-   "error": "",
-   "error_kind": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "error_kind": "fetch",
    "prompt_version": "5"
   },
   {
@@ -11904,12 +11931,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -11927,20 +11954,20 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": false,
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 暫時讀不到，這次先不抓",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
-   "error": "",
-   "error_kind": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "error_kind": "fetch",
    "prompt_version": "5"
   },
   {
@@ -11955,11 +11982,11 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": false,
-     "status": "200",
-     "method": "static",
-     "ok": true,
+     "status": "robots.txt 暫時讀不到，這次先不抓",
+     "method": "robots",
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
@@ -11992,10 +12019,10 @@
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
-   "error": "",
-   "error_kind": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "error_kind": "fetch",
    "prompt_version": "5"
   },
   {
@@ -12015,12 +12042,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -12043,12 +12070,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -12071,12 +12098,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -12099,12 +12126,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -12127,7 +12154,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.dangun.jp/anime2recruit",
@@ -12141,7 +12168,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -12166,7 +12193,7 @@
      "status_raw": "◯",
      "note_raw": "正社員雇用あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "24da487492fb",
      "source_kind": "官網",
@@ -12192,7 +12219,7 @@
      "status_raw": "◯",
      "note_raw": "正社員雇用あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "ead7481727e6",
      "source_kind": "官網",
@@ -12218,14 +12245,14 @@
      "status_raw": "◯",
      "note_raw": "正社員雇用あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "2dad4c605027",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -12248,12 +12275,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -12276,7 +12303,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -12301,7 +12328,7 @@
      "status_raw": "◯",
      "note_raw": "半年で正社員登用実績有",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "c5a6a009022e",
      "source_kind": "官網",
@@ -12327,14 +12354,14 @@
      "status_raw": "◯",
      "note_raw": "メープルスタジオ勤務",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "山形県天童市久野本3丁目",
      "key": "72d5f7c36b29",
      "source_kind": "官網",
      "first_seen": "2026-12-18 00:49"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -12357,12 +12384,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-18 00:49",
    "error": "",
    "error_kind": "",
@@ -12385,12 +12412,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -12413,12 +12440,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -12441,12 +12468,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -12469,7 +12496,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://pieinthesky.jp/?recruit=recruit-3064",
@@ -12483,7 +12510,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://pieinthesky.jp/?recruit=recruit-3063",
@@ -12497,12 +12524,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -12525,12 +12552,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -12553,7 +12580,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -12578,14 +12605,14 @@
      "status_raw": "◯",
      "note_raw": "詳細洽製作部採用担当",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "2b2adc9c76df",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -12608,12 +12635,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -12636,7 +12663,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -12661,7 +12688,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束。新卒採用，正社員登用制度あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "d435f924ab4b",
      "source_kind": "官網",
@@ -12687,7 +12714,7 @@
      "status_raw": "✕",
      "note_raw": "募集已結束。新卒採用，正社員登用制度あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1d020f1f058a",
      "source_kind": "官網",
@@ -12713,14 +12740,14 @@
      "status_raw": "△",
      "note_raw": "正社員登用制度あり",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "5dda51efc910",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -12743,12 +12770,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -12771,7 +12798,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -12796,7 +12823,7 @@
      "status_raw": "△",
      "note_raw": "試用期間3ヶ月、リモート作業推奨、社保完備",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "7496f27c2694",
      "source_kind": "官網",
@@ -12822,14 +12849,14 @@
      "status_raw": "△",
      "note_raw": "試用期間3ヶ月、リモート作業推奨、社保完備",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "05f55497a993",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -12852,12 +12879,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -12880,12 +12907,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -12908,12 +12935,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -12936,12 +12963,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -12964,7 +12991,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -12989,14 +13016,14 @@
      "status_raw": "◯",
      "note_raw": "経験や実績に応じて社員登用有り",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "5d3501859728",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13019,12 +13046,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13047,12 +13074,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13075,12 +13102,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13103,12 +13130,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -13131,7 +13158,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "http://www.yanchester.co.jp/recruit/175/",
@@ -13145,7 +13172,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -13170,14 +13197,14 @@
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月は業務委託・月給18万円",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "9e205ef6118d",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13200,7 +13227,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -13225,7 +13252,7 @@
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月、正社員登用あり",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "eaa76099047d",
      "source_kind": "官網",
@@ -13251,7 +13278,7 @@
      "status_raw": "◯",
      "note_raw": "試用期間3ヶ月、正社員登用あり",
      "exp_years": 3,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "3aea7c6fb7b9",
      "source_kind": "官網",
@@ -13277,14 +13304,14 @@
      "status_raw": "◯",
      "note_raw": "フリーランス契約。試用期間3ヶ月",
      "exp_years": 5,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1db21b0d2d70",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13307,7 +13334,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -13332,7 +13359,7 @@
      "status_raw": "◯",
      "note_raw": "業務委託または契約社員",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "1cf865931b2c",
      "source_kind": "官網",
@@ -13358,7 +13385,7 @@
      "status_raw": "◯",
      "note_raw": "業務委託または契約社員",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "86838566c2f7",
      "source_kind": "官網",
@@ -13384,7 +13411,7 @@
      "status_raw": "◯",
      "note_raw": "業務委託または契約社員",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "f5c580af208a",
      "source_kind": "官網",
@@ -13410,14 +13437,14 @@
      "status_raw": "◯",
      "note_raw": "業務委託または契約社員",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "6798406144d0",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13440,12 +13467,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13463,20 +13490,20 @@
      "kind": "官網",
      "target_hint": "不分",
      "browser": false,
-     "status": "200",
+     "status": "RemoteProtocolError",
      "method": "static",
-     "ok": true,
+     "ok": false,
      "manual": false,
-     "fails": 0,
+     "fails": 1,
      "last_ok": "2026-12-22 03:57"
     }
    ],
    "tier": "元請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
-   "error": "",
-   "error_kind": "",
+   "error": "所有網址都抓不到，沿用上次資料",
+   "error_kind": "fetch",
    "prompt_version": "5"
   },
   {
@@ -13496,12 +13523,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "",
    "error": "",
    "error_kind": "",
@@ -13524,7 +13551,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://sites.google.com/view/ll-anime/saiyo/animator",
@@ -13538,7 +13565,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://sites.google.com/view/ll-anime/mama_capacity",
@@ -13552,7 +13579,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -13577,7 +13604,7 @@
      "status_raw": "◯",
      "note_raw": "パートナーシップ契約",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "b5c8f3d98bdb",
      "source_kind": "官網",
@@ -13603,7 +13630,7 @@
      "status_raw": "◯",
      "note_raw": "パートナーシップ契約",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "5f05add1ac6f",
      "source_kind": "官網",
@@ -13629,7 +13656,7 @@
      "status_raw": "◯",
      "note_raw": "パートナーシップ契約",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "7c7f32678286",
      "source_kind": "官網",
@@ -13655,14 +13682,14 @@
      "status_raw": "◯",
      "note_raw": "パートナーシップ契約",
      "exp_years": null,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "af746235a901",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13685,12 +13712,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13713,7 +13740,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     },
     {
      "url": "https://www.rec-animation-factory.com/sakuga",
@@ -13727,12 +13754,12 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
    "jobs": [],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13755,7 +13782,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -13780,14 +13807,14 @@
      "status_raw": "✕",
      "note_raw": "募集已結束",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "3dff56dc7aa4",
      "source_kind": "官網",
      "first_seen": "2026-12-19 23:59"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 23:59",
    "error": "",
    "error_kind": "",
@@ -13810,7 +13837,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "下請（待確認）",
@@ -13835,14 +13862,14 @@
      "status_raw": "◯",
      "note_raw": "在宅作業可能",
      "exp_years": 2,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "f3944ecab84a",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
@@ -13865,7 +13892,7 @@
      "ok": true,
      "manual": false,
      "fails": 0,
-     "last_ok": "2026-12-22 03:57"
+     "last_ok": "2026-12-23 01:48"
     }
    ],
    "tier": "元請（待確認）",
@@ -13890,14 +13917,14 @@
      "status_raw": "◯",
      "note_raw": "正社員登用制度有",
      "exp_years": 0,
-     "last_verified": "2026-12-22 03:57",
+     "last_verified": "2026-12-23 01:48",
      "away": "",
      "key": "59456d8bded5",
      "source_kind": "官網",
      "first_seen": "2026-12-19 00:46"
     }
    ],
-   "checked_at": "2026-12-22 03:57",
+   "checked_at": "2026-12-23 01:48",
    "extracted_at": "2026-12-19 00:46",
    "error": "",
    "error_kind": "",
