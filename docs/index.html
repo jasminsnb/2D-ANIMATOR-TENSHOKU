@@ -35,6 +35,8 @@
   tr.detail td { background:var(--hl); font-size:13px; }
   .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
   .tag { display:inline-block; font-size:11px; padding:0 6px; border:1px solid var(--line); border-radius:10px; color:var(--muted); margin-left:4px; }
+  #cross { border:1px solid var(--line); border-radius:8px; padding:10px 12px; margin:10px 0; }
+  #cross button { font:inherit; font-size:13px; color:var(--accent); background:none; border:1px solid var(--line); border-radius:14px; padding:4px 10px; margin:6px 6px 0 0; cursor:pointer; text-align:left; }
   .tag.new { border-color:var(--accent); color:var(--accent); }
   .tag.warn { border-color:var(--bad); color:var(--bad); }
   .status-✕ td { color:var(--muted); }
@@ -98,6 +100,7 @@
     <button data-kind="求人網站">求人網站上的招募</button>
   </div>
   <div class="sub" id="tabnote"></div>
+  <div id="cross" hidden></div>
   <div class="bar">
     <span class="count" id="count"></span>
     <select id="sort">
@@ -149,12 +152,12 @@ function checks(id,values){
 }
 const picked=id=>[...document.querySelectorAll(id+" input:checked")].map(i=>i.value);
 
-function filtered(){
+function filtered(kind=KIND){
   const role=picked("#f-role"),st=picked("#f-status"),tg=picked("#f-target"),ct=picked("#f-contract"),
     ln=picked("#f-line"),wh=picked("#f-where"),ti=picked("#f-tier"),pay=parseFloat($("#f-pay").value),ot=parseFloat($("#f-ot").value),ex=parseFloat($("#f-exp").value),exKn=$("#f-expkn").checked,
     payKnown=$("#f-paykn").checked,q=$("#f-q").value.trim().toLowerCase();
   let r=JOBS.filter(j=>role.includes(j.role)&&st.includes(j.status)&&tg.includes(j.target)&&ct.includes(j.contract)
-    &&j.source_kind===KIND
+    &&j.source_kind===kind
     &&wh.includes(j.away?"東京以外":"東京（含沒寫的）")
     &&ti.includes((j.tier||"").replace(/（待確認）/,"")||"未分類")
     &&(j.away||(j.lines.length===0?ln.includes("（不明）"):j.lines.some(l=>ln.includes(l))))
@@ -180,6 +183,7 @@ function render(){
     b.textContent=(b.dataset.kind==="官網"?"公司官網的招募":"求人網站上的招募")+`（${n}）`;
     b.classList.toggle("on",b.dataset.kind===KIND);});
   $("#tabnote").textContent=TABNOTE[KIND];
+  renderCross();
   let lastRole="";
   $("#rows").innerHTML=r.map(j=>{
     const isNew=j.first_seen.slice(0,10)>=recent, k=j.key;
@@ -207,6 +211,18 @@ function render(){
   }).join("");
 }
 
+// 官網分頁：同樣的篩選條件下，求人網站那邊有職缺的公司也列出來，免得以為沒收錄
+function renderCross(){
+  const by=new Map();
+  if(KIND==="官網") filtered("求人網站").filter(j=>j.status!=="✕").forEach(j=>{
+    if(!by.has(j.studio)) by.set(j.studio,new Set());
+    by.get(j.studio).add(j.role); });
+  $("#cross").hidden=!by.size;
+  $("#cross").innerHTML=by.size?`<b>這 ${by.size} 間在求人網站上有職缺</b><span class="sub">（點公司名看職缺）</span><br>`+
+    [...by].sort((a,b)=>a[0].localeCompare(b[0],"ja")).map(([n,roles])=>
+      `<button type="button" data-studio="${esc(n)}">${esc(n)}<span class="sub">　${esc([...roles].join("・"))}</span></button>`).join(""):"";
+}
+
 function toCSV(){
   const cols=[["studio","公司"],["role","職種"],["status","狀態"],["target","對象"],["age_limit","年齡上限"],["contract","契約"],
     ["pay_type","計酬"],["monthly_min_man","月收下限(萬)"],["fixed_overtime_hours","固定残業(h)"],["promotion_training","升格・研修"],
@@ -232,6 +248,8 @@ checks("#f-line",[...lines].sort((a,b)=>a.localeCompare(b,"ja")).concat("（不�
   $("#rows").addEventListener("click",e=>{const tr=e.target.closest("tr.job"); if(!tr)return;
     const k=tr.dataset.k; open.has(k)?open.delete(k):open.add(k); render();});
   $("#tabs").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b)return; KIND=b.dataset.kind; open.clear(); render();});
+  $("#cross").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b)return;
+    KIND="求人網站"; open.clear(); $("#f-q").value=b.dataset.studio; render(); $("#tabs").scrollIntoView({block:"start"});});
   $("#reset").onclick=()=>location.reload(); $("#csv").onclick=toCSV;
 
   $("#nojobs").innerHTML=d.studios.filter(s=>s.jobs.length===0&&s.sources.some(x=>x.ok)&&!s.error)
