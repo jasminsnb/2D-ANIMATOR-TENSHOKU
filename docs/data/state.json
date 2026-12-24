@@ -1,7 +1,7 @@
 {
  "https://yostar-pictures.co.jp/recruit/detail/animator/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d2ba67733e4451cbb0e8e10e10e835f6597d2a7e40464f719a8e3912accb9dc3",
   "ex_fp": "d2ba67733e4451cbb0e8e10e10e835f6597d2a7e40464f719a8e3912accb9dc3",
@@ -10,7 +10,7 @@
  },
  "https://actas-inc.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "126deb9f4ad23fdc6e409f1b451ecc59ec361d59f8a57a3eb944b22612a27f21",
   "ex_fp": "126deb9f4ad23fdc6e409f1b451ecc59ec361d59f8a57a3eb944b22612a27f21",
@@ -19,7 +19,7 @@
  },
  "https://lidenfilms.jp/recruit/midcareer/multiple-drawing/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "88c3007877f3ba87381b6bf371fc13dd6128c58b89644bbda4a6993687d911a4",
   "ex_fp": "88c3007877f3ba87381b6bf371fc13dd6128c58b89644bbda4a6993687d911a4",
@@ -32,7 +32,7 @@
  },
  "https://lay-duce.co.jp/category/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "3de67010228b22c44ecfd8e4f3f7f91bbf023ff821cbd8e7f03858be4cc3523b",
   "ex_fp": "3de67010228b22c44ecfd8e4f3f7f91bbf023ff821cbd8e7f03858be4cc3523b",
@@ -40,7 +40,7 @@
   "ex_pv": "5"
  },
  "https://en-gage.net/lay-duce/work_6515871/": {
-  "fails": 2,
+  "fails": 3,
   "last_ok": "2026-12-22 03:57",
   "status": "robots.txt 不允許自動抓取",
   "fp": "a67153c4ed334433cbc7f942b336d456d5b726397457373f0b6c7b88cdb1659e",
@@ -49,7 +49,7 @@
   "ex_pv": "5"
  },
  "https://en-gage.net/lay-duce/": {
-  "fails": 2,
+  "fails": 3,
   "last_ok": "2026-12-22 03:57",
   "status": "robots.txt 不允許自動抓取",
   "fp": "2088b4d2ef603cd3de8f3c24151e39770394e16ca9b44849ccabc9d11b31e0bc",
@@ -59,7 +59,7 @@
  },
  "https://tatsunoko.co.jp/recruit/career/career2": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "34f55b3f7fc8cd58ba9693581a845d233ef455358356547cab77e903e0a90ad4",
   "ex_fp": "34f55b3f7fc8cd58ba9693581a845d233ef455358356547cab77e903e0a90ad4",
@@ -68,7 +68,7 @@
  },
  "https://davidproduction.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2226769109e37b1ab8d8a4c83c4a15770026ef406691e37f6e68d2170c60343c",
   "ex_fp": "2226769109e37b1ab8d8a4c83c4a15770026ef406691e37f6e68d2170c60343c",
@@ -77,7 +77,7 @@
  },
  "https://hibari-group.jp/recruit/st-hibari/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d644bdd4ef187b4049cab11a7b8cf7c0fca6eee617a10e3412faf1842edccf83",
   "ex_fp": "d644bdd4ef187b4049cab11a7b8cf7c0fca6eee617a10e3412faf1842edccf83",
@@ -87,7 +87,7 @@
  },
  "https://www.mappa.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7de3c6f379118ba439279324dc25bddafb8a66d9aac7dbcf06c87e5029bee7c7",
   "ex_fp": "7de3c6f379118ba439279324dc25bddafb8a66d9aac7dbcf06c87e5029bee7c7",
@@ -100,7 +100,7 @@
  },
  "https://www.bugfilms.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "1f89e7c161178b9e0b562ca3430e5500219abecda43275b4629f560f60c1bbf7",
   "ex_fp": "1f89e7c161178b9e0b562ca3430e5500219abecda43275b4629f560f60c1bbf7",
@@ -109,7 +109,7 @@
  },
  "https://genostudio.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b81eada4d167ab722536735c83fa22e8fc9a6dae5f8b5405e62fe401bbd28594",
   "ex_fp": "b81eada4d167ab722536735c83fa22e8fc9a6dae5f8b5405e62fe401bbd28594",
@@ -118,7 +118,7 @@
  },
  "https://hrmos.co/pages/twinengine/jobs/03_01_02_02": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "286bf17af0a5b195883d1b3608de05a7a7f9449a42431954ab4374a5f8de74b2",
   "ex_fp": "286bf17af0a5b195883d1b3608de05a7a7f9449a42431954ab4374a5f8de74b2",
@@ -127,7 +127,7 @@
  },
  "https://studio-m2.net/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f46dca1a4483840177f8d9a226b3989abb2542efa718b35ee6805c4610f9b83d",
   "ex_fp": "f46dca1a4483840177f8d9a226b3989abb2542efa718b35ee6805c4610f9b83d",
@@ -140,7 +140,7 @@
  },
  "https://e-h-pro.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "480af46861a2da40f6e8858addfa07d6b50443985a34e658e8bb96723a2514b5",
   "ex_fp": "480af46861a2da40f6e8858addfa07d6b50443985a34e658e8bb96723a2514b5",
@@ -149,7 +149,7 @@
  },
  "https://kinemacitrus.biz/recruit_new/entry/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "8b142e265036a0def3641f8d6675f8aea3d1636bb5d2615e43f2b0ad971fbfaa",
   "ex_fp": "8b142e265036a0def3641f8d6675f8aea3d1636bb5d2615e43f2b0ad971fbfaa",
@@ -157,7 +157,7 @@
   "ex_pv": "5"
  },
  "https://en-gage.net/kinemacitrus_jobs/work_3182389": {
-  "fails": 2,
+  "fails": 3,
   "last_ok": "2026-12-22 03:57",
   "status": "robots.txt 不允許自動抓取",
   "fp": "b3e146d0d02b534f40ea5da835b382e109ffc836c82b2af30b929968dce98fe5",
@@ -167,7 +167,7 @@
  },
  "https://group.kadokawa.co.jp/recruit/anime-studio/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "00a47487b4d64fb214e53764d62c4ca593ebb5c38589200680bf7cfaaa9ea56c",
   "ex_fp": "00a47487b4d64fb214e53764d62c4ca593ebb5c38589200680bf7cfaaa9ea56c",
@@ -176,7 +176,7 @@
  },
  "https://www.feel-ing.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "4028c6a90a4093af8053807e2087977038c820fd7497667c1676e396532f99e2",
   "ex_fp": "4028c6a90a4093af8053807e2087977038c820fd7497667c1676e396532f99e2",
@@ -185,7 +185,7 @@
  },
  "https://ca-animation-recruit.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "eadd0aa13bf5f8b7bb265f9b4c8658f186449e9d3b3e68896ead345b815790a6",
   "ex_fp": "eadd0aa13bf5f8b7bb265f9b4c8658f186449e9d3b3e68896ead345b815790a6",
@@ -194,7 +194,7 @@
  },
  "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_08": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "9478957180a8a0866a529c526f6f549418f58431608a5973d860af374811b1d4",
   "ex_fp": "9478957180a8a0866a529c526f6f549418f58431608a5973d860af374811b1d4",
@@ -203,7 +203,7 @@
  },
  "https://hrmos.co/pages/cyberagent-group/jobs/Kurm_14": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "1d649d30861536849207bb7bedaaca8ede66dbe1ea6064cfc4f223ed3efe6acc",
   "ex_fp": "1d649d30861536849207bb7bedaaca8ede66dbe1ea6064cfc4f223ed3efe6acc",
@@ -212,7 +212,7 @@
  },
  "https://hrmos.co/pages/cyberagent-group/jobs/155777_08": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "9593ce0b9c0333fe57dcdace7c746519a13c864c7f8aac63b4395155c1ca18a9",
   "ex_fp": "9593ce0b9c0333fe57dcdace7c746519a13c864c7f8aac63b4395155c1ca18a9",
@@ -221,16 +221,16 @@
  },
  "https://directscout.recruit.co.jp/job_descriptions/12333586": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
-  "fp": "40048a2dc983ce8f732b67ad2f6bb88ebc6e5080e381786b2f324f6c68f5f6cb",
-  "ex_fp": "40048a2dc983ce8f732b67ad2f6bb88ebc6e5080e381786b2f324f6c68f5f6cb",
+  "fp": "4cb4ad58aa15ef82ef864025c72f01b9693ef2e384586968d0ce24a019b4cad3",
+  "ex_fp": "4cb4ad58aa15ef82ef864025c72f01b9693ef2e384586968d0ce24a019b4cad3",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "ex_pv": "5"
  },
  "https://passione-anime.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "14c990f7eb25a9a290f47c89135ea966cddb83c8cd03f0ff78b5a690db0d2d80",
   "ex_fp": "14c990f7eb25a9a290f47c89135ea966cddb83c8cd03f0ff78b5a690db0d2d80",
@@ -239,7 +239,7 @@
  },
  "https://madhouse.co.jp/recruit/requirements/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "e30e1677fa3143a76d092e26b2226f106d104b93c5491a6f61b13e1c4723eac4",
   "ex_fp": "e30e1677fa3143a76d092e26b2226f106d104b93c5491a6f61b13e1c4723eac4",
@@ -248,7 +248,7 @@
  },
  "https://sciencesaru.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b72369467e55766dc32e513ffb1bae8d47a0e1656e48b9598ee1a170b8099276",
   "ex_fp": "b72369467e55766dc32e513ffb1bae8d47a0e1656e48b9598ee1a170b8099276",
@@ -258,7 +258,7 @@
  "https://nutinc.jp/recruit.html": {
   "fails": 0,
   "status": "200（筆電代抓 2026-12-23）",
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "fp": "e1a21b2356a6da910168f6766bce85297d4b5f06504961dd282a162fbe57723c",
   "ex_fp": "e1a21b2356a6da910168f6766bce85297d4b5f06504961dd282a162fbe57723c",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -268,7 +268,7 @@
  "http://www.brainsbase.co.jp/job/sakuga/": {
   "fails": 0,
   "status": "200",
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "fp": "43d619a45028d5f8c356cc90e7607c3ab4c31a565db612fbc219a6d3a296c6a4",
   "ex_fp": "43d619a45028d5f8c356cc90e7607c3ab4c31a565db612fbc219a6d3a296c6a4",
   "ex_dl": "135a65c2272a6f586108edc6466120a0ef3dc00849ca966bb3a7cdb4219a36c4",
@@ -278,7 +278,7 @@
  "http://www.encouragefilms.com/recruit.html": {
   "fails": 0,
   "status": "200",
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "fp": "14918bf5175c851874e9e28d503867dfda4b61db64d9c0f12dba08858a55f471",
   "ex_fp": "14918bf5175c851874e9e28d503867dfda4b61db64d9c0f12dba08858a55f471",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -287,7 +287,7 @@
  },
  "https://ufotable-recruit.snar.jp/index.aspx": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "28d43be9afc7dfddb26cc6222ffb2cd67d1eaabf88f3b5e5c14fd44fe440f77c",
   "ex_fp": "28d43be9afc7dfddb26cc6222ffb2cd67d1eaabf88f3b5e5c14fd44fe440f77c",
@@ -296,7 +296,7 @@
  },
  "https://www.tms-e.co.jp/company/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "e8a54568609a4db0e4fc2971524d3daaf5bde5afed9ba693f22af1cb25a6c4f6",
   "ex_fp": "e8a54568609a4db0e4fc2971524d3daaf5bde5afed9ba693f22af1cb25a6c4f6",
@@ -305,7 +305,7 @@
  },
  "https://www.production-ig.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "1748b7d52210f1d259a67b1f2a10c911efd6582cc182d25ea2d67007cf014eb8",
   "ex_fp": "1748b7d52210f1d259a67b1f2a10c911efd6582cc182d25ea2d67007cf014eb8",
@@ -314,7 +314,7 @@
  },
  "https://www.production-ig.co.jp/recruit/graduates": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "35b0afb76dcc7dbf8623f5723d085bb74286f6adc4a08ed8e42e80c556803f8e",
   "ex_fp": "35b0afb76dcc7dbf8623f5723d085bb74286f6adc4a08ed8e42e80c556803f8e",
@@ -324,7 +324,7 @@
  },
  "https://www.bones.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "080d15b8cad86ed6aa055a30e3cbade5f6cb937d6e117d7793489b8d226862d0",
   "ex_fp": "080d15b8cad86ed6aa055a30e3cbade5f6cb937d6e117d7793489b8d226862d0",
@@ -333,7 +333,7 @@
  },
  "https://a1p.jp/recruit_cat_sub/drawin/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b6b546d861a849c2c6e57118b1d247d8dc9f0304a9919099e29f6e643ffaecec",
   "ex_fp": "b6b546d861a849c2c6e57118b1d247d8dc9f0304a9919099e29f6e643ffaecec",
@@ -341,13 +341,13 @@
   "ex_pv": "5"
  },
  "https://tenshoku.mynavi.jp/company/288309/joblist/": {
-  "fails": 13,
+  "fails": 14,
   "status": "robots.txt 不允許自動抓取",
   "last_ok": "2026-12-16 00:11"
  },
  "https://www.sunrise-inc.co.jp/sakuga/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "578d11644e7a3e87c887887e3f1cf45b3f08e384b4aa740ca926f3f8d32f6b07",
   "ex_fp": "578d11644e7a3e87c887887e3f1cf45b3f08e384b4aa740ca926f3f8d32f6b07",
@@ -356,7 +356,7 @@
  },
  "https://www.sunrise-inc.co.jp/animator/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "9be838ccc0edfacd982b030a8089b3a7258bc4b140f253c6f59811d53465d5d1",
   "ex_fp": "9be838ccc0edfacd982b030a8089b3a7258bc4b140f253c6f59811d53465d5d1",
@@ -365,7 +365,7 @@
  },
  "https://www.shaft-web.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "979b64ae2cea12ee8213c95d818027b23e146ac40019c644c964c8dba069c942",
   "ex_fp": "979b64ae2cea12ee8213c95d818027b23e146ac40019c644c964c8dba069c942",
@@ -374,7 +374,7 @@
  },
  "https://www.silverlink.co.jp/requirements/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5539ebc0dfec1a445abeb28fa3d198d7edd6be78cd7ce15ee57bf17a4fa81eb6",
   "ex_fp": "5539ebc0dfec1a445abeb28fa3d198d7edd6be78cd7ce15ee57bf17a4fa81eb6",
@@ -383,7 +383,7 @@
  },
  "https://8bit-studio.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "81768a9106ecb44598360c99d2c521092480d480b3a0561b4c2820d764a33393",
   "ex_fp": "81768a9106ecb44598360c99d2c521092480d480b3a0561b4c2820d764a33393",
@@ -392,7 +392,7 @@
  },
  "https://www.diomedea.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5d0bb72740b7a1d0189fc7d7a889fc311d9b3c9c550f9e3b5d296598ed649662",
   "ex_fp": "5d0bb72740b7a1d0189fc7d7a889fc311d9b3c9c550f9e3b5d296598ed649662",
@@ -401,7 +401,7 @@
  },
  "https://www.satelight.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "4acb047ccc5c21ca92e527eabea794865f8ec02b24add13e3bea07f7b4ca32de",
   "ex_fp": "4acb047ccc5c21ca92e527eabea794865f8ec02b24add13e3bea07f7b4ca32de",
@@ -409,7 +409,7 @@
   "ex_pv": "5"
  },
  "https://jcstaff.co.jp/kyujin/index.htm": {
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-21 00:15",
   "status": "robots.txt 暫時讀不到，這次先不抓",
   "fp": "d3fb97dbe86b83c67c895d2c14287df721616cc7070a2267d6797e4599e5f26d",
@@ -419,7 +419,7 @@
  },
  "https://pierrot.jp/employment_grad/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c388c3681ae2868e67c78689da3a194d3d5b816191faa07f17a6bdf063f1eea3",
   "ex_fp": "c388c3681ae2868e67c78689da3a194d3d5b816191faa07f17a6bdf063f1eea3",
@@ -429,7 +429,7 @@
  "https://st-bind.jp/recruit.html": {
   "fails": 0,
   "status": "200",
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "fp": "bf49e593dd4698ae8b6d3a1672a1713000cb74982da5436017fa5451d544f024",
   "ex_fp": "bf49e593dd4698ae8b6d3a1672a1713000cb74982da5436017fa5451d544f024",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -438,7 +438,7 @@
  },
  "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB%E6%A4%9C%E6%9F%BB%E4%B8%AD%E9%80%94%E6%8E%A1%E7%94%A8/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c6411ecd927018a57d0ab4026ffb51e06a952296b40c5416321e61fc9db5dc12",
   "ex_fp": "c6411ecd927018a57d0ab4026ffb51e06a952296b40c5416321e61fc9db5dc12",
@@ -447,7 +447,7 @@
  },
  "https://w-fox.co.jp/recruit/%E7%A4%BE%E5%93%A1%E5%8B%95%E7%94%BB2025%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ef140c4577eb27c7804e1cead3c3ff18c29e14ea9966d0fe5b2679857e5f0c97",
   "ex_fp": "ef140c4577eb27c7804e1cead3c3ff18c29e14ea9966d0fe5b2679857e5f0c97",
@@ -456,7 +456,7 @@
  },
  "https://cloverworks.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "8476cbf6424e923d613a6f08be66df46ef685e5d1f44b0e398e55307512e2a98",
   "ex_fp": "8476cbf6424e923d613a6f08be66df46ef685e5d1f44b0e398e55307512e2a98",
@@ -464,7 +464,7 @@
   "ex_pv": "5"
  },
  "https://en-gage.net/cloverworks_career/": {
-  "fails": 2,
+  "fails": 3,
   "last_ok": "2026-12-22 03:57",
   "status": "robots.txt 不允許自動抓取",
   "fp": "ac8146bf8dac0f8208db5f4dad292626b8db2b7efbe4e2bfc22e750a1638dc4d",
@@ -474,7 +474,7 @@
  },
  "https://drive-music.jp/career_job_details": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "77c2b590896018ab531372019d837156d95d7314b000a3444d4c5ae365a1906e",
   "ex_fp": "77c2b590896018ab531372019d837156d95d7314b000a3444d4c5ae365a1906e",
@@ -484,7 +484,7 @@
  "https://qzil.la/join/": {
   "fails": 0,
   "status": "200",
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "fp": "25a9894950e46152e009aef2126caaf3ea57d7061f3207d03d84ded05e8e029a",
   "ex_fp": "25a9894950e46152e009aef2126caaf3ea57d7061f3207d03d84ded05e8e029a",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -492,7 +492,7 @@
  },
  "https://recruit.witstudio.co.jp/job/job-11": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "95c942010c072754f968a0d8afb0812b13892cad024b9180f418e062cda8fa1d",
   "ex_fp": "95c942010c072754f968a0d8afb0812b13892cad024b9180f418e062cda8fa1d",
@@ -501,7 +501,7 @@
  },
  "https://recruit.witstudio.co.jp/job/job-12": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ac339a57c9f52b411253504b945ed359e33ebd07c17d314ae8baab4f866867e1",
   "ex_fp": "ac339a57c9f52b411253504b945ed359e33ebd07c17d314ae8baab4f866867e1",
@@ -510,7 +510,7 @@
  },
  "https://mahofilm.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c71a0baff136307357e50bbd2d43c1341c839a8c41a441bc35411b042347ceb7",
   "ex_fp": "c71a0baff136307357e50bbd2d43c1341c839a8c41a441bc35411b042347ceb7",
@@ -519,7 +519,7 @@
  },
  "https://herp.careers/careers/companies/andent2026/jobs": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5f8f32f3861237fbcab13b9360f7a80134549f6adced7a8c9494b61e05b019ac",
   "ex_fp": "5f8f32f3861237fbcab13b9360f7a80134549f6adced7a8c9494b61e05b019ac",
@@ -528,7 +528,7 @@
  },
  "https://arvo-animation.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "dcc136e78db1aa9da2a2b29654349fb4c6bb5bd32e99cee2c444e3e57535a738",
   "ex_fp": "dcc136e78db1aa9da2a2b29654349fb4c6bb5bd32e99cee2c444e3e57535a738",
@@ -537,7 +537,7 @@
  },
  "https://www.dogakobo.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "50eb63764bfdb588c1b313f5ce4b7eff206317f6f2c05a5c2abc117d7bf7b66a",
   "ex_fp": "50eb63764bfdb588c1b313f5ce4b7eff206317f6f2c05a5c2abc117d7bf7b66a",
@@ -546,7 +546,7 @@
  },
  "https://www.dogakobo.com/recruit/pdf/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC(2027%E6%96%B0%E5%8D%92).pdf": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0526a1895ecea8061a0e473e6171db624d5f50ba917c940b00a1d6b188cbc8e1",
   "ex_fp": "0526a1895ecea8061a0e473e6171db624d5f50ba917c940b00a1d6b188cbc8e1",
@@ -555,7 +555,7 @@
  },
  "https://colorido.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "860dbc5293e8c89cb5c34f65b6ebbb78d5fa2918f1e5c7e507b3eb3198cd358e",
   "ex_fp": "860dbc5293e8c89cb5c34f65b6ebbb78d5fa2918f1e5c7e507b3eb3198cd358e",
@@ -564,7 +564,7 @@
  },
  "https://www.cwfilms.jp/hr/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0518c216dcf66a4a87ee66439582fd0ff1c1f00af4510a29efc5b3c41cf9b272",
   "ex_fp": "0518c216dcf66a4a87ee66439582fd0ff1c1f00af4510a29efc5b3c41cf9b272",
@@ -573,7 +573,7 @@
  },
  "https://trigger-recruit.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "a9a38687965072eae74799338b5f30c06ca742e17d58ef280a6207e04e1d5ee5",
   "ex_fp": "a9a38687965072eae74799338b5f30c06ca742e17d58ef280a6207e04e1d5ee5",
@@ -583,7 +583,7 @@
  "https://ajiado.co.jp/recruit": {
   "fails": 0,
   "status": "200",
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "fp": "e55855acc76fb6b921deec93723967b811f87ea8b0b6c3a8a9cb042c300eb494",
   "ex_fp": "e55855acc76fb6b921deec93723967b811f87ea8b0b6c3a8a9cb042c300eb494",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -591,7 +591,7 @@
  },
  "https://synergy-sp.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0eb0dec6de613010b4384df0d28d5d1157afe4c8fa66644014bff82e43a76e51",
   "ex_fp": "0eb0dec6de613010b4384df0d28d5d1157afe4c8fa66644014bff82e43a76e51",
@@ -601,7 +601,7 @@
  },
  "https://zerog2.jp/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b7680a0221631c4dfc341b675acb6922b727f6b9daa115331917097183493382",
   "ex_fp": "b7680a0221631c4dfc341b675acb6922b727f6b9daa115331917097183493382",
@@ -611,7 +611,7 @@
  },
  "https://project-no9.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "af181f956bd4eb128a0304d3e5cbf47737787a77ec2816d946d8d010b37f35cc",
   "ex_fp": "af181f956bd4eb128a0304d3e5cbf47737787a77ec2816d946d8d010b37f35cc",
@@ -620,7 +620,7 @@
  },
  "https://geekpictures.co.jp/jp/geektoys/topics/20661/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ded88566e0d1d54987d13ba586ef08a5c360db6a8e2b63832990fa4a757e0987",
   "ex_fp": "ded88566e0d1d54987d13ba586ef08a5c360db6a8e2b63832990fa4a757e0987",
@@ -630,7 +630,7 @@
  },
  "https://st-kai.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ff144aee96c17e31cc9618ab5b3fc80c0933a03deec098211bd2229e88e30b96",
   "ex_fp": "ff144aee96c17e31cc9618ab5b3fc80c0933a03deec098211bd2229e88e30b96",
@@ -639,7 +639,7 @@
  },
  "https://www.olm.co.jp/careers": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "97e4c595ab1c7f59f613045e381effa1c15b4ea946451fd7c61ae5d0f781aa3b",
   "ex_fp": "97e4c595ab1c7f59f613045e381effa1c15b4ea946451fd7c61ae5d0f781aa3b",
@@ -649,7 +649,7 @@
  },
  "https://www.olm.co.jp/new-graduate": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "83c32f3dbc357308217a8470f209e115a353718135f00184635c10a42f4aabf2",
   "ex_fp": "83c32f3dbc357308217a8470f209e115a353718135f00184635c10a42f4aabf2",
@@ -659,7 +659,7 @@
  },
  "https://shin-ei-animation.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f457ac0a3a1346600c1bca665845691bc280bb973fe6b992485e70d6acbaff9a",
   "ex_fp": "f457ac0a3a1346600c1bca665845691bc280bb973fe6b992485e70d6acbaff9a",
@@ -668,7 +668,7 @@
  },
  "https://www.nippon-animation.co.jp/recruit/career/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b9ac946fbe7a3e8a3267b97ebfb552c5754f17db6e624f6f98182336f49990bb",
   "ex_fp": "b9ac946fbe7a3e8a3267b97ebfb552c5754f17db6e624f6f98182336f49990bb",
@@ -678,7 +678,7 @@
  },
  "https://www.nippon-animation.co.jp/recruit/newgrad/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "a7e8f7a790585176370aae200517a373f2724514b1c302e7733719215dbf1d83",
   "ex_fp": "a7e8f7a790585176370aae200517a373f2724514b1c302e7733719215dbf1d83",
@@ -688,7 +688,7 @@
  },
  "https://tezuka.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "87a970852eed67228e5fc02a7cadc44c56aee9d0680c38b35e970a7530894646",
   "ex_fp": "87a970852eed67228e5fc02a7cadc44c56aee9d0680c38b35e970a7530894646",
@@ -698,7 +698,7 @@
  },
  "https://corp.toei-anim.co.jp/ja/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5be50a5373b8ed35e8cdf653313c346552f8246800547a283b52a8898546596c",
   "ex_fp": "5be50a5373b8ed35e8cdf653313c346552f8246800547a283b52a8898546596c",
@@ -706,9 +706,9 @@
   "ex_pv": "5"
  },
  "https://studiochizu.jp/recruit/": {
-  "fails": 0,
+  "fails": 1,
   "last_ok": "2026-12-24 01:39",
-  "status": "200",
+  "status": "robots.txt 暫時讀不到，這次先不抓",
   "fp": "28d3e48aae595742a816180d37eb58a1deabad20b2afe6798282693776a76d8d",
   "ex_fp": "28d3e48aae595742a816180d37eb58a1deabad20b2afe6798282693776a76d8d",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -717,7 +717,7 @@
  },
  "https://www.felixfilm.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0c47e32d42d020c4d3be108ad811b7fa5809baf78bcb0ec71eb7cf8a2f87f419",
   "ex_fp": "0c47e32d42d020c4d3be108ad811b7fa5809baf78bcb0ec71eb7cf8a2f87f419",
@@ -728,7 +728,7 @@
  "https://www.c2c2009.com/recruit/": {
   "fails": 0,
   "status": "200（筆電代抓 2026-12-23）",
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "fp": "742b3223e44e08e8f1a8dbc6a0e18c286a9ab40d2dc7ae21a25513c9d0b1e63b",
   "ex_fp": "742b3223e44e08e8f1a8dbc6a0e18c286a9ab40d2dc7ae21a25513c9d0b1e63b",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -737,7 +737,7 @@
  },
  "http://www.asread.net/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "44a0793a1a14cb6522bc14ebff03f52f2ec14b2e04bed5237838b23d6788ae0f",
   "ex_fp": "44a0793a1a14cb6522bc14ebff03f52f2ec14b2e04bed5237838b23d6788ae0f",
@@ -747,7 +747,7 @@
  },
  "https://www.makaria.biz/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0451e3581a9761d59a311fcf54e86c2ab07c5ff32526ac8a80c040adc9b23fef",
   "ex_fp": "0451e3581a9761d59a311fcf54e86c2ab07c5ff32526ac8a80c040adc9b23fef",
@@ -756,7 +756,7 @@
  },
  "https://troyca.co.jp/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "036ab97c87d0af396bc2ef396f2f40c31438885d114a9c2c3425e1dd59f7fc0e",
   "ex_fp": "036ab97c87d0af396bc2ef396f2f40c31438885d114a9c2c3425e1dd59f7fc0e",
@@ -766,7 +766,7 @@
  },
  "https://www.gokumi.co.jp/animation": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "1fbfe3d4c438d2f0c81f802881421c6857867bc620744765da7f52738c489db4",
   "ex_fp": "1fbfe3d4c438d2f0c81f802881421c6857867bc620744765da7f52738c489db4",
@@ -775,7 +775,7 @@
  },
  "https://www.scooterfilms.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "fa12e879883134e98e7e17cc9ae588c0180746e4bb5d15616a4aa3c32c36f204",
   "ex_fp": "fa12e879883134e98e7e17cc9ae588c0180746e4bb5d15616a4aa3c32c36f204",
@@ -784,7 +784,7 @@
  },
  "https://www.studio-kafka.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "8944677d93c863d2b38f6bf5e16348bafee605c57569d8b6dda0ce0ae6300045",
   "ex_fp": "8944677d93c863d2b38f6bf5e16348bafee605c57569d8b6dda0ce0ae6300045",
@@ -793,7 +793,7 @@
  },
  "https://www.as-nagomi.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d4cabcfdd1756fff6fa4d5b594eecc76239d7254ae3fa14760693315d1060bf5",
   "ex_fp": "d4cabcfdd1756fff6fa4d5b594eecc76239d7254ae3fa14760693315d1060bf5",
@@ -803,10 +803,10 @@
  },
  "https://www.st-outline.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
-  "fp": "bdd23dfc71bbf60bd227c6a2186dab0469978f75e88d8baeeeb22f3f4af5b95b",
-  "ex_fp": "bdd23dfc71bbf60bd227c6a2186dab0469978f75e88d8baeeeb22f3f4af5b95b",
+  "fp": "d9a1e3a0fc1b2708ba38fedc5b605511518a96c365ae0c871718a41061001198",
+  "ex_fp": "d9a1e3a0fc1b2708ba38fedc5b605511518a96c365ae0c871718a41061001198",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "ex_pv": "5"
  },
@@ -857,26 +857,6 @@
     "miss": 0,
     "why": "【新卒/中途採用募集中】 09月04日 CATEGORY: recruit 現在Lay-duceでは組織体制の強化のため下記職種で採用を行っています。業界・職種",
     "fails": 0,
-    "art": true
-   },
-   "https://en-gage.net/lay-duce/work_1512894/?via_recruit_page=1": {
-    "from": "https://en-gage.net/lay-duce/",
-    "kind": "求人網站",
-    "depth": 1,
-    "found": "2026-12-16 00:56",
-    "miss": 0,
-    "why": "社員アニメーター/レイアウト＆原画【技術向上しながら社会人として成長したい方】 月給 225,000円～ 東京都中野区 10:00～19:00 最終更新日：20",
-    "fails": 2,
-    "art": true
-   },
-   "https://en-gage.net/lay-duce/work_5285864/?via_recruit_page=1": {
-    "from": "https://en-gage.net/lay-duce/",
-    "kind": "求人網站",
-    "depth": 1,
-    "found": "2026-12-16 00:56",
-    "miss": 0,
-    "why": "アニメーター/レイアウト＆原画【拘束または単価希望者】 月給 200,000円～ フルリモート（完全在宅） 最終更新日：2025/5/22 | アニメーター/レ",
-    "fails": 2,
     "art": true
    }
   },
@@ -941,18 +921,7 @@
   },
   "スタジオM2": {},
   "E&H production": {},
-  "キネマシトラス": {
-   "https://en-gage.net/kinemacitrus_jobs/": {
-    "from": "https://en-gage.net/kinemacitrus_jobs/work_3182389",
-    "kind": "求人網站",
-    "depth": 1,
-    "found": "2026-12-16 00:56",
-    "miss": 0,
-    "why": "株式会社キネマシトラスの採用・求人 | 株式会社キネマシトラスの採用・求人 【経験者募集】アニメーター（作画）募集／月額報酬制",
-    "fails": 2,
-    "art": false
-   }
-  },
+  "キネマシトラス": {},
   "feel.": {},
   "Studio Kurm": {
    "https://hrmos.co/pages/cyberagent-group/jobs": {
@@ -1101,48 +1070,7 @@
   },
   "MAHO FILM": {},
   "ANDENT": {},
-  "アルボアニメーション": {
-   "https://en-gage.net/arvo-animation_saiyo/": {
-    "from": "https://arvo-animation.co.jp/recruit/",
-    "kind": "求人網站",
-    "depth": 1,
-    "found": "2026-12-16 00:56",
-    "miss": 0,
-    "why": "採用特設サイト（外部サイトに移動します） | 株式会社アルボアニメーションでは、一緒に働いていただける新しいスタッフを募集しております。 弊社採用特設サイトにて",
-    "fails": 2,
-    "art": false
-   },
-   "https://en-gage.net/arvo-animation_saiyo/work_3888127/?via_recruit_page=1": {
-    "from": "https://en-gage.net/arvo-animation_saiyo/",
-    "kind": "求人網站",
-    "depth": 2,
-    "found": "2026-12-16 00:56",
-    "miss": 0,
-    "why": "【27年3月卒／中途】デジタルアニメータースタッフ（千葉スタジオ） 完全成果報酬※契約から3カ月間は10万円/月の固定報酬となります※3カ月経過後は月額固定報酬",
-    "fails": 2,
-    "art": true
-   },
-   "https://en-gage.net/arvo-animation_saiyo/work_3888124/?via_recruit_page=1": {
-    "from": "https://en-gage.net/arvo-animation_saiyo/",
-    "kind": "求人網站",
-    "depth": 2,
-    "found": "2026-12-16 00:56",
-    "miss": 0,
-    "why": "【27年3月卒／中途】デジタルアニメータースタッフ（山形スタジオ） 完全成果報酬※契約から3カ月間は10万円/月の固定報酬となります※3カ月経過後は月額固定報酬",
-    "fails": 2,
-    "art": true
-   },
-   "https://en-gage.net/arvo-animation_saiyo/work_3880982/?via_recruit_page=1": {
-    "from": "https://en-gage.net/arvo-animation_saiyo/",
-    "kind": "求人網站",
-    "depth": 2,
-    "found": "2026-12-16 00:56",
-    "miss": 0,
-    "why": "【27年3月卒／中途】デジタルアニメータースタッフ（東京スタジオ） 完全成果報酬※契約から3カ月間は10万円/月の固定報酬となります※3カ月経過後は月額固定報酬",
-    "fails": 2,
-    "art": true
-   }
-  },
+  "アルボアニメーション": {},
   "動画工房": {},
   "スタジオコロリド": {},
   "CoMix Wave Films": {},
@@ -1739,7 +1667,7 @@
     "found": "2026-12-24 01:39",
     "miss": 0,
     "why": "Recruite | ",
-    "fails": 1
+    "fails": 2
    }
   },
   "ENGI": {},
@@ -1815,7 +1743,7 @@
     "found": "2026-12-17 13:30",
     "miss": 0,
     "why": "動画マンを募集しております | 動画マンを募集しております〔2024年11月11日〕",
-    "fails": 1,
+    "fails": 0,
     "art": true
    }
   },
@@ -1961,38 +1889,7 @@
   "anchor（旧ixtl）": {},
   "Unstable": {},
   "ABCアニメーション": {},
-  "エゴ・ワン": {
-   "https://en-gage.net/ego-one_saiyo/": {
-    "from": "https://www.ego-one.jp/recruit/",
-    "kind": "求人網站",
-    "depth": 1,
-    "found": "2026-12-17 23:03",
-    "miss": 0,
-    "why": "中途・アルバイト採用はこちらから | Job category 募集職種 現在募集中の職種はこちらになります。応募の際、複数の職種を希望されても構いません。 熱",
-    "fails": 2,
-    "art": false
-   },
-   "https://en-gage.net/ego-one_saiyo/work_18413657/?via_recruit_page=1": {
-    "from": "https://en-gage.net/ego-one_saiyo/",
-    "kind": "求人網站",
-    "depth": 2,
-    "found": "2026-12-17 23:03",
-    "miss": 0,
-    "why": "【正社員】演出から関われる原画アニメーター/OP・MV・ゲーム・CM制作/実務経験必須 年俸 5,000,000円～8,000,000円 東京都千代田区 最終更",
-    "fails": 2,
-    "art": true
-   },
-   "https://en-gage.net/ego-one_saiyo/work_18418622/?via_recruit_page=1": {
-    "from": "https://en-gage.net/ego-one_saiyo/",
-    "kind": "求人網站",
-    "depth": 2,
-    "found": "2026-12-17 23:03",
-    "miss": 0,
-    "why": "演出から関われる原画アニメーター/OP・MV・ゲーム・CM制作/実務経験必須 年俸 5,000,000円～8,000,000円 東京都千代田区 最終更新日：20",
-    "fails": 2,
-    "art": true
-   }
-  },
+  "エゴ・ワン": {},
   "S.o.K": {},
   "X10": {},
   "ENISHIYA": {
@@ -2150,18 +2047,7 @@
   },
   "スタジオfu": {},
   "スタジオプラセボ": {},
-  "スタジオマスケット": {
-   "https://en-gage.net/massket_saiyo/work_15367548/?via_recruit_page=1&banner=1": {
-    "from": "https://en-gage.net/massket_saiyo/?banner=1",
-    "kind": "求人網站",
-    "depth": 1,
-    "found": "2026-12-17 23:03",
-    "miss": 0,
-    "why": "★新卒採用(令和9年卒) 本気のものづくりに挑戦するデジタルアニメーター募集！ 月給 220,000円～270,000円 東京都杉並区 13:00～22:00 ",
-    "fails": 2,
-    "art": true
-   }
-  },
+  "スタジオマスケット": {},
   "studio maf": {},
   "スタジオりぶら": {},
   "Staple Entertainment(ステイプルエンタテインメント)": {},
@@ -2195,17 +2081,7 @@
   "テディー": {},
   "天狗工房": {},
   "トマソン": {},
-  "Triple A": {
-   "https://arwrk.net/recruit/enwn0dcqnfdelsw": {
-    "from": "http://www.triplea-2002.com/works/index.html",
-    "kind": "求人網站",
-    "depth": 1,
-    "found": "2026-12-23 01:48",
-    "miss": 0,
-    "why": "採用情報 | ",
-    "fails": 2
-   }
-  },
+  "Triple A": {},
   "NOTHING NEW": {},
   "Pie in the sky": {
    "https://pieinthesky.jp/?recruit=recruit-3064": {
@@ -2372,11 +2248,28 @@
    }
   },
   "One's work": {},
-  "100studio": {}
+  "100studio": {},
+  "アウトリガー": {},
+  "ヴェイススタジオ": {},
+  "UWAN Pictures": {},
+  "京楽ピクチャーズ": {
+   "https://www.k-pic.co.jp/recruit/entry/?jcd=作画アニメーター": {
+    "from": "https://www.k-pic.co.jp/recruit/midcareer/animater/",
+    "kind": "官網",
+    "depth": 1,
+    "found": "2026-12-24 22:44",
+    "miss": 0,
+    "why": "中途採用エントリー 中途採用エントリー | ",
+    "fails": 0,
+    "art": true
+   }
+  },
+  "菁映社": {},
+  "アゼータ・ピクチャーズ": {}
  },
  "https://actas-inc.co.jp/recruit/%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e4%b8%ad%e9%80%94%e6%8e%a1%e7%94%a8%ef%bc%89/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "92539c54509862a160d2c61fc32fe7d94d448a808f09dcd26dd3b3df7d5b6dbe",
   "ex_fp": "92539c54509862a160d2c61fc32fe7d94d448a808f09dcd26dd3b3df7d5b6dbe",
@@ -2385,7 +2278,7 @@
  },
  "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%e3%80%91/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "add95a204cfb9a167955231f3036708cfa1fa2129853c3357750173f8c768a50",
   "ex_fp": "add95a204cfb9a167955231f3036708cfa1fa2129853c3357750173f8c768a50",
@@ -2394,7 +2287,7 @@
  },
  "https://actas-inc.co.jp/recruit/2027%e5%b9%b4%e5%ba%a6%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e5%8b%9f%e9%9b%86%e3%80%90%e3%82%a2%e3%83%8b%e3%83%a1%e3%83%bc%e3%82%bf%e3%83%bc%ef%bc%88%e5%a5%91%e7%b4%84%e7%a4%be%e5%93%a1%ef%bc%89/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "be33be03d5afc00b8f1f3085ae67a9fd22b93bd774c273d33d9a2b7c0ff17c5f",
   "ex_fp": "be33be03d5afc00b8f1f3085ae67a9fd22b93bd774c273d33d9a2b7c0ff17c5f",
@@ -2403,7 +2296,7 @@
  },
  "https://lay-duce.co.jp/1790/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "49e681ddf48fa876336e0f6559ae81a2c13a3ae6f7398f995eea96010fe2938c",
   "ex_fp": "49e681ddf48fa876336e0f6559ae81a2c13a3ae6f7398f995eea96010fe2938c",
@@ -2430,7 +2323,7 @@
  },
  "https://davidproduction.jp/recruit/job/?id=5": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2e38e35d9e51f1d468f48821ca44bbac9f4d713e879660c7bc356eaff235f3fc",
   "ex_fp": "2e38e35d9e51f1d468f48821ca44bbac9f4d713e879660c7bc356eaff235f3fc",
@@ -2439,7 +2332,7 @@
  },
  "https://davidproduction.jp/recruit/job/?id=6": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b518c79023a079ee57ab17e8f2afa35c8a8538020a81ff83b6dc23e45840accc",
   "ex_fp": "b518c79023a079ee57ab17e8f2afa35c8a8538020a81ff83b6dc23e45840accc",
@@ -2448,7 +2341,7 @@
  },
  "https://davidproduction.jp/recruit/job/?id=13": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0448707d47d72fa14fad35969351b0e775331b15256971193e4b7c02535adb12",
   "ex_fp": "0448707d47d72fa14fad35969351b0e775331b15256971193e4b7c02535adb12",
@@ -2457,7 +2350,7 @@
  },
  "https://hibari-group.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "469be03c844085d4523fb55df1a7676ae3ed03431b18aa92172df034787aeca3",
   "ex_fp": "469be03c844085d4523fb55df1a7676ae3ed03431b18aa92172df034787aeca3",
@@ -2472,7 +2365,7 @@
  },
  "https://hrmos.co/pages/cyberagent-group/jobs/155777_04": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "53eef51a98ad3c99ff559aa9bb5f43f834ed521db5e3b676b8b6fb6f1112dde6",
   "ex_fp": "53eef51a98ad3c99ff559aa9bb5f43f834ed521db5e3b676b8b6fb6f1112dde6",
@@ -2481,7 +2374,7 @@
  },
  "https://www.sunrise-inc.co.jp/sakuga/requirements.php": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "39e56d1c7d2e3f958cd42fe5799cf15b2edb753cc050233d208299611aa61a44",
   "ex_fp": "39e56d1c7d2e3f958cd42fe5799cf15b2edb753cc050233d208299611aa61a44",
@@ -2490,7 +2383,7 @@
  },
  "https://www.satelight.co.jp/recruit_category/mid_career/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "03d41337e5ec7f5afd0c3db99234ef32c9160bc21fe108d20ad9da1a1b073d74",
   "ex_fp": "03d41337e5ec7f5afd0c3db99234ef32c9160bc21fe108d20ad9da1a1b073d74",
@@ -2499,7 +2392,7 @@
  },
  "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb%e6%a4%9c%e6%9f%bb/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7839c20fd75d3a3be855010a48278ca1b8393adbc7457206f55a891acc6d7f3f",
   "ex_fp": "7839c20fd75d3a3be855010a48278ca1b8393adbc7457206f55a891acc6d7f3f",
@@ -2508,7 +2401,7 @@
  },
  "https://w-fox.co.jp/tag/%e5%8b%95%e7%94%bb/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "e8c9beff3b2236829b90fa8dd15ede29694967d48dcc943685fbf399c1b3edae",
   "ex_fp": "e8c9beff3b2236829b90fa8dd15ede29694967d48dcc943685fbf399c1b3edae",
@@ -2517,7 +2410,7 @@
  },
  "https://recruit.witstudio.co.jp/job/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "4d153ea29aff2f1a56891a88e79afb14ddadaa82a69bdba5e9ee6e30de5570d4",
   "ex_fp": "4d153ea29aff2f1a56891a88e79afb14ddadaa82a69bdba5e9ee6e30de5570d4",
@@ -2553,7 +2446,7 @@
  },
  "https://ajiado.co.jp/recruit/job/UaGgAfjG": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7c1021a116aa6d5b01779beff3ee70786e68ab7593fe2a2708418bbd1f0b4b53",
   "ex_fp": "7c1021a116aa6d5b01779beff3ee70786e68ab7593fe2a2708418bbd1f0b4b53",
@@ -2562,7 +2455,7 @@
  },
  "https://ajiado.co.jp/recruit/job/u5drltG0": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6bab3c67f2ac7f287a259cb550d198f6d09a2f364bc70a59b0a4a4cb7e0740f9",
   "ex_fp": "6bab3c67f2ac7f287a259cb550d198f6d09a2f364bc70a59b0a4a4cb7e0740f9",
@@ -2571,7 +2464,7 @@
  },
  "https://ajiado.co.jp/recruit/job/5g24bK3T": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "9c2537638f17791f48fb463e425a3ebc4fd1cc57a621db20260fa35aca38638a",
   "ex_fp": "9c2537638f17791f48fb463e425a3ebc4fd1cc57a621db20260fa35aca38638a",
@@ -2580,7 +2473,7 @@
  },
  "https://ajiado.co.jp/recruit/job/4R5S-s4U": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "a87f98132d69d9da74215a2ee24762ecc9f21659239be64c59c9cd91e89be5bc",
   "ex_fp": "a87f98132d69d9da74215a2ee24762ecc9f21659239be64c59c9cd91e89be5bc",
@@ -2589,7 +2482,7 @@
  },
  "https://ajiado.co.jp/recruit/job": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ff117cd5aedb236b0344b53ba46475f9703dd35a96707d5fa6c2be4c07d53ed2",
   "ex_fp": "ff117cd5aedb236b0344b53ba46475f9703dd35a96707d5fa6c2be4c07d53ed2",
@@ -2598,7 +2491,7 @@
  },
  "https://synergy-sp.com/recruit/sakuga/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "24ef5297e90d9db3103b170207aa043222524b7154fba413b87328847f810833",
   "ex_fp": "24ef5297e90d9db3103b170207aa043222524b7154fba413b87328847f810833",
@@ -2607,7 +2500,7 @@
  },
  "https://synergy-sp.com/recruit/sakuga_career/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d2c6d97a00f114f55cae61322d9fb65998de83fdbbc89fb2d6ff222a27157560",
   "ex_fp": "d2c6d97a00f114f55cae61322d9fb65998de83fdbbc89fb2d6ff222a27157560",
@@ -2616,7 +2509,7 @@
  },
  "https://www.nippon-animation.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "80af74262e6d9faf9c6bec2d5a305a9bcd559b275500e5b04d6666661c71fde2",
   "ex_fp": "80af74262e6d9faf9c6bec2d5a305a9bcd559b275500e5b04d6666661c71fde2",
@@ -2625,7 +2518,7 @@
  },
  "https://corp.toei-anim.co.jp/ja/recruit/mid-career_recruitment.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "684a98cf00b56e22e40d68dab1a3699d09cdec4f6beaa8f2d6c34ed3e0be2111",
   "ex_fp": "684a98cf00b56e22e40d68dab1a3699d09cdec4f6beaa8f2d6c34ed3e0be2111",
@@ -2634,7 +2527,7 @@
  },
  "https://corp.toei-anim.co.jp/ja/recruit_grad.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "56a1ed47e2b2bb20d9c6a04d34a95d0aee6bf9d15855115c8191224102502d0a",
   "ex_fp": "56a1ed47e2b2bb20d9c6a04d34a95d0aee6bf9d15855115c8191224102502d0a",
@@ -2643,7 +2536,7 @@
  },
  "https://www.felixfilm.co.jp/recruit/tokyo.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "a053fc066a7c2aad440d8e48c8c2be49db5539504c8907933386693ffae53dfd",
   "ex_fp": "a053fc066a7c2aad440d8e48c8c2be49db5539504c8907933386693ffae53dfd",
@@ -2652,7 +2545,7 @@
  },
  "https://www.felixfilm.co.jp/recruit/kobe.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "3c1167ec10393baef6f7ac5cf36ab849d4552e2c738c1a43efe96a4b6c920185",
   "ex_fp": "3c1167ec10393baef6f7ac5cf36ab849d4552e2c738c1a43efe96a4b6c920185",
@@ -2661,7 +2554,7 @@
  },
  "https://www.deen.co.jp/recruitlist": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b9073d13d78ebabe20eab5c3e709a3e30e8d63942a825dbcbbf18c32bd451a51",
   "ex_fp": "b9073d13d78ebabe20eab5c3e709a3e30e8d63942a825dbcbbf18c32bd451a51",
@@ -2670,7 +2563,7 @@
  },
  "https://www.deen.co.jp/recruitlist/midcareer-animater": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "03dbc172b9d74f41cfbf7d2c87c8f0080cdeb9c2cc82f5ecac7eacfaaa7dd19b",
   "ex_fp": "03dbc172b9d74f41cfbf7d2c87c8f0080cdeb9c2cc82f5ecac7eacfaaa7dd19b",
@@ -2679,7 +2572,7 @@
  },
  "https://www.graphinica.com/recruit/career.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d42d50558b60971d7b35b675ce75a06b0bd12413d75a37300f7eceb8ee2be267",
   "ex_fp": "d42d50558b60971d7b35b675ce75a06b0bd12413d75a37300f7eceb8ee2be267",
@@ -2688,7 +2581,7 @@
  },
  "https://www.graphinica.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "3c6d523409c14f6f6702620741b70513e53c39be3e9cac341113c0144081384b",
   "ex_fp": "3c6d523409c14f6f6702620741b70513e53c39be3e9cac341113c0144081384b",
@@ -2696,9 +2589,9 @@
   "ex_pv": "5"
  },
  "https://www.lapintrack.com/recruit.html": {
-  "fails": 1,
-  "last_ok": "2026-12-23 01:48",
-  "status": "robots.txt 暫時讀不到，這次先不抓",
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
   "fp": "95cf7d0b351acfed5f393da9071f1792e16a67c018c76da59e6a88b1f9fbf4d2",
   "ex_fp": "95cf7d0b351acfed5f393da9071f1792e16a67c018c76da59e6a88b1f9fbf4d2",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -2707,7 +2600,7 @@
  },
  "https://zexcs.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "4f0991dee59e2d5dbda00c874c87a316e2dfc191c7144d852c44577ffea5913f",
   "ex_fp": "4f0991dee59e2d5dbda00c874c87a316e2dfc191c7144d852c44577ffea5913f",
@@ -2717,7 +2610,7 @@
  },
  "https://www.st-signpost.co.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "4922534d1bb8f7bab562c6ba7393f43db11b61fe9656ebc598f3d3fdd81c5a58",
   "ex_fp": "4922534d1bb8f7bab562c6ba7393f43db11b61fe9656ebc598f3d3fdd81c5a58",
@@ -2727,7 +2620,7 @@
  },
  "https://st-signpost.co.jp/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "bff5fd39ed8242517d383c924ed7433623d539edf4b4a36ae3ffd500f773ab54",
   "ex_fp": "bff5fd39ed8242517d383c924ed7433623d539edf4b4a36ae3ffd500f773ab54",
@@ -2736,7 +2629,7 @@
  },
  "https://st-signpost.co.jp/midcareer.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "275ac94e61b403838b2b416f476f6bd22fd1f633f8799325daac6233b6685cc9",
   "ex_fp": "275ac94e61b403838b2b416f476f6bd22fd1f633f8799325daac6233b6685cc9",
@@ -2745,16 +2638,16 @@
  },
  "https://st-comet.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
-  "fp": "97096a59208eab8aaa53e6071b6e26098c86c236b4d1410bf1b51daaeb69c933",
-  "ex_fp": "97096a59208eab8aaa53e6071b6e26098c86c236b4d1410bf1b51daaeb69c933",
+  "fp": "fcf1c509091aa9473af65ce747df2b9ac2845be3a0e299b8cb157c3e87b9b0a6",
+  "ex_fp": "fcf1c509091aa9473af65ce747df2b9ac2845be3a0e299b8cb157c3e87b9b0a6",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "ex_pv": "5"
  },
  "https://studio0703.wixsite.com/flad/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "1905f3361fd203a921685e8f2d3c06daad6992b0ffae3b5fa3ff824cb54a7580",
   "ex_fp": "1905f3361fd203a921685e8f2d3c06daad6992b0ffae3b5fa3ff824cb54a7580",
@@ -2763,7 +2656,7 @@
  },
  "https://studio0703.wixsite.com/flad/複製-採用情報": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2fc1e2ea6576aa88306884c278a22f8a316539dad03cda613c5ca29a8ee51944",
   "ex_fp": "2fc1e2ea6576aa88306884c278a22f8a316539dad03cda613c5ca29a8ee51944",
@@ -2772,7 +2665,7 @@
  },
  "https://studio0703.wixsite.com/flad/複製-制作進行募集": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6c4ab9f641b444026a643ca7713b1529882bb624b93ec998e5abb2eef1fb56d9",
   "ex_fp": "6c4ab9f641b444026a643ca7713b1529882bb624b93ec998e5abb2eef1fb56d9",
@@ -2781,7 +2674,7 @@
  },
  "https://bibury-st.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "772a5971b1a2b2d2c9e6489ef2bef70fe721a030d748c68e49042c86cc824674",
   "ex_fp": "772a5971b1a2b2d2c9e6489ef2bef70fe721a030d748c68e49042c86cc824674",
@@ -2791,7 +2684,7 @@
  },
  "https://bibury-st.com/recruit/branch/06.php": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "52384b58aafb1acb017b04aac68ce6ec874ec1adc0516019b5902a6e4e4ad21c",
   "ex_fp": "52384b58aafb1acb017b04aac68ce6ec874ec1adc0516019b5902a6e4e4ad21c",
@@ -2800,7 +2693,7 @@
  },
  "http://nexus-sp.co.jp/cmn/page/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "547c8ff5eb9eed9ab2aeaf58679a637b4200c39b61c2a1e8882eb27c2bad1a59",
   "ex_fp": "547c8ff5eb9eed9ab2aeaf58679a637b4200c39b61c2a1e8882eb27c2bad1a59",
@@ -2809,7 +2702,7 @@
  },
  "https://okurutonoboru.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c121817d0c94234bcafc70359899cb7ae62b3da5d0e5288498c4bda1922f347d",
   "ex_fp": "c121817d0c94234bcafc70359899cb7ae62b3da5d0e5288498c4bda1922f347d",
@@ -2818,7 +2711,7 @@
  },
  "https://okurutonoboru.co.jp/recruit/138/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "eefffbf9ab421625185f5e745c193452934b21bc520c2e4167c5e5c4f0943e45",
   "ex_fp": "eefffbf9ab421625185f5e745c193452934b21bc520c2e4167c5e5c4f0943e45",
@@ -2827,7 +2720,7 @@
  },
  "https://emt2.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7183338f4989748c45c840bad5bd232cf43336cef6d0f2b3d84705bc8dadfdd1",
   "ex_fp": "7183338f4989748c45c840bad5bd232cf43336cef6d0f2b3d84705bc8dadfdd1",
@@ -2837,7 +2730,7 @@
  },
  "https://www.studiolings.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "403c0a7cc9b3d9add582f82730288efca7dc38b93088f00221f3b1aebf489838",
   "ex_fp": "403c0a7cc9b3d9add582f82730288efca7dc38b93088f00221f3b1aebf489838",
@@ -2846,7 +2739,7 @@
  },
  "https://www.studiolings.co.jp/recruit/sakuga": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f0cb34944d1cc556679e6365866720df61e254387f1c0278f42717e7a7451244",
   "ex_fp": "f0cb34944d1cc556679e6365866720df61e254387f1c0278f42717e7a7451244",
@@ -2855,7 +2748,7 @@
  },
  "https://www.studiolings.co.jp/recruit/KeyAnimation": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "dc1919c49baace83103bf773914d353b3237186f4aa3d4bdde6e08149bd14ce7",
   "ex_fp": "dc1919c49baace83103bf773914d353b3237186f4aa3d4bdde6e08149bd14ce7",
@@ -2864,7 +2757,7 @@
  },
  "https://www.studiolings.co.jp/recruit/In-betweeningAnimation": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "a68b34a3bef64a0dc8593da2aa3ffde4b085f559ae96791339cfb8aa0f4afc26",
   "ex_fp": "a68b34a3bef64a0dc8593da2aa3ffde4b085f559ae96791339cfb8aa0f4afc26",
@@ -2873,7 +2766,7 @@
  },
  "https://www.studiolings.co.jp/recruit/in-betweeninspection": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ab86f1d6c1c553bf4c87e0d3a1a84d6c3394322746998a1518e95f335e9dc28c",
   "ex_fp": "ab86f1d6c1c553bf4c87e0d3a1a84d6c3394322746998a1518e95f335e9dc28c",
@@ -2882,7 +2775,7 @@
  },
  "https://www.studiolings.co.jp/recruit/animationdirector": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0388edd64aab8d83d31006bc1e53e3b7ee983d0bf59c0dedcdc5512c8ecb3351",
   "ex_fp": "0388edd64aab8d83d31006bc1e53e3b7ee983d0bf59c0dedcdc5512c8ecb3351",
@@ -2891,7 +2784,7 @@
  },
  "https://puyukai.com/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f343e994aa0e869ec9d5e70be0391b3ae39fef976da7530bdfe486be84c11fa2",
   "ex_fp": "f343e994aa0e869ec9d5e70be0391b3ae39fef976da7530bdfe486be84c11fa2",
@@ -2900,7 +2793,7 @@
  },
  "https://puyukai.com/archives/611": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "73c3e191b148fc0f0bf9f562cac8be36be1b8ae28c78b8d755d5410e1df2b1c7",
   "ex_fp": "73c3e191b148fc0f0bf9f562cac8be36be1b8ae28c78b8d755d5410e1df2b1c7",
@@ -2909,7 +2802,7 @@
  },
  "https://eastfish.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "cc07cf0ef4c3b08067f969f847b0d2f86fd91c4225a3e06c62510a63f9f1d0a9",
   "ex_fp": "cc07cf0ef4c3b08067f969f847b0d2f86fd91c4225a3e06c62510a63f9f1d0a9",
@@ -2918,7 +2811,7 @@
  },
  "https://yumeta.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "a82c3cfc2c9749710f142000b87f9facb7f3d0b4a5d99010cce4bd452e9f6dc5",
   "ex_fp": "a82c3cfc2c9749710f142000b87f9facb7f3d0b4a5d99010cce4bd452e9f6dc5",
@@ -2927,7 +2820,7 @@
  },
  "https://yumeta.co.jp/recruit/rookie02/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c3a570adb24b62d73159b6b1c93e86da1d9c6f2a959ec6a365056149a9b928a8",
   "ex_fp": "c3a570adb24b62d73159b6b1c93e86da1d9c6f2a959ec6a365056149a9b928a8",
@@ -2936,7 +2829,7 @@
  },
  "https://yumeta.co.jp/recruit/mid02-02/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "873ead73ac2b5d68b3024ef2010bb7750db5e77922af7a7f7e8d0ed4e4cbd093",
   "ex_fp": "873ead73ac2b5d68b3024ef2010bb7750db5e77922af7a7f7e8d0ed4e4cbd093",
@@ -2945,7 +2838,7 @@
  },
  "https://yumeta.co.jp/recruit/mid02-01/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c6759752e6e42887ff8f3080079ef1dca12861a88705f2ae4523e08f46006dcd",
   "ex_fp": "c6759752e6e42887ff8f3080079ef1dca12861a88705f2ae4523e08f46006dcd",
@@ -2954,7 +2847,7 @@
  },
  "https://yumeta.co.jp/recruit/mid02-05/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ec706fca58a35d653690d0cbe9b664571d2fd0000220a601349932addfe25311",
   "ex_fp": "ec706fca58a35d653690d0cbe9b664571d2fd0000220a601349932addfe25311",
@@ -2963,7 +2856,7 @@
  },
  "https://yumeta.co.jp/recruit/mid02/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "750c858348f2de2d4cb1cc4f0e308f6626508107399c20b4b445bf06fd666f29",
   "ex_fp": "750c858348f2de2d4cb1cc4f0e308f6626508107399c20b4b445bf06fd666f29",
@@ -2972,7 +2865,7 @@
  },
  "https://www.jumondou.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "971a692d9599dad2a7894ddfa4e47e4634e29c0fab2068d5a40eb7aa6bcc6645",
   "ex_fp": "971a692d9599dad2a7894ddfa4e47e4634e29c0fab2068d5a40eb7aa6bcc6645",
@@ -2982,7 +2875,7 @@
  },
  "https://marvyjack.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5a27626775ca7bb1d41da1636d9659d4695d748c98f73b4eb9afeb8e05f86824",
   "ex_fp": "5a27626775ca7bb1d41da1636d9659d4695d748c98f73b4eb9afeb8e05f86824",
@@ -2991,7 +2884,7 @@
  },
  "https://marvyjack.co.jp/2416-2/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "8b8bc8c0a0bf994169370bec56a1f3a74dbbd8be0902da231c66584231a298be",
   "ex_fp": "8b8bc8c0a0bf994169370bec56a1f3a74dbbd8be0902da231c66584231a298be",
@@ -3000,7 +2893,7 @@
  },
  "https://marvyjack.co.jp/2346-2/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "971e6ce8292dcb805fe64d8cb94704ae72ef1b41537e4385d3767a8459c4bdf5",
   "ex_fp": "971e6ce8292dcb805fe64d8cb94704ae72ef1b41537e4385d3767a8459c4bdf5",
@@ -3009,7 +2902,7 @@
  },
  "https://www.landq.co.jp/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "3c729856476a3e4d3d843e58a1978ca39c7052ad8b3d71bfad4da1ebfb829bed",
   "ex_fp": "3c729856476a3e4d3d843e58a1978ca39c7052ad8b3d71bfad4da1ebfb829bed",
@@ -3018,7 +2911,7 @@
  },
  "http://www.anist-seven.com/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "82f7e41734b5b4226dccfde2bbd00fb8592492cdd7656458c1f33233104225f1",
   "ex_fp": "82f7e41734b5b4226dccfde2bbd00fb8592492cdd7656458c1f33233104225f1",
@@ -3027,7 +2920,7 @@
  },
  "https://msc-jp.biz/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "719a4ad0cf9dad79cef100edf24e631fc20e51e6d503757eb7f3ff333330a9d2",
   "ex_fp": "719a4ad0cf9dad79cef100edf24e631fc20e51e6d503757eb7f3ff333330a9d2",
@@ -3037,7 +2930,7 @@
  },
  "https://msc-jp.biz/recruit/list/animator_ng": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "18ca3e40a0946fb84e60be9194c2732bb20e976a0c3f149d503a05f8296f50d7",
   "ex_fp": "18ca3e40a0946fb84e60be9194c2732bb20e976a0c3f149d503a05f8296f50d7",
@@ -3046,7 +2939,7 @@
  },
  "https://msc-jp.biz/recruit/list/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7721cd46c307f9d967e6ee08909794fb496a691b9cb07ce0710a9d79d38f9a70",
   "ex_fp": "7721cd46c307f9d967e6ee08909794fb496a691b9cb07ce0710a9d79d38f9a70",
@@ -3056,7 +2949,7 @@
  },
  "http://www.platinumvision.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2946b07cc0c0dc002f73d10400f16a14cdc79614fff1679a940ede1813eef723",
   "ex_fp": "2946b07cc0c0dc002f73d10400f16a14cdc79614fff1679a940ede1813eef723",
@@ -3066,7 +2959,7 @@
  },
  "https://asahi-pro.co.jp/recruit-cat/newgraduate": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f1952570342a71043615d83dcf9585e6df6adb8f2273fccbe62adfae45aac6b0",
   "ex_fp": "f1952570342a71043615d83dcf9585e6df6adb8f2273fccbe62adfae45aac6b0",
@@ -3075,7 +2968,7 @@
  },
  "https://asahi-pro.co.jp/recruit/digital-sakuga-akagi": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f9bb360ad8a66fa9496ea20d6c9f405cb136ed7dbcf84a0447a741398c075df9",
   "ex_fp": "f9bb360ad8a66fa9496ea20d6c9f405cb136ed7dbcf84a0447a741398c075df9",
@@ -3084,7 +2977,7 @@
  },
  "https://asahi-pro.co.jp/recruit/digital-sakuga-shiroishi": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c351f49463b789a9e83e1dc883a86760575b8ad02cb8cdaa2670b65f6df2d473",
   "ex_fp": "c351f49463b789a9e83e1dc883a86760575b8ad02cb8cdaa2670b65f6df2d473",
@@ -3093,7 +2986,7 @@
  },
  "https://www.magicbusinc.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "e1307aeba685dca0fef215d687556421b964c7ebb0eb9774498e4f15331721ed",
   "ex_fp": "e1307aeba685dca0fef215d687556421b964c7ebb0eb9774498e4f15331721ed",
@@ -3102,7 +2995,7 @@
  },
  "https://studiopalette.net/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f33a8d0cc71b0c15f272b835c943a2fbb50a81f42c2fe5678322b6e0aef3a2d3",
   "ex_fp": "f33a8d0cc71b0c15f272b835c943a2fbb50a81f42c2fe5678322b6e0aef3a2d3",
@@ -3111,7 +3004,7 @@
  },
  "https://recruit.bn-pictures.co.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "581ff3f16eae862cbedbbb489a545430aeacb758cf66e2804e2adb8673e24bfe",
   "ex_fp": "581ff3f16eae862cbedbbb489a545430aeacb758cf66e2804e2adb8673e24bfe",
@@ -3121,7 +3014,7 @@
  },
  "https://recruit.bn-pictures.co.jp/newgrads/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b5430b46e1b889842133146ce952c151cf939135c819f28a954d730033a0c166",
   "ex_fp": "b5430b46e1b889842133146ce952c151cf939135c819f28a954d730033a0c166",
@@ -3130,7 +3023,7 @@
  },
  "https://public.n-ats.hrmos.co/bn-pictures/jobs/2306373433408811008?src=3e294f63-7fa9-4b6a-a42b-147ae552083b": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "bfe06c11147c83f063f7d9ddb84cdcf8bb9a3057b2229f1a18df435f5cc885b1",
   "ex_fp": "bfe06c11147c83f063f7d9ddb84cdcf8bb9a3057b2229f1a18df435f5cc885b1",
@@ -3139,7 +3032,7 @@
  },
  "https://recruit.bn-pictures.co.jp/job-animation.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "877648c6e4e2b4fa2d0fe4b5bcf3844dabcde84b548c0849ba9a2cfd8d85d861",
   "ex_fp": "877648c6e4e2b4fa2d0fe4b5bcf3844dabcde84b548c0849ba9a2cfd8d85d861",
@@ -3148,7 +3041,7 @@
  },
  "https://www.anime-gallop.co.jp/recruit.php": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "89aa8c0747ab856f91173324aed72e58d2ae60b7795bd39487a2ebba5ac51f6e",
   "ex_fp": "89aa8c0747ab856f91173324aed72e58d2ae60b7795bd39487a2ebba5ac51f6e",
@@ -3157,7 +3050,7 @@
  },
  "https://anime.or.jp/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "41d73f5c79e67804af5eb337da45a9c9810d9d045d101a9cb3ac6b602b90a1ba",
   "ex_fp": "41d73f5c79e67804af5eb337da45a9c9810d9d045d101a9cb3ac6b602b90a1ba",
@@ -3166,7 +3059,7 @@
  },
  "https://a-cat.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2c9627bdf77b9961eeb32d0f89aeca0ea7f0e89f2df78658c0bde0ed1b01a719",
   "ex_fp": "2c9627bdf77b9961eeb32d0f89aeca0ea7f0e89f2df78658c0bde0ed1b01a719",
@@ -3175,7 +3068,7 @@
  },
  "https://7arcs.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5980241eb26966c1ca6e5b204235ecbf668a34ce447a8edeb6cca7d71c675b1e",
   "ex_fp": "5980241eb26966c1ca6e5b204235ecbf668a34ce447a8edeb6cca7d71c675b1e",
@@ -3185,7 +3078,7 @@
  },
  "https://7arcs.co.jp/recruit/requirements/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5a20cd85aece212ab7c2acbd3d5abbf820618d4bdfab154e6b8b5a6596453e5c",
   "ex_fp": "5a20cd85aece212ab7c2acbd3d5abbf820618d4bdfab154e6b8b5a6596453e5c",
@@ -3194,7 +3087,7 @@
  },
  "https://7arcs.co.jp/recruit/requirements/animator_career/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "1c53e587251d1a10d1f55a87be4d5db0fdce8181f2f1ec4f490f8a5c7ab2ec86",
   "ex_fp": "1c53e587251d1a10d1f55a87be4d5db0fdce8181f2f1ec4f490f8a5c7ab2ec86",
@@ -3203,7 +3096,7 @@
  },
  "https://cypic.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ec6379c53971f39f3ddca7bcd7bceb1f2d0823d83c7c0c4307a67a0a705c3cd7",
   "ex_fp": "ec6379c53971f39f3ddca7bcd7bceb1f2d0823d83c7c0c4307a67a0a705c3cd7",
@@ -3213,7 +3106,7 @@
  },
  "https://hrmos.co/pages/cyberagent-group/jobs/31290003": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "73f78033f64f22259658a4929f2fd34e2a8eef54429ba4c693ade27986632ce4",
   "ex_fp": "73f78033f64f22259658a4929f2fd34e2a8eef54429ba4c693ade27986632ce4",
@@ -3222,7 +3115,7 @@
  },
  "https://www.studio4c.co.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f21804b9a4694c9ffc010a772dce08609f9e81ca48f0518429cebee93cd53d15",
   "ex_fp": "f21804b9a4694c9ffc010a772dce08609f9e81ca48f0518429cebee93cd53d15",
@@ -3232,7 +3125,7 @@
  },
  "https://www.khara.co.jp/recruiting/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "dea62fd853e5fe6a0bacbfb3a6fae7e0555e00baaf61f0a71372de5b6f426c15",
   "ex_fp": "dea62fd853e5fe6a0bacbfb3a6fae7e0555e00baaf61f0a71372de5b6f426c15",
@@ -3242,7 +3135,7 @@
  },
  "https://www.khara.co.jp/recruiting/digital/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "82055f42d5e968e895b55db2876351cf65177381ec5552e016d3d969a1d1e614",
   "ex_fp": "82055f42d5e968e895b55db2876351cf65177381ec5552e016d3d969a1d1e614",
@@ -3251,7 +3144,7 @@
  },
  "https://www.ghibli.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "33f25147f4a9fd52cfd4c996ec789f14eca0292beb40381d466fba2ca8d8135d",
   "ex_fp": "33f25147f4a9fd52cfd4c996ec789f14eca0292beb40381d466fba2ca8d8135d",
@@ -3261,7 +3154,7 @@
  },
  "https://www.ponoc.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "93f085203019d16cd25ec3b0b854b8e9fd237c31ee5d3bcaa75efc6447b10f49",
   "ex_fp": "93f085203019d16cd25ec3b0b854b8e9fd237c31ee5d3bcaa75efc6447b10f49",
@@ -3271,7 +3164,7 @@
  },
  "https://www.telecom-anime.com/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "799705101b233dbfb027f89485980c35368bc16f3f1f453c920f4a203a1d3582",
   "ex_fp": "799705101b233dbfb027f89485980c35368bc16f3f1f453c920f4a203a1d3582",
@@ -3281,7 +3174,7 @@
  },
  "https://engi-st.net/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d7e04e50e7feb8aa5f409ac181cf31686e5e92fa4928531a3a0f73785ff0a85e",
   "ex_fp": "d7e04e50e7feb8aa5f409ac181cf31686e5e92fa4928531a3a0f73785ff0a85e",
@@ -3290,7 +3183,7 @@
  },
  "https://bellnoxfilms.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "480afb061f7e864baec23127752eb6e35b4a34a7a0de40d9e912294f048f48bc",
   "ex_fp": "480afb061f7e864baec23127752eb6e35b4a34a7a0de40d9e912294f048f48bc",
@@ -3300,7 +3193,7 @@
  },
  "https://creators.kadokawa.co.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "8f6c113ae46be78051994b2afb1145e262147a085aede0fd00f7679aad02a474",
   "ex_fp": "8f6c113ae46be78051994b2afb1145e262147a085aede0fd00f7679aad02a474",
@@ -3310,7 +3203,7 @@
  },
  "https://creators.kadokawa.co.jp/recruit_new": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f6bae06e51b2b4ba17c0638d55e2a5da9efcd4a342a51e88f6a42326538aa8eb",
   "ex_fp": "f6bae06e51b2b4ba17c0638d55e2a5da9efcd4a342a51e88f6a42326538aa8eb",
@@ -3319,7 +3212,7 @@
  },
  "https://wwws.kadokawa.co.jp/support/creators-recruit-mid/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f2bd5d6c354487c18a44c8cfb251ce876f0ea601599856d937be38ce0d600c9c",
   "ex_fp": "f2bd5d6c354487c18a44c8cfb251ce876f0ea601599856d937be38ce0d600c9c",
@@ -3327,18 +3220,18 @@
   "ex_pv": "5"
  },
  "https://nomad-inc.co.jp/": {
-  "fails": 1,
-  "last_ok": "2026-12-23 01:48",
-  "status": "robots.txt 暫時讀不到，這次先不抓",
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
   "fp": "a3a8c29b08d336557a6acf12b8305d789642b5e1b29e61a175762784425c1ca8",
   "ex_fp": "a3a8c29b08d336557a6acf12b8305d789642b5e1b29e61a175762784425c1ca8",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "ex_pv": "5"
  },
  "https://nomad-inc.co.jp/saiyo202411.html": {
-  "fails": 1,
-  "last_ok": "2026-12-23 01:48",
-  "status": "robots.txt 暫時讀不到，這次先不抓",
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
   "fp": "9ed7b52bcce6f58ff8c80bcf9ed87a7125f6354ed13ea85983a9f8e3d153a8e7",
   "ex_fp": "9ed7b52bcce6f58ff8c80bcf9ed87a7125f6354ed13ea85983a9f8e3d153a8e7",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -3346,7 +3239,7 @@
  },
  "https://studio-voil.com/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "530ccc7491bd926da6dde34812ba5b1c84771b2439c3e53ffa758eaf42e06fb0",
   "ex_fp": "530ccc7491bd926da6dde34812ba5b1c84771b2439c3e53ffa758eaf42e06fb0",
@@ -3355,7 +3248,7 @@
  },
  "http://studio-voil.com/wp-content/uploads/2025/08/作画職_エントリーシート.pdf": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "e619baf2b419ad7fd656606cf90669322110716a0c1ec9dbce90f40bc49d353c",
   "ex_fp": "e619baf2b419ad7fd656606cf90669322110716a0c1ec9dbce90f40bc49d353c",
@@ -3364,7 +3257,7 @@
  },
  "https://studio-voil.com/wp-content/uploads/2025/09/作画職_ポートフォリオおよび課題-1.pdf": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "3832769a3c041504edbcbc1c4c9b1b9ee093888ebb6bd8e401a7158283184378",
   "ex_fp": "3832769a3c041504edbcbc1c4c9b1b9ee093888ebb6bd8e401a7158283184378",
@@ -3373,7 +3266,7 @@
  },
  "https://www.answerstudio.co.jp/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6132d589a259919bb7e65674df9e118568637e1766abe7d186ff1aec1de0a132",
   "ex_fp": "6132d589a259919bb7e65674df9e118568637e1766abe7d186ff1aec1de0a132",
@@ -3382,7 +3275,7 @@
  },
  "https://eiken-anime.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f1772e2ca3d4edb45c122369371655d3790dbb184af299c3293606736380ee54",
   "ex_fp": "f1772e2ca3d4edb45c122369371655d3790dbb184af299c3293606736380ee54",
@@ -3392,7 +3285,7 @@
  },
  "https://hayabusa-film.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d1e23949c0192acc9fa7d20957877d8672d8dc540a9e7b8516183db721280bff",
   "ex_fp": "d1e23949c0192acc9fa7d20957877d8672d8dc540a9e7b8516183db721280bff",
@@ -3401,7 +3294,7 @@
  },
  "https://hayabusa-film.com/recruit/animator": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "22520c0270be54af4b66ad9d9cdd5552871147176820fedbe218af5190611d5d",
   "ex_fp": "22520c0270be54af4b66ad9d9cdd5552871147176820fedbe218af5190611d5d",
@@ -3410,7 +3303,7 @@
  },
  "https://www.studioelle.jp/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ba3955f352018e1c66e380c826634010a74cbbe41ff0e1b7d4a863a714d1423b",
   "ex_fp": "ba3955f352018e1c66e380c826634010a74cbbe41ff0e1b7d4a863a714d1423b",
@@ -3419,7 +3312,7 @@
  },
  "https://www.studioelle.jp/recruit/index/17": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f5f5d5c1b1f26bc403dc7f4aa5e764c3ee38266eac6eb6e39a0a425b985e3a75",
   "ex_fp": "f5f5d5c1b1f26bc403dc7f4aa5e764c3ee38266eac6eb6e39a0a425b985e3a75",
@@ -3427,7 +3320,7 @@
   "ex_pv": "5"
  },
  "https://en-gage.net/studio-giants/": {
-  "fails": 2,
+  "fails": 3,
   "last_ok": "2026-12-22 03:57",
   "status": "robots.txt 不允許自動抓取",
   "fp": "05ca328cdd76109b54a14036b5322285c48eb33b716ea12d3588e1003c8177da",
@@ -3437,7 +3330,7 @@
  },
  "http://www.e-tnk.net/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b677377bea2d1fb21cc33d4004b64bafc6e743fd2f1beb608b51991d9ce02bda",
   "ex_fp": "b677377bea2d1fb21cc33d4004b64bafc6e743fd2f1beb608b51991d9ce02bda",
@@ -3446,7 +3339,7 @@
  },
  "https://millepensee.com/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "66d3add9510673593ad7e31c1d75a5e4fe9df1d15a576c92438639b79c0bfabe",
   "ex_fp": "66d3add9510673593ad7e31c1d75a5e4fe9df1d15a576c92438639b79c0bfabe",
@@ -3456,7 +3349,7 @@
  },
  "https://millepensee.com/20211020_601": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d245090d2d2770acc8280d541a425632e6dd02021fd334d8ee613931893ca291",
   "ex_fp": "d245090d2d2770acc8280d541a425632e6dd02021fd334d8ee613931893ca291",
@@ -3465,7 +3358,7 @@
  },
  "http://ascension.co.jp/hp/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "378d387ab8547d9b8ab8e54f8c4f7bbc253ca86ebbc60983946159938957ace8",
   "ex_fp": "378d387ab8547d9b8ab8e54f8c4f7bbc253ca86ebbc60983946159938957ace8",
@@ -3475,7 +3368,7 @@
  },
  "https://oh-pro.co.jp/html-j/nixyumon.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7ee3cbe4b8b2fd8dbf215d5a276351dda2b5ea2e88e2dde1a47ab3060ca2f780",
   "ex_fp": "7ee3cbe4b8b2fd8dbf215d5a276351dda2b5ea2e88e2dde1a47ab3060ca2f780",
@@ -3485,7 +3378,7 @@
  },
  "http://www.gonzo.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "39018fd5dd4da0d4ed16e5808cf59be67bb148cdb4e2c3861ba295a783b4ba18",
   "ex_fp": "39018fd5dd4da0d4ed16e5808cf59be67bb148cdb4e2c3861ba295a783b4ba18",
@@ -3493,10 +3386,10 @@
   "ex_pv": "5",
   "skip": "頁面沒提到作画職"
  },
- "_sheet_fp": "50c00cd9eb54d9151c4642c04debbb5fa1836bf246e437ac7b6cc60b44b24a53",
+ "_sheet_fp": "9a26b6c73ccdf1c8030b2d74c9027201bb30fee3d41d61f5e3ee0615261b5cd1",
  "https://www.g-angle.co.jp/creative-solution/recruit-solution/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "74cde06860e02c03f0c7e6a8df974a835e88ab86c16e9bfe98984694c637922d",
   "ex_fp": "74cde06860e02c03f0c7e6a8df974a835e88ab86c16e9bfe98984694c637922d",
@@ -3505,7 +3398,7 @@
  },
  "https://www.g-angle.co.jp/creative-solution/recruit-solution/movie/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "efff3a37180d5deea579c62facd69d75c8342eee7ea86c57703a5d31404689be",
   "ex_fp": "efff3a37180d5deea579c62facd69d75c8342eee7ea86c57703a5d31404689be",
@@ -3514,7 +3407,7 @@
  },
  "https://www.g-angle.co.jp/movie/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "e2cfd21a69eec675cb07644279e202ba427672f19f6b1ac0b204e3e984c283d2",
   "ex_fp": "e2cfd21a69eec675cb07644279e202ba427672f19f6b1ac0b204e3e984c283d2",
@@ -3523,7 +3416,7 @@
  },
  "https://akatsuki.studio/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "45ce86be1731e011ba1956f8e16f27c4ec4f741124bc15a369e9962427850185",
   "ex_fp": "45ce86be1731e011ba1956f8e16f27c4ec4f741124bc15a369e9962427850185",
@@ -3532,7 +3425,7 @@
  },
  "http://www.axsiz.co.jp/recruit/index.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d3451e3c216b91db11209f5decdc89db163f3814023d245ad86cb19885e4397f",
   "ex_fp": "d3451e3c216b91db11209f5decdc89db163f3814023d245ad86cb19885e4397f",
@@ -3542,7 +3435,7 @@
  },
  "https://www.upquark.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "31a5d74e4018bfbd84e20913e2182416bb890f26282ab6c7aa228262945a3d3c",
   "ex_fp": "31a5d74e4018bfbd84e20913e2182416bb890f26282ab6c7aa228262945a3d3c",
@@ -3551,7 +3444,7 @@
  },
  "https://www.studio-attic.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "575182c9cf50fdf54520c0b02496cc05394f52f08cf70ab1ec7325bd97d382c9",
   "ex_fp": "575182c9cf50fdf54520c0b02496cc05394f52f08cf70ab1ec7325bd97d382c9",
@@ -3560,7 +3453,7 @@
  },
  "https://attract-s.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "26881ed34d21f154860fc14928a956bc351dbe65d343a078d0b91074356fc968",
   "ex_fp": "26881ed34d21f154860fc14928a956bc351dbe65d343a078d0b91074356fc968",
@@ -3569,7 +3462,7 @@
  },
  "https://atorie-studio.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "fb3c5637a319d57473108fc11387ace4e9a017c1b041e3cde4eb8ea12199a6d7",
   "ex_fp": "fb3c5637a319d57473108fc11387ace4e9a017c1b041e3cde4eb8ea12199a6d7",
@@ -3578,7 +3471,7 @@
  },
  "https://peuplier.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2f1727ff2bd1753c638d4e9b39b05b0a5668f8323e08fc3ce83e3d4f7b667555",
   "ex_fp": "2f1727ff2bd1753c638d4e9b39b05b0a5668f8323e08fc3ce83e3d4f7b667555",
@@ -3588,7 +3481,7 @@
  },
  "https://peuplier.co.jp/recruit/animator/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5ebd290982e092286f0cc247298f7e52cea3be9377f1deec93e45fe7f5ac2f63",
   "ex_fp": "5ebd290982e092286f0cc247298f7e52cea3be9377f1deec93e45fe7f5ac2f63",
@@ -3597,7 +3490,7 @@
  },
  "https://pontdarc.co.jp/?cat=27": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7299075a0f0a5b63d3663b21f18b651a25fb46e1227ca4a38c881f050029efaa",
   "ex_fp": "7299075a0f0a5b63d3663b21f18b651a25fb46e1227ca4a38c881f050029efaa",
@@ -3607,7 +3500,7 @@
  },
  "http://appp.web.fc2.com/seisaku.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "28dde8ac833ebe306f3c22f1dc4681521d1c341b70d460f8fa165880eb4dc952",
   "ex_fp": "28dde8ac833ebe306f3c22f1dc4681521d1c341b70d460f8fa165880eb4dc952",
@@ -3616,7 +3509,7 @@
  },
  "https://ancr.jp/company/join/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ebce0a2148cad095f2fd8c4b406326b5d130e9d7f55c843f6a32a325f31d8037",
   "ex_fp": "ebce0a2148cad095f2fd8c4b406326b5d130e9d7f55c843f6a32a325f31d8037",
@@ -3626,7 +3519,7 @@
  },
  "https://www.settei-unstable.com/jobs/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7604d5b642136f58e1630ea9dac5fccf1d7c9fc459fa87d3e86d59ef54b04bf5",
   "ex_fp": "7604d5b642136f58e1630ea9dac5fccf1d7c9fc459fa87d3e86d59ef54b04bf5",
@@ -3635,7 +3528,7 @@
  },
  "https://www.abc-anime.co.jp/abc-animation-studio-recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "36c222f21c9548712ef6059b63b5ad9bbdf0adf2166bd5c5e89c50dca980c8f8",
   "ex_fp": "36c222f21c9548712ef6059b63b5ad9bbdf0adf2166bd5c5e89c50dca980c8f8",
@@ -3644,7 +3537,7 @@
  },
  "https://www.ego-one.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "dcea14cc66bda2f211a9fc9292cc458d34f7ad6131ae8e204d63f15637d2db9e",
   "ex_fp": "dcea14cc66bda2f211a9fc9292cc458d34f7ad6131ae8e204d63f15637d2db9e",
@@ -3672,7 +3565,7 @@
  },
  "https://sok-llc.com/recruits/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b0ed854d246a2106cad32a83e458134ffd7ef06f2747e50954ad73ec0a2dd7a5",
   "ex_fp": "b0ed854d246a2106cad32a83e458134ffd7ef06f2747e50954ad73ec0a2dd7a5",
@@ -3682,7 +3575,7 @@
  },
  "https://x10.tokyo/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c1bc74e5b46a542e95ec0af808ccd3c2f55345a8bcd3a6a6d8a9a7be0e88990c",
   "ex_fp": "c1bc74e5b46a542e95ec0af808ccd3c2f55345a8bcd3a6a6d8a9a7be0e88990c",
@@ -3691,7 +3584,7 @@
  },
  "https://www.enishiya-inc.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "4559bf5f7b7114fa686359a02085ed1a81e4248c61cef898b245b19197a13d73",
   "ex_fp": "4559bf5f7b7114fa686359a02085ed1a81e4248c61cef898b245b19197a13d73",
@@ -3700,7 +3593,7 @@
  },
  "https://www.enishiya-inc.co.jp/recruit/ENISHIYA_recruit_douga_shinsotsu.pdf": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "bbf83940c0a52aa3e573be40252bd32ca2cafd585d8e257153589effd7f67896",
   "ex_fp": "bbf83940c0a52aa3e573be40252bd32ca2cafd585d8e257153589effd7f67896",
@@ -3709,7 +3602,7 @@
  },
  "https://www.st-areal.co.jp/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c3a2512da4bf65349787fd0d577380ae848ebf6a1b693efe3f000e2cf64ef514",
   "ex_fp": "c3a2512da4bf65349787fd0d577380ae848ebf6a1b693efe3f000e2cf64ef514",
@@ -3717,7 +3610,7 @@
   "ex_pv": "5"
  },
  "https://elephant-animation.com/%E5%86%8D%E6%9C%89%E5%8A%B9%E5%8C%96/": {
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-19 23:59",
   "status": "robots.txt 不允許自動抓取",
   "fp": "e9d0d4114fce2ddffdcc0483b7db05d2d8b611404343bb720e1c0fb1e1e7e317",
@@ -3727,7 +3620,7 @@
  },
  "https://orenda.co.jp/job-offer/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "678c5c7345ac22593fb1c74504d4f10830f0f174876c51e1894896a29ff7ee3e",
   "ex_fp": "678c5c7345ac22593fb1c74504d4f10830f0f174876c51e1894896a29ff7ee3e",
@@ -3736,7 +3629,7 @@
  },
  "https://poncotan.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2e3023fd98208d04ef116b3eaa99a6e50747ad8561c90e0cfcf2cc7f547889b5",
   "ex_fp": "2e3023fd98208d04ef116b3eaa99a6e50747ad8561c90e0cfcf2cc7f547889b5",
@@ -3746,7 +3639,7 @@
  },
  "https://ga-crew.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "cdb45f37f1e1e138af9796266e2e721b35dcdfae961744449c42725bbef7e0a8",
   "ex_fp": "cdb45f37f1e1e138af9796266e2e721b35dcdfae961744449c42725bbef7e0a8",
@@ -3755,7 +3648,7 @@
  },
  "https://ga-crew.co.jp/recruit/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "cdb45f37f1e1e138af9796266e2e721b35dcdfae961744449c42725bbef7e0a8",
   "ex_fp": "cdb45f37f1e1e138af9796266e2e721b35dcdfae961744449c42725bbef7e0a8",
@@ -3764,7 +3657,7 @@
  },
  "https://www.cpaj.co.jp/441": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7e750a2c382fd2fae7113465535f2fa6fc609263189098591dcbebe5520f61f6",
   "ex_fp": "7e750a2c382fd2fae7113465535f2fa6fc609263189098591dcbebe5520f61f6",
@@ -3774,7 +3667,7 @@
  },
  "https://www.geyeg-pictures.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "a2f9f096f6afa11f372f2584cb9d584293cf3b38c8d1fa3733b39e067959ecf8",
   "ex_fp": "a2f9f096f6afa11f372f2584cb9d584293cf3b38c8d1fa3733b39e067959ecf8",
@@ -3783,7 +3676,7 @@
  },
  "https://www.geyeg-pictures.co.jp/recruit-job/animator/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "040f63a91f1c98dbc5a86fa219e9dea94cdcf39e2f9bc5e0b4ab1efdf1a675c4",
   "ex_fp": "040f63a91f1c98dbc5a86fa219e9dea94cdcf39e2f9bc5e0b4ab1efdf1a675c4",
@@ -3792,7 +3685,7 @@
  },
  "https://gyorai.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b9253f38190a7411f158288cee3b598699d83ea6a65aa99b44674bc9908d3584",
   "ex_fp": "b9253f38190a7411f158288cee3b598699d83ea6a65aa99b44674bc9908d3584",
@@ -3801,7 +3694,7 @@
  },
  "https://clapclap.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b08c191ff572787ce5205aeea84c876977c20740f399ce36ff0f3ad7d4d5dfdd",
   "ex_fp": "b08c191ff572787ce5205aeea84c876977c20740f399ce36ff0f3ad7d4d5dfdd",
@@ -3810,7 +3703,7 @@
  },
  "https://creativefreaks.net/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2f0b15b1145329fddf0189e2a4acf76d65647119453ce5ce481f5451c9c39789",
   "ex_fp": "2f0b15b1145329fddf0189e2a4acf76d65647119453ce5ce481f5451c9c39789",
@@ -3819,7 +3712,7 @@
  },
  "https://www.crew-cell.jp/topics/2027%e5%b9%b4-%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e3%82%92%e9%96%8b%e5%a7%8b%e3%81%97%e3%81%be%e3%81%99/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "492a801ff2bd68240166ae66a30b082bea00a75a2b81cebda160c314223250c9",
   "ex_fp": "492a801ff2bd68240166ae66a30b082bea00a75a2b81cebda160c314223250c9",
@@ -3829,7 +3722,7 @@
  },
  "https://grain777111.wixsite.com/grain/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "701f4e3869c7f09c35b58d3cb6b29391df65c376677fe70ceb284382163efc9d",
   "ex_fp": "701f4e3869c7f09c35b58d3cb6b29391df65c376677fe70ceb284382163efc9d",
@@ -3837,12 +3730,12 @@
   "ex_pv": "5"
  },
  "https://animation.konami.net/recruit.html": {
-  "fails": 8,
+  "fails": 9,
   "status": "robots.txt 不允許自動抓取"
  },
  "https://www.comptown.co/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2aa3d97f105e0cb5035d939d2acf7b7b355dafc6b43c0b5cf02f78125c20ba8d",
   "ex_fp": "2aa3d97f105e0cb5035d939d2acf7b7b355dafc6b43c0b5cf02f78125c20ba8d",
@@ -3851,7 +3744,7 @@
  },
  "https://www.comptown.co/recruit-hub": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "78cb0f8295ee01a7e491c8f2d0f3d84bce7144c0dad7bcd596649c4a8f66ddd1",
   "ex_fp": "78cb0f8295ee01a7e491c8f2d0f3d84bce7144c0dad7bcd596649c4a8f66ddd1",
@@ -3860,7 +3753,7 @@
  },
  "https://sigworks.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0cdb777210b50913f964e5d1faeb5a10eb036eb5123ffaff008fbd9fbf6125ad",
   "ex_fp": "0cdb777210b50913f964e5d1faeb5a10eb036eb5123ffaff008fbd9fbf6125ad",
@@ -3869,7 +3762,7 @@
  },
  "https://www.success-corp.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6d173ef9cce84336e233a91b602cee01a58d25ae2b51bac8b06a22a4f4d74a0d",
   "ex_fp": "6d173ef9cce84336e233a91b602cee01a58d25ae2b51bac8b06a22a4f4d74a0d",
@@ -3878,7 +3771,7 @@
  },
  "http://www.ssc-j.com/page/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "473b364ef1d31b7d78b7c0530308a406327d76e5f17a586d1867a8c3d24db693",
   "ex_fp": "473b364ef1d31b7d78b7c0530308a406327d76e5f17a586d1867a8c3d24db693",
@@ -3887,7 +3780,7 @@
  },
  "https://gksales.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "880b12473f23512b7cf33f95b5a0b7a5c51f06b9046006cff7414cd31799fbd5",
   "ex_fp": "880b12473f23512b7cf33f95b5a0b7a5c51f06b9046006cff7414cd31799fbd5",
@@ -3896,7 +3789,7 @@
  },
  "http://cjt.jp/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "a253ffed2fad883b6a80c44e0392d49fe70ec99ef76c8e310aa9ea8614c1a1b1",
   "ex_fp": "a253ffed2fad883b6a80c44e0392d49fe70ec99ef76c8e310aa9ea8614c1a1b1",
@@ -3904,9 +3797,9 @@
   "ex_pv": "5"
  },
  "https://cstation.jp/?page_id=215": {
-  "fails": 1,
-  "last_ok": "2026-12-23 01:48",
-  "status": "robots.txt 暫時讀不到，這次先不抓",
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
   "fp": "738a409a79ba264af6dee1c5fbe27d0c2363930c66af770a3b63d68e07096e3f",
   "ex_fp": "738a409a79ba264af6dee1c5fbe27d0c2363930c66af770a3b63d68e07096e3f",
   "ex_dl": "a581d1fc88d57523c13da30e0e363f823d93147d9319aba1affee9a6098074af",
@@ -3914,7 +3807,7 @@
  },
  "https://www.zealvision.co.jp": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "73721924182383046f1eff6cc6c6cf37e56776baef8785f9f5315c42fb1e5851",
   "ex_fp": "73721924182383046f1eff6cc6c6cf37e56776baef8785f9f5315c42fb1e5851",
@@ -3923,7 +3816,7 @@
  },
  "https://j-f-k.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "48b4bf0fd860e2baff6a43776cd1b6042b1ce6f8fbf48f56097a3b4cdf862960",
   "ex_fp": "48b4bf0fd860e2baff6a43776cd1b6042b1ce6f8fbf48f56097a3b4cdf862960",
@@ -3932,7 +3825,7 @@
  },
  "https://siesta-inc.net/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c4e2116bee0bfab299121c56bd3b57a15fa6341c0701ad6f374f2b76e64468eb",
   "ex_fp": "c4e2116bee0bfab299121c56bd3b57a15fa6341c0701ad6f374f2b76e64468eb",
@@ -3941,7 +3834,7 @@
  },
  "https://www.jumonji.biz/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "aca62af836472390350dcb86fce6a951713b7a410caa466f9121edbf170e171b",
   "ex_fp": "aca62af836472390350dcb86fce6a951713b7a410caa466f9121edbf170e171b",
@@ -3951,7 +3844,7 @@
  },
  "https://juvenage.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "2b030b89914e25c7a0c0cd5d789b9e7b73be599dd6b485a6c824246b72750631",
   "ex_fp": "2b030b89914e25c7a0c0cd5d789b9e7b73be599dd6b485a6c824246b72750631",
@@ -3960,7 +3853,7 @@
  },
  "https://www.smde.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "54bb29ae5e370b8c36691991c7e0c63c367b23dcf3cd0dcba215fce6f9aad7c1",
   "ex_fp": "54bb29ae5e370b8c36691991c7e0c63c367b23dcf3cd0dcba215fce6f9aad7c1",
@@ -3970,7 +3863,7 @@
  },
  "https://www.shindosha.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "fee159e67a88c7446958e4bc0a6cd170348fb4d7e1ddcb8c9b35842506a5fd6a",
   "ex_fp": "fee159e67a88c7446958e4bc0a6cd170348fb4d7e1ddcb8c9b35842506a5fd6a",
@@ -3980,7 +3873,7 @@
  },
  "https://stluna.com/recruit/index.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0e4d2c8b8590003a4dc4a0898687d7f89179680c475bb639945c7df77cdc4274",
   "ex_fp": "0e4d2c8b8590003a4dc4a0898687d7f89179680c475bb639945c7df77cdc4274",
@@ -3989,7 +3882,7 @@
  },
  "https://studioasatte.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6193c69cc57d756e567b1bbb0b573142a5c3ecc0a83bca910d31f89a3fa9d45c",
   "ex_fp": "6193c69cc57d756e567b1bbb0b573142a5c3ecc0a83bca910d31f89a3fa9d45c",
@@ -3998,7 +3891,7 @@
  },
  "https://studiokagura.amebaownd.com/posts/2908106": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "1d8f0fdb9cc32eedbbed22aa93ecf38787a8a029a7b4777823c96c94df83a560",
   "ex_fp": "1d8f0fdb9cc32eedbbed22aa93ecf38787a8a029a7b4777823c96c94df83a560",
@@ -4006,12 +3899,12 @@
   "ex_pv": "5"
  },
  "http://www.studio-guts.jp/10.html": {
-  "fails": 8,
+  "fails": 9,
   "status": "robots.txt 暫時讀不到，這次先不抓"
  },
  "https://studio-cab.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ee6f2c949048170413046b146a2c35f1e7ccbc73671f4d0b0b2098a610a11e76",
   "ex_fp": "ee6f2c949048170413046b146a2c35f1e7ccbc73671f4d0b0b2098a610a11e76",
@@ -4020,7 +3913,7 @@
  },
  "https://www.studioclutch.co.jp/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "459b6071dcc6badf32fac677ccc1ffe282bb00f0f3ab28fdeb739ed4aeacf352",
   "ex_fp": "459b6071dcc6badf32fac677ccc1ffe282bb00f0f3ab28fdeb739ed4aeacf352",
@@ -4030,7 +3923,7 @@
  },
  "https://www.studioclutch.co.jp/recruit-2/creator": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ca7ce86065ee8cd70fc5e90357a78e3809e1d9075e916b6c94fb79e7de3175e5",
   "ex_fp": "ca7ce86065ee8cd70fc5e90357a78e3809e1d9075e916b6c94fb79e7de3175e5",
@@ -4039,7 +3932,7 @@
  },
  "https://www.studioclutch.co.jp/copy-of-recruit-2/director": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5a2df02181c80fa593c129d9cb66c0a6f2a55a3e588480196b3a55c8e80d54ab",
   "ex_fp": "5a2df02181c80fa593c129d9cb66c0a6f2a55a3e588480196b3a55c8e80d54ab",
@@ -4048,7 +3941,7 @@
  },
  "https://hrmos.co/pages/avex/jobs?category=2136650294900211712": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "468d52f4001af5a956f595d0cd9967723e02e7c09855df944e7e081ca8dbbbdb",
   "ex_fp": "468d52f4001af5a956f595d0cd9967723e02e7c09855df944e7e081ca8dbbbdb",
@@ -4057,7 +3950,7 @@
  },
  "https://st-gram.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "8931e3f31b6200b2a149cae6a00efb02aa1e68381a7ba953bcd1c5c8c9926a72",
   "ex_fp": "8931e3f31b6200b2a149cae6a00efb02aa1e68381a7ba953bcd1c5c8c9926a72",
@@ -4066,7 +3959,7 @@
  },
  "https://lever-anime.pages.dev/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "393f025ab18e6cec1499f73bef2e78df6cbc86498c9977e4b6f5ad5bb62d2acd",
   "ex_fp": "393f025ab18e6cec1499f73bef2e78df6cbc86498c9977e4b6f5ad5bb62d2acd",
@@ -4075,7 +3968,7 @@
  },
  "https://studio-daisy.twinengine.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "708f480b408d10ed4098e298bb55a70864124fe98bbe7363f2a055af3706f8c3",
   "ex_fp": "708f480b408d10ed4098e298bb55a70864124fe98bbe7363f2a055af3706f8c3",
@@ -4085,7 +3978,7 @@
  },
  "https://twinkle-anime.work/%e5%8b%9f%e9%9b%86%e8%a6%81%e9%a0%85%ef%bc%88%e5%8b%9f%e9%9b%86%e7%b5%82%e4%ba%86%ef%bc%89/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "e1be38d79c8b2085d513aab582367d9868f2d7a65cf6655318ed1f8af4291bf3",
   "ex_fp": "e1be38d79c8b2085d513aab582367d9868f2d7a65cf6655318ed1f8af4291bf3",
@@ -4095,7 +3988,7 @@
  },
  "https://studiodot.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "1a7dff2a4f209b3dca68df71bcc48f0ab800f9e7e3aec36a7fa5179cb16f3904",
   "ex_fp": "1a7dff2a4f209b3dca68df71bcc48f0ab800f9e7e3aec36a7fa5179cb16f3904",
@@ -4104,7 +3997,7 @@
  },
  "https://studio-durian.jp/html/career.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "796b0b88c029c6fd8275132e9065a910b27037b37a98a8a5e3f600944594190c",
   "ex_fp": "796b0b88c029c6fd8275132e9065a910b27037b37a98a8a5e3f600944594190c",
@@ -4113,7 +4006,7 @@
  },
  "https://www.studio-nanahoshi.com/single-post/2018/12/23/CG%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%E5%8B%9F%E9%9B%86%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%EF%BC%81": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "de68c3aba607d304a6e4ff553f9beee28c1a6967a30e79e79793d012e0359586",
   "ex_fp": "de68c3aba607d304a6e4ff553f9beee28c1a6967a30e79e79793d012e0359586",
@@ -4122,7 +4015,7 @@
  },
  "https://www.studio-peacock.co.jp/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "3ecfc4608f44404c47e7cf1779fe2a0b3ef436969ecd09e44470f5b33ce922e2",
   "ex_fp": "3ecfc4608f44404c47e7cf1779fe2a0b3ef436969ecd09e44470f5b33ce922e2",
@@ -4132,7 +4025,7 @@
  },
  "https://www.studio-peacock.co.jp/archives/1109": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "4ada7197fe55987c2aa3b82620691f219853dc813c5a87ba0c3189666feec3bc",
   "ex_fp": "4ada7197fe55987c2aa3b82620691f219853dc813c5a87ba0c3189666feec3bc",
@@ -4142,7 +4035,7 @@
  },
  "https://www.studio-viv.com/%e6%b1%82%e4%ba%ba%e6%83%85%e5%a0%b1/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ed574b2c11979b01fd34367665585391a23ddca9d275371105bddd463b97cc0a",
   "ex_fp": "ed574b2c11979b01fd34367665585391a23ddca9d275371105bddd463b97cc0a",
@@ -4152,7 +4045,7 @@
  },
  "https://www.studio-viv.com/home/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "bb6680c97a1470a9a4a5a84ea2cd816ff7dd2b3da94d02964462e446f707cdb2",
   "ex_fp": "bb6680c97a1470a9a4a5a84ea2cd816ff7dd2b3da94d02964462e446f707cdb2",
@@ -4161,16 +4054,16 @@
  },
  "https://www.studiofu.co.jp/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
-  "fp": "505508f6537075e97b56b883a888e5dcb6a3c24ed0b32ddce51f7f5b1c8f8938",
-  "ex_fp": "505508f6537075e97b56b883a888e5dcb6a3c24ed0b32ddce51f7f5b1c8f8938",
+  "fp": "523f37e0753cf2e98da52955c0c5fee1cb5714558a9547107c0299f4d3b55be6",
+  "ex_fp": "523f37e0753cf2e98da52955c0c5fee1cb5714558a9547107c0299f4d3b55be6",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "ex_pv": "5"
  },
  "https://studio-placebo.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "d1832a8a17dff4b19d095023094851dc8e5e200a21d97f1eb129400dc912e0e2",
   "ex_fp": "d1832a8a17dff4b19d095023094851dc8e5e200a21d97f1eb129400dc912e0e2",
@@ -4178,7 +4071,7 @@
   "ex_pv": "5"
  },
  "https://en-gage.net/massket_saiyo/?banner=1": {
-  "fails": 2,
+  "fails": 3,
   "last_ok": "2026-12-22 03:57",
   "status": "robots.txt 不允許自動抓取",
   "fp": "db1992796df31cb5c4330f87e9f1254a28cf25b9dc488383c0ecfbbf8a7584f4",
@@ -4198,7 +4091,7 @@
  },
  "https://maf.themedia.jp/pages/5769936/page_202202032100": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "e5f9e5dc802465330a09319222b060c01f669c02c66933150cae73b95dbeecd7",
   "ex_fp": "e5f9e5dc802465330a09319222b060c01f669c02c66933150cae73b95dbeecd7",
@@ -4207,7 +4100,7 @@
  },
  "http://www.ribla.co.jp/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6da6109609aadd64d3c745853547ead3aabfd62526d6f40ebcfe4fed83691ac9",
   "ex_fp": "6da6109609aadd64d3c745853547ead3aabfd62526d6f40ebcfe4fed83691ac9",
@@ -4217,7 +4110,7 @@
  },
  "http://www.staple-e.co.jp/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "65e53c0540f547ecd921eaeca0bb77ba0bf33d1a581c817c5ade60711efdd022",
   "ex_fp": "65e53c0540f547ecd921eaeca0bb77ba0bf33d1a581c817c5ade60711efdd022",
@@ -4226,7 +4119,7 @@
  },
  "https://second-gate.productions/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "39242cc2a618ee1e451e7b4b4f92b15d10b3712f83503c429bf4cd1a7dae6c81",
   "ex_fp": "39242cc2a618ee1e451e7b4b4f92b15d10b3712f83503c429bf4cd1a7dae6c81",
@@ -4236,7 +4129,7 @@
  },
  "https://7-seas.jp/recruit_work/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6bb928a816e73fe14b1d0cd223db382071ee3d494897e487ff8ae3e12cd99461",
   "ex_fp": "6bb928a816e73fe14b1d0cd223db382071ee3d494897e487ff8ae3e12cd99461",
@@ -4245,7 +4138,7 @@
  },
  "https://a-zero1.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "94c5d15d6c6eca42c4aea64c65ac56d8b1d38f1c3a208d1990ad5cb75d748977",
   "ex_fp": "94c5d15d6c6eca42c4aea64c65ac56d8b1d38f1c3a208d1990ad5cb75d748977",
@@ -4254,7 +4147,7 @@
  },
  "https://www.doubleswordsanimeshon.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "076533dba51f3fa983fcafad854af57cc0beae25b63706f4e1b0d563bdffe949",
   "ex_fp": "076533dba51f3fa983fcafad854af57cc0beae25b63706f4e1b0d563bdffe949",
@@ -4264,7 +4157,7 @@
  },
  "https://www.dangun.jp/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "446336f0d41fa9641a468947c9baaceade23978d10db0ec771b47e20ca3dd010",
   "ex_fp": "446336f0d41fa9641a468947c9baaceade23978d10db0ec771b47e20ca3dd010",
@@ -4273,7 +4166,7 @@
  },
  "https://www.dangun.jp/anime2recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "56a1ef47ddf534f6bbbc5776bdbfad67f0d193d932f9775d8ecaa4a75f903bc2",
   "ex_fp": "56a1ef47ddf534f6bbbc5776bdbfad67f0d193d932f9775d8ecaa4a75f903bc2",
@@ -4282,7 +4175,7 @@
  },
  "https://st-chobits.jp/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "923d5f0ed1af1848669e72e147c6975c43c9c6dd3169fc58520d4ec53e506a8f",
   "ex_fp": "923d5f0ed1af1848669e72e147c6975c43c9c6dd3169fc58520d4ec53e506a8f",
@@ -4291,7 +4184,7 @@
  },
  "https://www.teddy-animation.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ba946ac17b0e2a9df4fc02a5d1d3dfb0a56fa1d8960c52a516cf91819029bfd6",
   "ex_fp": "ba946ac17b0e2a9df4fc02a5d1d3dfb0a56fa1d8960c52a516cf91819029bfd6",
@@ -4300,7 +4193,7 @@
  },
  "https://ten-gu.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b7a310ed41f627c35d9105d245a3b52da7680dcef4295415d90df1fc5eb21a33",
   "ex_fp": "b7a310ed41f627c35d9105d245a3b52da7680dcef4295415d90df1fc5eb21a33",
@@ -4309,7 +4202,7 @@
  },
  "https://www.tomason.co.jp/recruit-2/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "85afa626f5ba01348f79743f83f46ffaa56a4f1475fac591c5d2ae6a1597e57c",
   "ex_fp": "85afa626f5ba01348f79743f83f46ffaa56a4f1475fac591c5d2ae6a1597e57c",
@@ -4319,7 +4212,7 @@
  },
  "http://www.triplea-2002.com/works/index.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "36656fa872b8ed4724f05ea93ad67c24f1de30dfd9cbea0942f158d85915fc7c",
   "ex_fp": "36656fa872b8ed4724f05ea93ad67c24f1de30dfd9cbea0942f158d85915fc7c",
@@ -4328,7 +4221,7 @@
  },
  "https://herp.careers/v1/nothingnew": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5e343dda448186723d42bb32f088593c1694db631bd27d2964d64970f22b1f0e",
   "ex_fp": "5e343dda448186723d42bb32f088593c1694db631bd27d2964d64970f22b1f0e",
@@ -4338,7 +4231,7 @@
  },
  "https://pieinthesky.jp/?post_type=recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "51ac312fb92aaefe1561c4d407726234ef8484b415a19e3e2cd24092badd6ffd",
   "ex_fp": "51ac312fb92aaefe1561c4d407726234ef8484b415a19e3e2cd24092badd6ffd",
@@ -4348,7 +4241,7 @@
  },
  "https://pieinthesky.jp/?recruit=recruit-3064": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6a05d9948e9f2dd13c5d1f8ec9c90eeaf555d3191e31b9b37a6f65f0a4442124",
   "ex_fp": "6a05d9948e9f2dd13c5d1f8ec9c90eeaf555d3191e31b9b37a6f65f0a4442124",
@@ -4357,7 +4250,7 @@
  },
  "https://pieinthesky.jp/?recruit=recruit-3063": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b3a33a766863f649cc7b9b653db1c1b88093d7a6f1bd1943579d62165420d111",
   "ex_fp": "b3a33a766863f649cc7b9b653db1c1b88093d7a6f1bd1943579d62165420d111",
@@ -4366,7 +4259,7 @@
  },
  "https://pra-anime.com/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "a2ba3f628bb67ac359304c4f35dc298f4f13ea5974036c2d66755d7d1c65aea8",
   "ex_fp": "a2ba3f628bb67ac359304c4f35dc298f4f13ea5974036c2d66755d7d1c65aea8",
@@ -4376,7 +4269,7 @@
  },
  "https://bsp-1st.wixsite.com/website/blank-4": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "949155692ce7e18fcace839bb401a87e74aa6a261bf2c4a5a63df867d1ece2a4",
   "ex_fp": "949155692ce7e18fcace839bb401a87e74aa6a261bf2c4a5a63df867d1ece2a4",
@@ -4385,7 +4278,7 @@
  },
  "https://www.4-tune.co.jp/%E8%A4%87%E8%A3%BD-recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6a97de231418a59c7483225065ae08f6e58ef45c629258ee4898c132a07ef377",
   "ex_fp": "6a97de231418a59c7483225065ae08f6e58ef45c629258ee4898c132a07ef377",
@@ -4395,7 +4288,7 @@
  },
  "https://fugaku-inc.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "5eb83a033ce6678836b8758966a7420eee2b7594962d4df61851c4119057064b",
   "ex_fp": "5eb83a033ce6678836b8758966a7420eee2b7594962d4df61851c4119057064b",
@@ -4404,7 +4297,7 @@
  },
  "https://flatstudio.jp/updates/019e8222-dd74-7338-a764-09d49d8190a4": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "6aa50487ab5741268ef5523920280c174a277d5de017a8d16a92fb25d9efb9ba",
   "ex_fp": "6aa50487ab5741268ef5523920280c174a277d5de017a8d16a92fb25d9efb9ba",
@@ -4413,25 +4306,26 @@
  },
  "https://brioanime.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
-  "fp": "5bf4d3a5c44cd76a0da067baabdb519902c627a37f9e82edf61eecfde320b96f",
-  "ex_fp": "5bf4d3a5c44cd76a0da067baabdb519902c627a37f9e82edf61eecfde320b96f",
+  "fp": "3a804c5d851faa05e071193ac68ed1dcc9fb7194e2ce28aa12a89146273a926d",
+  "ex_fp": "3a804c5d851faa05e071193ac68ed1dcc9fb7194e2ce28aa12a89146273a926d",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "ex_pv": "5"
  },
  "http://www.bridge-inc.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
-  "fp": "09bf4ae11f9f8e6295f1e2ffc506a18a89e448841a960b8f0a644f695f8ecf55",
-  "ex_fp": "09bf4ae11f9f8e6295f1e2ffc506a18a89e448841a960b8f0a644f695f8ecf55",
+  "fp": "2bf95933c20b22cf6027b47589cfa93406847c096f879f80c7660a001ae3c1bd",
+  "ex_fp": "2bf95933c20b22cf6027b47589cfa93406847c096f879f80c7660a001ae3c1bd",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "ex_pv": "5"
+  "ex_pv": "5",
+  "skip": "頁面沒提到作画職"
  },
  "https://www.furyu-pictures.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "10044c178939df29032cc6bc4f9d0d45b9088862dd44a5b091e8a366007e31fb",
   "ex_fp": "10044c178939df29032cc6bc4f9d0d45b9088862dd44a5b091e8a366007e31fb",
@@ -4440,7 +4334,7 @@
  },
  "http://www.vega-entertainment.co.jp/HP/recruit/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f7c07669f2ed4b711cbb029e04ba8e2f0caa0935101b623e4d79e67c71ba5e1a",
   "ex_fp": "f7c07669f2ed4b711cbb029e04ba8e2f0caa0935101b623e4d79e67c71ba5e1a",
@@ -4450,7 +4344,7 @@
  },
  "https://www.point-p.jp/recruiting": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "7667f4c17de8b27512e5750478116d071cf09f3d2f8333a4d218eb345338ce8c",
   "ex_fp": "7667f4c17de8b27512e5750478116d071cf09f3d2f8333a4d218eb345338ce8c",
@@ -4460,7 +4354,7 @@
  },
  "https://www.anime-hornets.jp/cont4/main.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "182a683af35cb48982be40093eb28c782f6d323c2fbb3d5cf649ffc4930f401d",
   "ex_fp": "182a683af35cb48982be40093eb28c782f6d323c2fbb3d5cf649ffc4930f401d",
@@ -4469,7 +4363,7 @@
  },
  "https://hotzipang.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f8f80815ed46a642ca72cca237799b8d78bd33d4ac4abbe99495b8b6b6b63de1",
   "ex_fp": "f8f80815ed46a642ca72cca237799b8d78bd33d4ac4abbe99495b8b6b6b63de1",
@@ -4478,7 +4372,7 @@
  },
  "https://hotline.style/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "97e65c5789cc97a3fc2769e3852b38c40386c9ee6f9e6e8d6f33bf07cdf8584c",
   "ex_fp": "97e65c5789cc97a3fc2769e3852b38c40386c9ee6f9e6e8d6f33bf07cdf8584c",
@@ -4487,7 +4381,7 @@
  },
  "https://d2hj3fo9xjula0.cloudfront.net/jobs": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "1db150ba7e4dce61e65df9fe90ac919bbd85245d7de9ec70e632b96cf60222d1",
   "ex_fp": "1db150ba7e4dce61e65df9fe90ac919bbd85245d7de9ec70e632b96cf60222d1",
@@ -4496,7 +4390,7 @@
  },
  "https://meima-corp.com/recruit.html": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ade422c1c774e185f4ce8e319f1d7685b7de23e91577eea2d2188481d4489ebb",
   "ex_fp": "ade422c1c774e185f4ce8e319f1d7685b7de23e91577eea2d2188481d4489ebb",
@@ -4506,7 +4400,7 @@
  },
  "http://www.yanchester.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "52a51611bcde7da5574238ba4ff1d76d7af74e2e97d94b3b0fad26971220bd5e",
   "ex_fp": "52a51611bcde7da5574238ba4ff1d76d7af74e2e97d94b3b0fad26971220bd5e",
@@ -4515,7 +4409,7 @@
  },
  "http://www.yanchester.co.jp/recruit/175/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "52cb719f149f153abaf336ef7b336a95d3d4758262fd7c33ef0d437541a449d9",
   "ex_fp": "52cb719f149f153abaf336ef7b336a95d3d4758262fd7c33ef0d437541a449d9",
@@ -4524,7 +4418,7 @@
  },
  "https://ricefield-anime.com/recruit": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "9152c350fc27894d629a32439e4f377fe1c049a4d70bfaa73c2914ba065f278e",
   "ex_fp": "9152c350fc27894d629a32439e4f377fe1c049a4d70bfaa73c2914ba065f278e",
@@ -4533,7 +4427,7 @@
  },
  "https://racraft.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "b5476bf56c912bea60beb9586def6a5f46c3dc80b1e47810ee4bda50ce5c2274",
   "ex_fp": "b5476bf56c912bea60beb9586def6a5f46c3dc80b1e47810ee4bda50ce5c2274",
@@ -4542,7 +4436,7 @@
  },
  "http://radplus.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0184207a2a7966ebfef04bf35d4bfa86725eaf8e5e81ce8b25da74e57e4f6282",
   "ex_fp": "0184207a2a7966ebfef04bf35d4bfa86725eaf8e5e81ce8b25da74e57e4f6282",
@@ -4551,7 +4445,7 @@
  },
  "https://liberty-anime.co.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ff0f174980ecc043e3a680c39763421689405b64d1ccf05162e13e73a899d757",
   "ex_fp": "ff0f174980ecc043e3a680c39763421689405b64d1ccf05162e13e73a899d757",
@@ -4561,7 +4455,7 @@
  },
  "https://www.loopend.co.jp/%E6%B1%82%E4%BA%BA%E6%83%85%E5%A0%B1-1": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "fffa748ae6db1b4e51644bb0a004e8ff94837269cfbe3b600686a800e74cdf16",
   "ex_fp": "fffa748ae6db1b4e51644bb0a004e8ff94837269cfbe3b600686a800e74cdf16",
@@ -4571,7 +4465,7 @@
  },
  "https://sites.google.com/view/ll-anime/saiyo": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "32ecdee308cb89dbd35706f8b9c3e7d79de684f5a51b5feeade6a342971e3262",
   "ex_fp": "32ecdee308cb89dbd35706f8b9c3e7d79de684f5a51b5feeade6a342971e3262",
@@ -4580,7 +4474,7 @@
  },
  "https://sites.google.com/view/ll-anime/saiyo/animator": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "32d0be1f49ae5cf020e74fa28fc15bfe77dcf88965756752824cda0bc9b9681a",
   "ex_fp": "32d0be1f49ae5cf020e74fa28fc15bfe77dcf88965756752824cda0bc9b9681a",
@@ -4589,7 +4483,7 @@
  },
  "https://sites.google.com/view/ll-anime/mama_capacity": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "0b1650fc98fc51c116ddfaa0f732ac9b50b43b5da548405148647c967dbc4372",
   "ex_fp": "0b1650fc98fc51c116ddfaa0f732ac9b50b43b5da548405148647c967dbc4372",
@@ -4598,7 +4492,7 @@
  },
  "https://www.st-ragingbull.com/recruit_4/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "ff9aa0084ecc06a40c24a4c34ff27fd8c6cbbf5c64974bd3cd2c8497dca2da11",
   "ex_fp": "ff9aa0084ecc06a40c24a4c34ff27fd8c6cbbf5c64974bd3cd2c8497dca2da11",
@@ -4607,7 +4501,7 @@
  },
  "https://www.rec-animation-factory.com/blank-4": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "77bb5b0b9ff90b6be17aee83618287faa676255f5183bfe056cb9d0c7734170e",
   "ex_fp": "77bb5b0b9ff90b6be17aee83618287faa676255f5183bfe056cb9d0c7734170e",
@@ -4616,7 +4510,7 @@
  },
  "https://www.rec-animation-factory.com/sakuga": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "21b11e0193819a425c76eab67400af2e8d78b092823dc55703eb79a7dc32bfe5",
   "ex_fp": "21b11e0193819a425c76eab67400af2e8d78b092823dc55703eb79a7dc32bfe5",
@@ -4625,7 +4519,7 @@
  },
  "https://revoroot.co.jp/topics/2023%e5%b9%b4%e5%ba%a6%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e5%8b%9f%e9%9b%86%e3%82%92%e9%96%8b%e5%a7%8b%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "c3a4145ce7414347419ab56912f7be88269f10bdcf2f4b96ae827949d2f21e69",
   "ex_fp": "c3a4145ce7414347419ab56912f7be88269f10bdcf2f4b96ae827949d2f21e69",
@@ -4634,7 +4528,7 @@
  },
  "https://oneswork.net/recrute/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f92e255c87e03fbd56f25bdae21c6ff0e7ba7dd5474042edd24bfe900eb0b4c5",
   "ex_fp": "f92e255c87e03fbd56f25bdae21c6ff0e7ba7dd5474042edd24bfe900eb0b4c5",
@@ -4643,7 +4537,7 @@
  },
  "https://100studio.jp/recruit/": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "afc79c3c54ba3b867823ae5d1a85dbf5f1cafd03b805ebddb5e6bd2e5711a82e",
   "ex_fp": "afc79c3c54ba3b867823ae5d1a85dbf5f1cafd03b805ebddb5e6bd2e5711a82e",
@@ -4652,10 +4546,82 @@
  },
  "https://www.shaft-web.co.jp/recruit/13pvbilt83rr": {
   "fails": 0,
-  "last_ok": "2026-12-24 01:39",
+  "last_ok": "2026-12-24 22:44",
   "status": "200",
   "fp": "f6f42da4d5203ab0378693b921156fef1f61a2f6181a8e56b2df358d4bfb163b",
   "ex_fp": "f6f42da4d5203ab0378693b921156fef1f61a2f6181a8e56b2df358d4bfb163b",
+  "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ex_pv": "5"
+ },
+ "https://twinengine.jp/recruit/": {
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
+  "fp": "ee8242ffa56896bf9568991804cd47c65524f6034ac87757253c8d24fe6bed31",
+  "ex_fp": "ee8242ffa56896bf9568991804cd47c65524f6034ac87757253c8d24fe6bed31",
+  "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ex_pv": "5"
+ },
+ "https://st-outrigger.jp/recruit/": {
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
+  "fp": "4fa1ed2a4775f6181b2c24579acfde9e9a0a93d82fe6c9029dc8e6a47a2e7254",
+  "ex_fp": "4fa1ed2a4775f6181b2c24579acfde9e9a0a93d82fe6c9029dc8e6a47a2e7254",
+  "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ex_pv": "5"
+ },
+ "https://www.vacestudio.co.jp/recruit/": {
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
+  "fp": "60d2804a3861ee98e18669cabae600e69d80f08de533aa26719e98256ea3eda9",
+  "ex_fp": "60d2804a3861ee98e18669cabae600e69d80f08de533aa26719e98256ea3eda9",
+  "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ex_pv": "5"
+ },
+ "https://uwanpic.com/recruit/": {
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
+  "fp": "20b6800f36a7c1a9cbae93d665dc675ba97a8c4017ee85db7cd43204d50757c3",
+  "ex_fp": "20b6800f36a7c1a9cbae93d665dc675ba97a8c4017ee85db7cd43204d50757c3",
+  "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ex_pv": "5"
+ },
+ "https://www.k-pic.co.jp/recruit/midcareer/animater/": {
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
+  "fp": "2d471e6a56563cc561fb7a0b9c534c6f5ab6e49deaa4093e8fda5362817758c4",
+  "ex_fp": "2d471e6a56563cc561fb7a0b9c534c6f5ab6e49deaa4093e8fda5362817758c4",
+  "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ex_pv": "5"
+ },
+ "https://www.k-pic.co.jp/recruit/entry/?jcd=作画アニメーター": {
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
+  "fp": "2f1b827f204b54286b49385bc7d7894107fef9495b1e0e6a1f2ecdc2161acee9",
+  "ex_fp": "2f1b827f204b54286b49385bc7d7894107fef9495b1e0e6a1f2ecdc2161acee9",
+  "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ex_pv": "5"
+ },
+ "https://www.seiei-anime.co.jp/recruit/": {
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
+  "fp": "8441d0efaac02a9035b6780916e157d80f79e868bec7890cf09de992811abaa7",
+  "ex_fp": "8441d0efaac02a9035b6780916e157d80f79e868bec7890cf09de992811abaa7",
+  "ex_dl": "8c9462f76d00fb1998a10ab02fcc85775db57a1845b98a1d9b254db41e58acf0",
+  "ex_pv": "5"
+ },
+ "http://www.azetapictures.com/": {
+  "fails": 0,
+  "last_ok": "2026-12-24 22:44",
+  "status": "200",
+  "fp": "3e2be601059e10bf9367b7c7d1eae5f81102cd2091e90ebe63a5b3dcbdb48b27",
+  "ex_fp": "3e2be601059e10bf9367b7c7d1eae5f81102cd2091e90ebe63a5b3dcbdb48b27",
   "ex_dl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "ex_pv": "5"
  }
