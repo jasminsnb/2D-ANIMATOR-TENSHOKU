@@ -609,6 +609,136 @@
    "text": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-26）",
    "source_url": "https://www.gokumi.co.jp/animation",
    "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "MAPPA",
+   "role": "二原・LO",
+   "key": "f0a9a24442ac",
+   "type": "新增",
+   "text": "新出現（中途・正社員）",
+   "source_url": "https://www.mappa.co.jp/recruit/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "MAPPA",
+   "role": "動画",
+   "key": "2f6f3a8181ba",
+   "type": "條件變更",
+   "text": "固定残業 — → 20.0；計酬 固定月薪 → 固定月薪＋固定残業",
+   "source_url": "https://www.mappa.co.jp/recruit/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "MAPPA",
+   "role": "原画",
+   "key": "52b14a933008",
+   "type": "消失",
+   "text": "頁面上已經找不到這個職缺",
+   "source_url": "https://www.mappa.co.jp/recruit/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "CA Soa",
+   "role": "動検",
+   "key": "e1e167521d4c",
+   "type": "新增",
+   "text": "新出現（不限・正社員）",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_08",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "CA Soa",
+   "role": "原画",
+   "key": "e78470a8f58f",
+   "type": "新增",
+   "text": "新出現（不限・正社員）",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "CA Soa",
+   "role": "作監",
+   "key": "e87f8016f848",
+   "type": "新增",
+   "text": "新出現（不限・正社員）",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "CA Soa",
+   "role": "動検",
+   "key": "9cce1423331a",
+   "type": "新增",
+   "text": "新出現（不限・正社員）",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "CA Soa",
+   "role": "動画",
+   "key": "0733d5f6cf53",
+   "type": "消失",
+   "text": "頁面上已經找不到這個職缺",
+   "source_url": "https://ca-animation-recruit.jp/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "CA Soa",
+   "role": "動検",
+   "key": "fb25604709dc",
+   "type": "消失",
+   "text": "頁面上已經找不到這個職缺",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_08",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "CA Soa",
+   "role": "原画",
+   "key": "e0b2be8675e5",
+   "type": "消失",
+   "text": "頁面上已經找不到這個職缺",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "CA Soa",
+   "role": "作監",
+   "key": "646fedd04418",
+   "type": "消失",
+   "text": "頁面上已經找不到這個職缺",
+   "source_url": "https://hrmos.co/pages/cyberagent-group/jobs/155777_04",
+   "source_kind": "求人網站"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "KADOKAWAクリエイターズ",
+   "role": "動画",
+   "key": "46ada7a159e5",
+   "type": "條件變更",
+   "text": "截止日 2026-12-28 → 2027-01-05",
+   "source_url": "https://creators.kadokawa.co.jp/recruit_new",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2026-12-29 05:01",
+   "studio": "KADOKAWAクリエイターズ",
+   "role": "原画",
+   "key": "e1de1599a222",
+   "type": "新增",
+   "text": "新出現（新卒・既卒・契約社員）",
+   "source_url": "https://creators.kadokawa.co.jp/recruit_new",
+   "source_kind": "官網"
   }
  ]
 }
