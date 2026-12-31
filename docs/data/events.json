@@ -749,6 +749,36 @@
    "text": "頁面上已經找不到這個職缺",
    "source_url": "https://millepensee.com/20211020_601",
    "source_kind": "官網"
+  },
+  {
+   "at": "2027-01-01 02:13",
+   "studio": "スタジオプラセボ",
+   "role": "原画",
+   "key": "6bea090c162c",
+   "type": "待確認",
+   "text": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-31）",
+   "source_url": "https://studio-placebo.jp/recruit/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2027-01-01 02:13",
+   "studio": "スタジオプラセボ",
+   "role": "動画",
+   "key": "4cd276b2de55",
+   "type": "待確認",
+   "text": "這次連不上來源，沒辦法確認還在招（上次確認 2026-12-31）",
+   "source_url": "https://studio-placebo.jp/recruit/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2027-01-01 02:13",
+   "studio": "菁映社",
+   "role": "動画",
+   "key": "408be044ea41",
+   "type": "結束",
+   "text": "應徵截止日 2026-12-31 已過",
+   "source_url": "https://www.seiei-anime.co.jp/recruit/",
+   "source_kind": "官網"
   }
  ]
 }
