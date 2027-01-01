@@ -779,6 +779,46 @@
    "text": "應徵截止日 2026-12-31 已過",
    "source_url": "https://www.seiei-anime.co.jp/recruit/",
    "source_kind": "官網"
+  },
+  {
+   "at": "2027-01-02 02:24",
+   "studio": "Studio五組",
+   "role": "動画",
+   "key": "4ff08b0e4c19",
+   "type": "待確認",
+   "text": "這次連不上來源，沒辦法確認還在招（上次確認 2027-01-01）",
+   "source_url": "https://www.gokumi.co.jp/animation",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2027-01-02 02:24",
+   "studio": "studioぱれっと",
+   "role": "動画",
+   "key": "585cfa65e34a",
+   "type": "新增",
+   "text": "新出現（新卒・不明）",
+   "source_url": "https://studiopalette.net/recruit/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2027-01-02 02:24",
+   "studio": "studioぱれっと",
+   "role": "動画",
+   "key": "3bced6402223",
+   "type": "新增",
+   "text": "新出現（不明・不明）",
+   "source_url": "https://studiopalette.net/recruit/",
+   "source_kind": "官網"
+  },
+  {
+   "at": "2027-01-02 02:24",
+   "studio": "ミルパンセ",
+   "role": "動検",
+   "key": "141fb386c1ea",
+   "type": "新增",
+   "text": "新出現（中途・不明）",
+   "source_url": "https://millepensee.com/20211020_601",
+   "source_kind": "官網"
   }
  ]
 }
